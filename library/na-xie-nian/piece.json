@@ -1,0 +1,38 @@
+{
+ "id": "na-xie-nian",
+ "kind": "drum",
+ "title": "那些年",
+ "title_vi": "Những Năm Tháng Ấy",
+ "artist": "胡夏",
+ "cover_by": "Sheet trống: RockHeart22",
+ "key": null,
+ "time_sig": "4/4",
+ "tempo": 79,
+ "measures": null,
+ "difficulty": null,
+ "tags": [
+  "drum"
+ ],
+ "status": "reviewed",
+ "sample": false,
+ "source": {
+  "platform": "YouTube",
+  "url": "https://www.youtube.com/watch?v=abbsS_OPHq8",
+  "video_type": "drum-sheet"
+ },
+ "current_version": "v001",
+ "cover": "cover.jpg",
+ "groups": [
+  "Trống"
+ ],
+ "versions": [
+  {
+   "id": "v001",
+   "file": "versions/v001.drum.json",
+   "author": "pipeline",
+   "created_at": "2026-12-06",
+   "label": "Bản nhạc từ video",
+   "note": "Bản nhạc trống ghép lại từ chính video, con trỏ xanh chạy theo video. Tiếng gốc trong video, tách thành Trống và Nhạc (BS-RoFormer SW); Nhạc = bản gốc trừ Trống nên bật cả hai là nghe y bản gốc."
+  }
+ ]
+}
