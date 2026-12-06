@@ -1,54 +1,55 @@
 {
- "id": "tiao-lou-ji",
- "versions": [
-  {
-   "id": "v001",
-   "file": "versions/v001.auto.musicxml",
-   "author": "pipeline",
-   "created_at": "2026-12-06",
-   "note": "Lấy sheet trong video làm gốc; cao độ và thời điểm từ nốt rơi, kiểm bằng tiếng. 94% nốt rơi khớp đúng nốt được tô sáng trên sheet; nốt sheet không có thì bỏ. Ô 1–5 và 49–52 (đoạn rubato, có 8va) chép tay theo sheet, cao độ đối chiếu nốt rơi. Đoạn 8va/8vb ghi bằng cao độ thật. Đủ hợp âm từng ô. Bàn tay, ngón và tay nào đánh lấy từ tay thật trong video (đầu ngón chạm phím 96%).",
-   "confidence": "versions/v001.confidence.json",
-   "label": "Theo sheet + hợp âm",
-   "hands": "versions/v001.hands.json"
+  "id": "tiao-lou-ji",
+  "versions": [
+    {
+      "id": "v001",
+      "file": "versions/v001.auto.musicxml",
+      "author": "pipeline",
+      "created_at": "2026-12-06",
+      "note": "Lấy sheet trong video làm gốc; cao độ và thời điểm từ nốt rơi, kiểm bằng tiếng. 94% nốt rơi khớp đúng nốt được tô sáng trên sheet; nốt sheet không có thì bỏ. Ô 1–5 và 49–52 (đoạn rubato, có 8va) chép tay theo sheet, cao độ đối chiếu nốt rơi. Đoạn 8va/8vb ghi bằng cao độ thật. Đủ hợp âm từng ô. Bàn tay, ngón và tay nào đánh lấy từ tay thật trong video (đầu ngón chạm phím 96%).",
+      "confidence": "versions/v001.confidence.json",
+      "label": "Theo sheet + hợp âm",
+      "hands": "versions/v001.hands.json"
+    },
+    {
+      "id": "v002",
+      "file": "versions/v002.auto.musicxml",
+      "author": "pipeline",
+      "created_at": "2026-12-06",
+      "note": "Sửa tay lệch nhạc: trước đây tay trôi dần tới ~0,2 s do đọc nhầm tempo một ô; nay mỗi nốt khớp đúng khung hình ngón chạm phím trong video (đầu ngón nằm trong phím đúng lúc phát: 93%). Sửa tiếng giật: tempo từng ô làm mượt (63–67 bpm, không còn bước nhảy >3% ngoài đoạn rubato), sửa vài ô bị dồn nốt sai phách ở chỗ lật trang. Cao độ nốt giữ nguyên như v001, hợp âm tính lại theo nhịp mới.",
+      "confidence": "versions/v002.confidence.json",
+      "label": "Sửa tay + nhịp mượt",
+      "parent": "v001",
+      "hands": "versions/v002.hands.json"
+    }
+  ],
+  "tags": [
+    "pop",
+    "c-pop"
+  ],
+  "sample": false,
+  "title": "跳樓機",
+  "title_vi": "Tháp Rơi Tự Do",
+  "artist": "LBI利比",
+  "cover_by": "Nice piano sheets (YouTube)",
+  "key": "Sol giáng trưởng",
+  "time_sig": "4/4",
+  "tempo": 64,
+  "measures": 52,
+  "status": "needs-review",
+  "difficulty": null,
+  "source": {
+    "platform": "YouTube",
+    "url": "https://youtu.be/2-85535fRZU",
+    "video_type": "sheet-on-screen"
   },
-  {
-   "id": "v002",
-   "file": "versions/v002.auto.musicxml",
-   "author": "pipeline",
-   "created_at": "2026-12-06",
-   "note": "Sửa tay lệch nhạc: trước đây tay trôi dần tới ~0,2 s do đọc nhầm tempo một ô; nay mỗi nốt khớp đúng khung hình ngón chạm phím trong video (đầu ngón nằm trong phím đúng lúc phát: 93%). Sửa tiếng giật: tempo từng ô làm mượt (63–67 bpm, không còn bước nhảy >3% ngoài đoạn rubato), sửa vài ô bị dồn nốt sai phách ở chỗ lật trang. Cao độ nốt giữ nguyên như v001, hợp âm tính lại theo nhịp mới.",
-   "confidence": "versions/v002.confidence.json",
-   "label": "Sửa tay + nhịp mượt",
-   "parent": "v001",
-   "hands": "versions/v002.hands.json"
-  }
- ],
- "tags": [
-  "pop",
-  "c-pop"
- ],
- "sample": false,
- "title": "跳樓機",
- "title_vi": "Tháp Rơi Tự Do",
- "artist": "LBI利比",
- "cover_by": "Nice piano sheets (YouTube)",
- "key": "Sol giáng trưởng",
- "time_sig": "4/4",
- "tempo": 64,
- "measures": 52,
- "status": "needs-review",
- "difficulty": null,
- "source": {
-  "platform": "YouTube",
-  "url": "https://youtu.be/2-85535fRZU",
-  "video_type": "sheet-on-screen"
- },
- "current_version": "v002",
- "cover": "cover.jpg",
- "groups": [
-  "Nhạc Trung"
- ],
- "moods": [
-  "Da diết"
- ]
+  "current_version": "v002",
+  "cover": "cover.jpg",
+  "groups": [
+    "Nhạc Trung"
+  ],
+  "moods": [
+    "Da diết"
+  ],
+  "review": "review/r001.json"
 }
