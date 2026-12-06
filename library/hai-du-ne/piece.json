@@ -1,0 +1,85 @@
+{
+ "id": "hai-du-ne",
+ "versions": [
+  {
+   "id": "v001",
+   "file": "versions/v001.auto.musicxml",
+   "author": "pipeline",
+   "created_at": "2026-12-05",
+   "note": "Lấy sheet trong video làm gốc, cao độ và thời điểm từ nốt rơi; 95% nốt khớp đầu nốt trên sheet. Đổi giọng Si trưởng ô 63–65. Bỏ đoạn vuốt phím người đàn thêm ở ô 20 (sheet không có), ô 66 ghi gliss. như sheet.",
+   "confidence": "versions/v001.confidence.json",
+   "label": "Theo sheet (chưa hợp âm)",
+   "fingering": "versions/v001.fingering.json",
+   "hands": "versions/v001.hands.json"
+  },
+  {
+   "id": "v002",
+   "file": "versions/v002.auto.musicxml",
+   "author": "pipeline",
+   "created_at": "2026-12-05",
+   "note": "Thêm hợp âm cho từng ô (suy từ nốt hai tay, có hợp âm đảo). Sửa cách ghi đoạn Si trưởng ô 63–65 sang dấu thăng. Nốt giữ nguyên như v001.",
+   "confidence": "versions/v002.confidence.json",
+   "label": "Theo sheet + hợp âm",
+   "parent": "v001"
+  },
+  {
+   "id": "v003",
+   "file": "versions/v003.auto.musicxml",
+   "author": "pipeline",
+   "created_at": "2026-12-05",
+   "note": "Khớp lại từng nhóm nốt với đúng cột trên sheet (98,5% nốt có đầu nốt trên sheet, trước 95%). Bỏ các nốt người đàn thêm mà sheet không có, thêm vài nốt sheet có mà trước bị sót. Nốt lệch phách giảm từ 139 còn 57. Vẫn đủ hợp âm.",
+   "confidence": "versions/v003.confidence.json",
+   "label": "Soát lại theo sheet",
+   "parent": "v002"
+  },
+  {
+   "id": "v004",
+   "file": "versions/v004.auto.musicxml",
+   "author": "pipeline",
+   "created_at": "2026-12-05",
+   "note": "Giữ nguyên toàn bộ nốt của bản v003, chỉ thêm ký hiệu vuốt phím (gliss.) ở ô 20 như người đàn chơi, giống cách ghi ở ô 66.",
+   "confidence": "versions/v004.confidence.json",
+   "label": "Thêm vuốt phím ô 20",
+   "parent": "v003"
+  },
+  {
+   "id": "v005",
+   "file": "versions/v005.auto.musicxml",
+   "author": "pipeline",
+   "created_at": "2026-12-05",
+   "note": "Bỏ các nốt lướt cả dải bị chép sai ở ô 20 và cuối ô 66. Ô 20 giờ đúng như sheet: hợp âm, hợp âm ngân, rồi chạy nốt lên Mi giáng; tay trái thêm nốt Mi giáng trầm như sheet. Ô 66 giữ chữ gliss. vì sheet có ghi. Các ô khác giữ nguyên.",
+   "confidence": "versions/v005.confidence.json",
+   "label": "Bỏ đoạn lướt",
+   "parent": "v003",
+   "hands": "versions/v005.hands.json"
+  }
+ ],
+ "tags": [
+  "pop",
+  "c-pop"
+ ],
+ "sample": false,
+ "title": "海嶼你",
+ "artist": "馬也_Crabbit",
+ "cover_by": "Nice piano sheets (YouTube)",
+ "key": "La giáng trưởng",
+ "time_sig": "4/4",
+ "tempo": 74,
+ "measures": 90,
+ "status": "needs-review",
+ "difficulty": null,
+ "source": {
+  "platform": "YouTube",
+  "url": "https://youtu.be/I2bVrxY1uUM",
+  "video_type": "sheet-on-screen"
+ },
+ "current_version": "v005",
+ "cover": "cover.jpg",
+ "title_vi": "Biển Và Em",
+ "groups": [
+  "Nhạc Trung"
+ ],
+ "moods": [
+  "Da diết"
+ ]
+}
