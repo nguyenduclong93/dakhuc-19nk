@@ -20,7 +20,7 @@
   "url": "https://www.youtube.com/watch?v=_0ZdU8tS7HY",
   "video_type": "drum-sheet"
  },
- "current_version": "v002",
+ "current_version": "v003",
  "cover": "cover.jpg",
  "groups": [
   "Nhạc Trung"
@@ -41,6 +41,14 @@
    "created_at": "2026-12-06",
    "label": "Sheet chép lại",
    "note": "Bản nhạc trống chép lại từ ảnh sheet trong video (36 ô nhịp, có láy và liên ba), dựng lại cho nét; đối chiếu với tiếng trống đã tách: 332 nốt khớp, lệch trung vị 10 ms. Tiếng gốc tách thành Trống và Nhạc (BS-RoFormer SW). Ảnh sheet gốc vẫn xem được ở tab Ảnh gốc."
+  },
+  {
+   "id": "v003",
+   "label": "Ảnh vid làm nét",
+   "file": "versions/v003.drum.json",
+   "author": "pipeline",
+   "created_at": "2026-12-06",
+   "note": "Giữ nguyên bản chép v002. Ảnh sheet trong tab Ảnh vid thay bằng bản làm nét (Real-ESRGAN), nét đầu nốt và dòng kẻ rõ hơn để soát."
   }
  ]
 }
