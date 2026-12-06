@@ -1,0 +1,38 @@
+{
+ "id": "jia-yi-bing-ding",
+ "kind": "drum",
+ "title": "甲乙丙丁 (合唱版)",
+ "title_vi": "Giáp Ất Bính Đinh (Song ca)",
+ "artist": "李佳薇, 張新成",
+ "cover_by": "Sheet trống: WONG KHANG WEI",
+ "key": null,
+ "time_sig": "4/4",
+ "tempo": 65,
+ "measures": 36,
+ "difficulty": null,
+ "tags": [
+  "drum"
+ ],
+ "status": "reviewed",
+ "sample": false,
+ "source": {
+  "platform": "YouTube",
+  "url": "https://www.youtube.com/watch?v=_0ZdU8tS7HY",
+  "video_type": "drum-sheet"
+ },
+ "current_version": "v001",
+ "cover": "cover.jpg",
+ "groups": [
+  "Trống"
+ ],
+ "versions": [
+  {
+   "id": "v001",
+   "file": "versions/v001.drum.json",
+   "author": "pipeline",
+   "created_at": "2026-12-06",
+   "label": "Bản nhạc từ video",
+   "note": "Bản nhạc trống ghép lại từ chính video, con trỏ xanh chạy theo video. Tiếng gốc trong video, tách thành Trống và Nhạc (BS-RoFormer SW); Nhạc = bản gốc trừ Trống nên bật cả hai là nghe y bản gốc."
+  }
+ ]
+}
