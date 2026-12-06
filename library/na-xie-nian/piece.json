@@ -20,7 +20,7 @@
   "url": "https://www.youtube.com/watch?v=abbsS_OPHq8",
   "video_type": "drum-sheet"
  },
- "current_version": "v002",
+ "current_version": "v003",
  "cover": "cover.jpg",
  "groups": [
   "Nhạc Trung"
@@ -41,6 +41,14 @@
    "created_at": "2026-12-06",
    "label": "Sheet chép lại",
    "note": "Bản nhạc trống chép lại từ ảnh sheet 360p trong video (115 ô nhịp, có nghỉ nhiều ô, láy, liên ba), dựng lại cho nét; đối chiếu với tiếng trống đã tách: 678/766 nốt khớp, lệch trung vị 7 ms. Vài ô fill (81, 86, 90, 102, 110) ảnh mờ, chép theo ảnh + tiếng. Ảnh sheet gốc ở tab Ảnh gốc."
+  },
+  {
+   "id": "v003",
+   "file": "versions/v003.drum.json",
+   "author": "pipeline",
+   "created_at": "2026-12-06",
+   "label": "Sửa theo ảnh làm nét",
+   "note": "Ảnh sheet 360p được làm nét gấp 4 (Real-ESRGAN) rồi soát lại cả 115 ô. Tách ride (× trên dòng kẻ trên cùng, ô 87-92, 111-115) khỏi hi-hat; sửa các ô anh đánh dấu (39, 43, 47, 60, 68, 77) và khoảng 30 ô lệch khác (hi-hat thừa ở nốt móc kép giữa phách 3, hi-hat mở, tom sàn, dấu lặng chân)."
   }
  ]
 }
