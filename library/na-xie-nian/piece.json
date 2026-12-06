@@ -50,5 +50,20 @@
    "label": "Sửa theo ảnh làm nét",
    "note": "Ảnh sheet 360p được làm nét gấp 4 (Real-ESRGAN) rồi soát lại cả 115 ô. Tách ride (× trên dòng kẻ trên cùng, ô 87-92, 111-115) khỏi hi-hat; sửa các ô anh đánh dấu (39, 43, 47, 60, 68, 77) và khoảng 30 ô lệch khác (hi-hat thừa ở nốt móc kép giữa phách 3, hi-hat mở, tom sàn, dấu lặng chân)."
   }
+ ],
+ "fixes": [
+  {
+   "from": "v002",
+   "to": "v003",
+   "bars": [
+    39,
+    43,
+    47,
+    60,
+    68,
+    77
+   ],
+   "at": "2026-12-06"
+  }
  ]
 }
