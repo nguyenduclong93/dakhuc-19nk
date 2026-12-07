@@ -20,7 +20,7 @@
   "url": "https://www.youtube.com/watch?v=abbsS_OPHq8",
   "video_type": "drum-sheet"
  },
- "current_version": "v004",
+ "current_version": "v005",
  "cover": "cover.jpg",
  "groups": [
   "Nhạc Trung"
@@ -57,6 +57,14 @@
    "author": "pipeline",
    "created_at": "2026-12-06",
    "note": "Sửa 2 ô anh đánh dấu: ô 47 (phách 3 là crash × trên dòng phụ, phách 4 chỉ một dấu lặng giữa khuông như ảnh), ô 101 (chân đánh ở 16 thứ 18 và 20, bỏ nốt chân lệch). Ảnh trong tab Ảnh vid thay bằng bản làm nét (Real-ESRGAN). Nốt và gạch nối đậm hơn, gạch nối nằm ngang như sheet video."
+  },
+  {
+   "id": "v005",
+   "label": "Sửa ô 48, 52, 94, 110",
+   "file": "versions/v005.drum.json",
+   "author": "pipeline",
+   "created_at": "2026-12-07",
+   "note": "Sửa các ô anh đánh dấu: ô 52, 94, 110 là crash 2 (× trên dòng phụ) chứ không phải crash ✱; ô 52 gạch nối ⊗ với × qua phách như ảnh; ô 110 bỏ dấu lặng chân thừa ở phách 4; nghỉ nhiều ô (ô 48) vẽ thanh ngang như ảnh. Ô 73, 77, 108 em so với ảnh nét và tiếng trống chưa thấy lệch."
   }
  ],
  "fixes": [
@@ -81,6 +89,17 @@
     101
    ],
    "at": "2026-12-06"
+  },
+  {
+   "from": "v004",
+   "to": "v005",
+   "bars": [
+    48,
+    52,
+    94,
+    110
+   ],
+   "at": "2026-12-07"
   }
  ],
  "duration": 371.2
