@@ -32,6 +32,17 @@
       "label": "Chép lại theo sheet",
       "parent": "v002",
       "hands": "versions/v003.hands.json"
+    },
+    {
+      "id": "v004",
+      "file": "versions/v004.auto.musicxml",
+      "author": "pipeline",
+      "created_at": "2026-12-07",
+      "note": "Sửa theo ô 2 anh đánh dấu: hợp âm nốt trắng tay trái nằm trong dấu 8va như video (trước bị vẽ cao hơn một quãng tám; tiếng không đổi). Gạch nối: các nốt móc kép liền nhau trong một phách nay nối liền như sheet (v003 bị ngắt từng cặp nên nhìn như móc đơn, 296 nốt). Nốt và trường độ giữ như v003; mọi bè mọi ô đủ 4/4.",
+      "confidence": "versions/v004.confidence.json",
+      "label": "Sửa ô 2 + gạch nối",
+      "parent": "v003",
+      "hands": "versions/v004.hands.json"
     }
   ],
   "tags": [
@@ -54,7 +65,7 @@
     "url": "https://youtu.be/2-85535fRZU",
     "video_type": "sheet-on-screen"
   },
-  "current_version": "v003",
+  "current_version": "v004",
   "cover": "cover.jpg",
   "groups": [
     "Nhạc Trung"
@@ -62,5 +73,15 @@
   "moods": [
     "Da diết"
   ],
-  "review": "review/r001.json"
+  "review": "review/r001.json",
+  "fixes": [
+    {
+      "from": "v003",
+      "to": "v004",
+      "bars": [
+        "2"
+      ],
+      "at": 1796621923479
+    }
+  ]
 }
