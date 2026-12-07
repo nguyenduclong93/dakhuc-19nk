@@ -1,4 +1,4 @@
 /* Dạ Khúc: nút về app + bài mới, đè lên logo Groove Scribe */
 .dk-back,.dk-new{position:fixed;z-index:9999;top:10px;font:600 15px/1 Lato,sans-serif;border-radius:999px;padding:10px 14px;text-decoration:none;border:0}
 .dk-back{left:8px;background:#f1efea;color:#111}
-.dk-new{left:118px;background:rgba(255,255,255,.14);color:#f1efea}
+.dk-new{top:auto;bottom:14px;right:14px;background:#f1efea;color:#111}
