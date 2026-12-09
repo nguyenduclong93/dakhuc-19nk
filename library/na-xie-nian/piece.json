@@ -120,5 +120,11 @@
    "at": "2026-12-09"
   }
  ],
- "duration": 371.2
+ "duration": 371.2,
+ "preview": {
+  "file": "preview.mp4",
+  "start": 285.74,
+  "dur": 20,
+  "how": "đoạn lặp lại nhiều nhất (SSM chroma) + ranh giới đoạn (Foote), khớp ô 95"
+ }
 }

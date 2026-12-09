@@ -43,5 +43,11 @@
    "note": "Giống v001 (sheet trắng để soạn), chỉ đổi tiếng tách: lượt 1 BS-RoFormer SW, lượt 2 htdemucs_ft chạy trên phần Nhạc còn lại để gom trống bị sót (chỉ giữ phần tiếng gõ). Stem Trống to hơn khoảng 4,5 dB, phần Nhạc còn ít trống hơn hẳn."
   }
  ],
- "duration": 237.842
+ "duration": 237.842,
+ "preview": {
+  "file": "preview.mp4",
+  "start": 206.16,
+  "dur": 20,
+  "how": "đoạn lặp lại nhiều nhất (SSM chroma) + ranh giới đoạn (Foote), khớp ô 121"
+ }
 }

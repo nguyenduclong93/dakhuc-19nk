@@ -1,94 +1,100 @@
 {
-  "id": "beanie-chezile",
-  "title": "Beanie",
-  "artist": "Chezile",
-  "cover_by": "Piano cover (YouTube)",
-  "key": "Rê thứ",
-  "time_sig": "3/4",
-  "tempo": 128,
-  "measures": 99,
-  "difficulty": null,
-  "tags": [
-    "pop"
-  ],
-  "status": "needs-review",
-  "sample": false,
-  "source": {
-    "platform": "YouTube",
-    "url": "https://www.youtube.com/watch?v=stKg-JPdvZw",
-    "video_type": "falling-notes"
+ "id": "beanie-chezile",
+ "title": "Beanie",
+ "artist": "Chezile",
+ "cover_by": "Piano cover (YouTube)",
+ "key": "Rê thứ",
+ "time_sig": "3/4",
+ "tempo": 128,
+ "measures": 99,
+ "difficulty": null,
+ "tags": [
+  "pop"
+ ],
+ "status": "needs-review",
+ "sample": false,
+ "source": {
+  "platform": "YouTube",
+  "url": "https://www.youtube.com/watch?v=stKg-JPdvZw",
+  "video_type": "falling-notes"
+ },
+ "current_version": "v006",
+ "versions": [
+  {
+   "id": "v001",
+   "file": "versions/v001.auto.musicxml",
+   "author": "pipeline",
+   "created_at": "2026-11-06",
+   "note": "Nhập từ pipeline chép nhạc",
+   "label": "Bản thô"
   },
-  "current_version": "v006",
-  "versions": [
-    {
-      "id": "v001",
-      "file": "versions/v001.auto.musicxml",
-      "author": "pipeline",
-      "created_at": "2026-11-06",
-      "note": "Nhập từ pipeline chép nhạc",
-      "label": "Bản thô"
-    },
-    {
-      "id": "v002",
-      "file": "versions/v002.auto.musicxml",
-      "author": "pipeline",
-      "created_at": "2026-11-06",
-      "note": "Nhập từ pipeline chép nhạc",
-      "confidence": "versions/v002.confidence.json",
-      "label": "Có độ tin cậy",
-      "fingering": "versions/v002.fingering.json"
-    },
-    {
-      "id": "v003",
-      "file": "versions/v003.auto.musicxml",
-      "author": "pipeline",
-      "created_at": "2026-11-08",
-      "note": "Bản dễ đọc: lưới móc đơn, nối nốt thay dấu lặng, tối đa 2 bè, mọi ô 3/4",
-      "confidence": "versions/v003.confidence.json",
-      "label": "Bản gọn",
-      "fingering": "versions/v003.fingering.json"
-    },
-    {
-      "id": "v004",
-      "file": "versions/v004.refined.musicxml",
-      "author": "pipeline",
-      "created_at": "2026-11-08",
-      "note": "Không khuyến nghị: bản này có chỉnh nốt (kéo phách, sửa 1 nốt theo hợp âm), trái nguyên tắc bám video gốc. Chỉ giữ để tham khảo.",
-      "confidence": "versions/v004.confidence.json",
-      "label": "Tinh chỉnh (thử, không khuyến nghị)",
-      "changes": "versions/v004.changes.json",
-      "parent": "v003",
-      "fingering": "versions/v004.fingering.json"
-    },
-    {
-      "id": "v005",
-      "file": "versions/v005.auto.musicxml",
-      "author": "pipeline",
-      "created_at": "2026-11-08",
-      "note": "Bản trung thành với video: đủ 671 nốt (thêm 74 nốt Si giáng trước đây bị sót, bỏ 14 nốt đọc nhầm), 97,6% nốt khớp video, tốc độ theo từng ô như người đàn",
-      "label": "Bám video",
-      "parent": "v003",
-      "fingering": "versions/v005.fingering.json",
-      "hands": "versions/v005.hands.json"
-    },
-    {
-      "id": "v006",
-      "file": "versions/v006.auto.musicxml",
-      "author": "pipeline",
-      "created_at": "2026-12-07",
-      "note": "Giống hệt v005 về nốt, trường độ, bàn tay. Chỉ sửa cách vẽ gạch nối (beam): các nốt móc kép liền nhau trong một phách nay nối liền như sheet chuẩn, trước đây bị ngắt từng cặp nên nhìn như móc đơn (4 nốt).",
-      "label": "Sửa gạch nối móc",
-      "parent": "v005",
-      "fingering": "versions/v006.fingering.json",
-      "hands": "versions/v006.hands.json"
-    }
-  ],
-  "cover": "cover.jpg",
-  "groups": [
-    "Beanie"
-  ],
-  "moods": [
-    "Trầm",
-    "Đêm"
-  ]
+  {
+   "id": "v002",
+   "file": "versions/v002.auto.musicxml",
+   "author": "pipeline",
+   "created_at": "2026-11-06",
+   "note": "Nhập từ pipeline chép nhạc",
+   "confidence": "versions/v002.confidence.json",
+   "label": "Có độ tin cậy",
+   "fingering": "versions/v002.fingering.json"
+  },
+  {
+   "id": "v003",
+   "file": "versions/v003.auto.musicxml",
+   "author": "pipeline",
+   "created_at": "2026-11-08",
+   "note": "Bản dễ đọc: lưới móc đơn, nối nốt thay dấu lặng, tối đa 2 bè, mọi ô 3/4",
+   "confidence": "versions/v003.confidence.json",
+   "label": "Bản gọn",
+   "fingering": "versions/v003.fingering.json"
+  },
+  {
+   "id": "v004",
+   "file": "versions/v004.refined.musicxml",
+   "author": "pipeline",
+   "created_at": "2026-11-08",
+   "note": "Không khuyến nghị: bản này có chỉnh nốt (kéo phách, sửa 1 nốt theo hợp âm), trái nguyên tắc bám video gốc. Chỉ giữ để tham khảo.",
+   "confidence": "versions/v004.confidence.json",
+   "label": "Tinh chỉnh (thử, không khuyến nghị)",
+   "changes": "versions/v004.changes.json",
+   "parent": "v003",
+   "fingering": "versions/v004.fingering.json"
+  },
+  {
+   "id": "v005",
+   "file": "versions/v005.auto.musicxml",
+   "author": "pipeline",
+   "created_at": "2026-11-08",
+   "note": "Bản trung thành với video: đủ 671 nốt (thêm 74 nốt Si giáng trước đây bị sót, bỏ 14 nốt đọc nhầm), 97,6% nốt khớp video, tốc độ theo từng ô như người đàn",
+   "label": "Bám video",
+   "parent": "v003",
+   "fingering": "versions/v005.fingering.json",
+   "hands": "versions/v005.hands.json"
+  },
+  {
+   "id": "v006",
+   "file": "versions/v006.auto.musicxml",
+   "author": "pipeline",
+   "created_at": "2026-12-07",
+   "note": "Giống hệt v005 về nốt, trường độ, bàn tay. Chỉ sửa cách vẽ gạch nối (beam): các nốt móc kép liền nhau trong một phách nay nối liền như sheet chuẩn, trước đây bị ngắt từng cặp nên nhìn như móc đơn (4 nốt).",
+   "label": "Sửa gạch nối móc",
+   "parent": "v005",
+   "fingering": "versions/v006.fingering.json",
+   "hands": "versions/v006.hands.json"
+  }
+ ],
+ "cover": "cover.jpg",
+ "groups": [
+  "Beanie"
+ ],
+ "moods": [
+  "Trầm",
+  "Đêm"
+ ],
+ "preview": {
+  "file": "preview.mp4",
+  "start": 20.17,
+  "dur": 20,
+  "how": "đoạn lặp lại nhiều nhất (SSM chroma) + ranh giới đoạn (Foote)"
+ }
 }

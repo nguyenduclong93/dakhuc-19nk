@@ -59,5 +59,11 @@
    "note": "Chép lại từ đầu: đọc bằng mắt đủ 36 ô trên ảnh sheet làm nét, ghi đúng cách ghi của video (nốt nhỏ, láy, liên ba, gạch rền, dấu lặng). 339/339 nốt khớp tiếng trống tách, lệch trung vị 10 ms."
   }
  ],
- "duration": 141.9
+ "duration": 141.9,
+ "preview": {
+  "file": "preview.mp4",
+  "start": 85.54,
+  "dur": 20,
+  "how": "đoạn lặp lại nhiều nhất (SSM chroma) + ranh giới đoạn (Foote), khớp ô 23"
+ }
 }
