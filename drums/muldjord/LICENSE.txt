@@ -1,0 +1,4 @@
+Drum samples: MuldjordKit by Lars Muldjord (2010), FreePats edition (2020-10-18,
+https://freepats.zenvoid.org/Percussion/acoustic-drum-kit.html).
+License: Creative Commons Attribution 4.0 International (http://creativecommons.org/licenses/by/4.0/).
+Changes: 3 velocity layers per instrument picked, mixed to mono, trimmed, faded, normalized, encoded as MP3.
