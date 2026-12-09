@@ -1,0 +1,45 @@
+{
+ "id": "shuo-le-zai-jian",
+ "kind": "drum",
+ "title": "说了再见",
+ "title_vi": "Thuyết Liễu Tái Kiến",
+ "artist": "周杰伦",
+ "cover_by": "Sheet trống: 娟MusicStudio",
+ "key": null,
+ "time_sig": "4/4",
+ "tempo": 62,
+ "measures": 68,
+ "difficulty": null,
+ "tags": [
+  "drum"
+ ],
+ "status": "needs-review",
+ "sample": false,
+ "source": {
+  "platform": "YouTube",
+  "url": "https://www.youtube.com/watch?v=bVimSOAHGZA",
+  "video_type": "drum-sheet"
+ },
+ "current_version": "v001",
+ "cover": "cover.jpg",
+ "groups": [
+  "Jay Chou"
+ ],
+ "versions": [
+  {
+   "id": "v001",
+   "label": "Chép từ sheet video",
+   "file": "versions/v001.drum.json",
+   "author": "pipeline",
+   "created_at": "2026-12-10",
+   "note": "Chép lại từ sheet trong video: đọc bằng mắt đủ 33 ô có nốt (35 ô nghỉ đầu như video; liên ba, móc tam, liên sáu, láy, nốt ngoặc, ride bell hình thoi, dấu o mở hi-hat). Video chỉ có tiếng từ lúc trống vào (ô 36). Tiếng gốc tách thành Trống và Nhạc (BS-RoFormer SW + htdemucs_ft). Khớp tiếng trống tách: 285/324 nốt trong 50 ms, lệch trung vị 12 ms."
+  }
+ ],
+ "duration": 145.8,
+ "preview": {
+  "file": "preview.mp4",
+  "start": 69.14,
+  "dur": 20,
+  "how": "đoạn lặp lại nhiều nhất (SSM chroma) + ranh giới đoạn (Foote), khớp ô 53"
+ }
+}
