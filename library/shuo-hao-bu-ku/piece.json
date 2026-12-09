@@ -1,0 +1,45 @@
+{
+ "id": "shuo-hao-bu-ku",
+ "kind": "drum",
+ "title": "說好不哭",
+ "title_vi": "Thuyết Hảo Bất Khốc",
+ "artist": "周杰倫 ft. 阿信",
+ "cover_by": "Sheet trống: DS Drum Score (scoresdrum.com)",
+ "key": null,
+ "time_sig": "4/4",
+ "tempo": 76,
+ "measures": 62,
+ "difficulty": null,
+ "tags": [
+  "drum"
+ ],
+ "status": "needs-review",
+ "sample": false,
+ "source": {
+  "platform": "YouTube",
+  "url": "https://www.youtube.com/watch?v=e3ZLNn7zg-E",
+  "video_type": "drum-sheet"
+ },
+ "current_version": "v001",
+ "cover": "cover.jpg",
+ "groups": [
+  "Jay Chou"
+ ],
+ "versions": [
+  {
+   "id": "v001",
+   "label": "Chép từ sheet video",
+   "file": "versions/v001.drum.json",
+   "author": "pipeline",
+   "created_at": "2026-12-10",
+   "note": "Chép lại từ sheet trong video (bản 360p, làm nét x4 trước khi đọc): đọc bằng mắt đủ 62 ô (ô nghỉ dài như video, dấu nối crash qua vạch nhịp, crash ⊗ và × trên dòng phụ, crash 2 ngồi trên dòng phụ, hi-hat mở ⊗, chuông hình thoi ô 52-53, móc tam, dấu nhấn, dấu to dần). Tiếng gốc tách Trống/Nhạc 2 lượt (BS-RoFormer SW + htdemucs_ft). Khớp tiếng trống tách: 270/310 nốt trong 50 ms, lệch trung vị 6 ms."
+  }
+ ],
+ "duration": 227.7,
+ "preview": {
+  "file": "preview.mp4",
+  "start": 138.18,
+  "dur": 20,
+  "how": "đoạn lặp lại nhiều nhất (SSM chroma) + ranh giới đoạn (Foote), khớp ô 42"
+ }
+}
