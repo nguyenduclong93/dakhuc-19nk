@@ -1,0 +1,49 @@
+{
+ "id": "pu-gong-ying",
+ "kind": "drum",
+ "title": "蒲公英的约定（新版）",
+ "title_vi": "Hẹn Ước Bồ Công Anh (Bản mới)",
+ "artist": "周杰伦",
+ "cover_by": "Sheet trống: 陈老师",
+ "key": null,
+ "time_sig": "4/4",
+ "tempo": 68,
+ "measures": 64,
+ "difficulty": null,
+ "tags": [
+  "drum"
+ ],
+ "status": "needs-review",
+ "sample": false,
+ "source": {
+  "platform": "YouTube",
+  "url": "https://www.youtube.com/watch?v=ToR0SUFPz6Q",
+  "video_type": "drum-sheet"
+ },
+ "current_version": "v001",
+ "cover": "cover.jpg",
+ "groups": [
+  "Jay Chou"
+ ],
+ "versions": [
+  {
+   "id": "v001",
+   "label": "Chép từ sheet video",
+   "file": "versions/v001.drum.json",
+   "author": "pipeline",
+   "created_at": "2026-12-10",
+   "note": "Chép lại từ sheet trong video: đọc bằng mắt đủ 64 ô (15 ô nghỉ đầu như video; cross-stick, nốt ngoặc, dấu o mở hi-hat, crash và crash 2 phân biệt theo dòng phụ: crash 2 ở ô 28, 35, 52, 56, 60). Tiếng gốc tách Trống/Nhạc 2 lượt (BS-RoFormer SW + htdemucs_ft). Khớp tiếng trống tách: 408/423 nốt trong 50 ms, lệch trung vị 5 ms."
+  }
+ ],
+ "duration": 247.6,
+ "preview": {
+  "file": "preview.mp4",
+  "start": 86.87,
+  "dur": 20,
+  "how": "điệp khúc ô 25 (crash + snare), đoạn lặp nhiều theo SSM chroma"
+ },
+ "blobs": {
+  "audio/music.mp4": "/_blob/4de1678bc8f43b1b07813944d2098c0b",
+  "audio/drums.mp4": "/_blob/02aa33c35d73a9abf8039e7ea95b2349"
+ }
+}
