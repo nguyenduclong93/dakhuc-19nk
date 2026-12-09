@@ -41,5 +41,9 @@
   "start": 265.62,
   "dur": 20,
   "how": "đoạn lặp lại nhiều nhất (SSM chroma) + ranh giới đoạn (Foote), khớp ô 84"
+ },
+ "blobs": {
+  "audio/music.mp4": "/_blob/46956bc7db35adf85bdf77643278584d",
+  "audio/drums.mp4": "/_blob/7b8a94ffe67e84fd01b64086cdfdeb67"
  }
 }
