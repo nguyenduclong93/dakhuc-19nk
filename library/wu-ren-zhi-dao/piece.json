@@ -1,0 +1,49 @@
+{
+ "id": "wu-ren-zhi-dao",
+ "kind": "drum",
+ "title": "无人之岛",
+ "title_vi": "Vô Nhân Chi Đảo",
+ "artist": "任然",
+ "cover_by": "Sheet trống: 金牌乐手网",
+ "key": null,
+ "time_sig": "4/4",
+ "tempo": 70,
+ "measures": 57,
+ "difficulty": null,
+ "tags": [
+  "drum"
+ ],
+ "status": "needs-review",
+ "sample": false,
+ "source": {
+  "platform": "YouTube",
+  "url": "https://www.youtube.com/watch?v=5AkyTQRjalY",
+  "video_type": "drum-sheet"
+ },
+ "current_version": "v001",
+ "cover": "cover.jpg",
+ "groups": [
+  "Nhạc Trung"
+ ],
+ "versions": [
+  {
+   "id": "v001",
+   "label": "Chép từ sheet video",
+   "file": "versions/v001.drum.json",
+   "author": "pipeline",
+   "created_at": "2026-12-10",
+   "note": "Chép lại từ sheet trong video (金牌乐手网): đọc bằng mắt đủ 57 ô (ô 5-19 nghỉ 15 ô, ô 21 nhịp 2/4), ghi đúng ký hiệu của tác giả: crash ⊗, hi-hat mở = hình chữ nhật rỗng nghiêng, gõ vành = gạch chéo, rền 3 gạch trên crash, nốt ngoặc. Video chỉ chơi tới ô 49; ô 50-57 có trên trang nhưng không có tiếng. Tiếng gốc tách Trống/Nhạc 2 lượt (BS-RoFormer SW + htdemucs_ft). Khớp tiếng trống tách: 294/310 nốt ô 1-49 trong 50 ms (16 nốt lệch là cuộn crash và hi-hat ngay sau crash), lệch trung vị 5 ms, tempo 70 đều."
+  }
+ ],
+ "duration": 175.102,
+ "preview": {
+  "file": "preview.mp4",
+  "start": 76.17,
+  "dur": 20,
+  "how": "đầu điệp khúc (ô 22, crash, đoạn B)"
+ },
+ "blobs": {
+  "audio/music.mp4": "/_blob/d8d576aa3a9a51e6364058cb04d8a5b5",
+  "audio/drums.mp4": "/_blob/97c02a08752b140275649f7668c1931f"
+ }
+}
