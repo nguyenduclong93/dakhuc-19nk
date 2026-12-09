@@ -1,0 +1,44 @@
+{
+ "id": "em-thua-co-ta",
+ "kind": "drum",
+ "title": "Em Thua Cô Ta",
+ "artist": "Jin Tuấn Nam",
+ "cover_by": "Sheet trống: Tora Drums",
+ "key": null,
+ "time_sig": "4/4",
+ "tempo": 136,
+ "measures": 67,
+ "difficulty": null,
+ "tags": [
+  "drum"
+ ],
+ "status": "needs-review",
+ "sample": false,
+ "source": {
+  "platform": "YouTube",
+  "url": "https://www.youtube.com/watch?v=1eEUG7hshHU",
+  "video_type": "drum-sheet"
+ },
+ "current_version": "v001",
+ "cover": "cover.jpg",
+ "groups": [
+  "Nhạc Việt"
+ ],
+ "versions": [
+  {
+   "id": "v001",
+   "label": "Chép từ sheet video",
+   "file": "versions/v001.drum.json",
+   "author": "pipeline",
+   "created_at": "2026-12-10",
+   "note": "Chép lại từ sheet trong video: đọc bằng mắt đủ 67 ô, ký hiệu giữ đúng như video (×^ crash, ⊗, ◆, ◇, liên ba móc kép ô 66). Tiếng gốc tách Trống/Nhạc 2 lượt (BS-RoFormer SW + htdemucs_ft). Khớp tiếng trống tách: 441/477 nốt trong 50 ms, lệch trung vị 4 ms."
+  }
+ ],
+ "duration": 119.86,
+ "preview": {
+  "file": "preview.mp4",
+  "start": 61.28,
+  "dur": 20,
+  "how": "đoạn lặp lại nhiều nhất (SSM chroma) + ranh giới đoạn, khớp ô 35 (vào điệp khúc)"
+ }
+}

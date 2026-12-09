@@ -1,0 +1,897 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<score-partwise version="4.0">
+<work><work-title>Em Thua Cô Ta</work-title></work><identification><creator type="composer">Tora Drums</creator></identification>
+<part-list><score-part id="P1"><part-name print-object="no">Drums</part-name></score-part></part-list><part id="P1">
+<measure number="1">
+<attributes><divisions>24</divisions><key><fifths>0</fifths></key><time><beats>4</beats><beat-type>4</beat-type></time><clef><sign>percussion</sign><line>2</line></clef></attributes>
+<direction placement="above"><direction-type><metronome><beat-unit>quarter</beat-unit><per-minute>136</per-minute></metronome></direction-type><sound tempo="136"/></direction>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem><notehead>x</notehead></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem></note>
+<note><rest></rest><duration>24</duration><voice>1</voice><type>quarter</type></note>
+<note><rest></rest><duration>24</duration><voice>1</voice><type>quarter</type></note>
+<note><rest></rest><duration>24</duration><voice>1</voice><type>quarter</type></note>
+</measure>
+<measure number="2">
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem><notehead>x</notehead></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem></note>
+<note><rest></rest><duration>24</duration><voice>1</voice><type>quarter</type></note>
+<note><rest></rest><duration>12</duration><voice>1</voice><type>eighth</type></note>
+<note><unpitched><display-step>E</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><chord/><unpitched><display-step>A</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>E</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>A</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">continue</beam><beam number="2">begin</beam></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">end</beam><beam number="2">end</beam></note>
+</measure>
+<measure number="3">
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem><notehead>x</notehead></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem></note>
+<note><rest></rest><duration>24</duration><voice>1</voice><type>quarter</type></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem><notehead>x</notehead></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem></note>
+<note><rest></rest><duration>24</duration><voice>1</voice><type>quarter</type></note>
+</measure>
+<measure number="4">
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem><notehead>circle-x</notehead></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><beam number="1">begin</beam></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead filled="no">diamond</notehead></note>
+<note><rest></rest><duration>12</duration><voice>1</voice><type>eighth</type></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>up</stem></note>
+<note><unpitched><display-step>E</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>A</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>E</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>A</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+</measure>
+<measure number="5">
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem><notehead>x</notehead></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem></note>
+<note><rest></rest><duration>24</duration><voice>1</voice><type>quarter</type></note>
+<note><rest></rest><duration>24</duration><voice>1</voice><type>quarter</type></note>
+<note><rest></rest><duration>24</duration><voice>1</voice><type>quarter</type></note>
+</measure>
+<measure number="6">
+<print new-system="yes"/>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem><notehead>x</notehead></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem></note>
+<note><rest></rest><duration>24</duration><voice>1</voice><type>quarter</type></note>
+<note><rest></rest><duration>12</duration><voice>1</voice><type>eighth</type></note>
+<note><unpitched><display-step>E</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><chord/><unpitched><display-step>A</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>E</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>A</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">continue</beam><beam number="2">begin</beam></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">end</beam><beam number="2">end</beam></note>
+</measure>
+<measure number="7">
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem><notehead>x</notehead></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem></note>
+<note><rest></rest><duration>24</duration><voice>1</voice><type>quarter</type></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem><notehead>x</notehead></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem></note>
+<note><rest></rest><duration>12</duration><voice>1</voice><type>eighth</type></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>up</stem><beam number="1">begin</beam><beam number="2">begin</beam></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>up</stem><beam number="1">end</beam><beam number="2">end</beam></note>
+</measure>
+<measure number="8">
+<note><unpitched><display-step>A</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>x</notehead><beam number="1">begin</beam><notations><articulations><strong-accent placement="above" type="up"/></articulations></notations></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>A</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>A</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>A</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>A</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">continue</beam><beam number="2">begin</beam></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">end</beam><beam number="2">end</beam></note>
+<note><unpitched><display-step>E</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">begin</beam><beam number="2">begin</beam></note>
+<note><unpitched><display-step>E</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">continue</beam><beam number="2">continue</beam></note>
+<note><unpitched><display-step>A</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">continue</beam><beam number="2">continue</beam></note>
+<note><unpitched><display-step>A</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">end</beam><beam number="2">end</beam></note>
+</measure>
+<measure number="9">
+<note><unpitched><display-step>A</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>x</notehead><beam number="1">begin</beam><notations><articulations><strong-accent placement="above" type="up"/></articulations></notations></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+</measure>
+<measure number="10">
+<print new-system="yes"/>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead filled="yes">diamond</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+</measure>
+<measure number="11">
+<note><unpitched><display-step>A</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>x</notehead><beam number="1">begin</beam><notations><articulations><strong-accent placement="above" type="up"/></articulations></notations></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+</measure>
+<measure number="12">
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">begin</beam><beam number="2">begin</beam></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">continue</beam><beam number="2">continue</beam></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">continue</beam><beam number="2">continue</beam></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">end</beam><beam number="2">end</beam></note>
+</measure>
+<measure number="13">
+<note><unpitched><display-step>A</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>x</notehead><beam number="1">begin</beam><notations><articulations><strong-accent placement="above" type="up"/></articulations></notations></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead filled="yes">diamond</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+</measure>
+<measure number="14">
+<print new-system="yes"/>
+<note><unpitched><display-step>A</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>x</notehead><beam number="1">begin</beam><notations><articulations><strong-accent placement="above" type="up"/></articulations></notations></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+</measure>
+<measure number="15">
+<note><unpitched><display-step>A</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>x</notehead><beam number="1">begin</beam><notations><articulations><strong-accent placement="above" type="up"/></articulations></notations></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+</measure>
+<measure number="16">
+<note><unpitched><display-step>A</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>x</notehead><beam number="1">begin</beam><notations><articulations><strong-accent placement="above" type="up"/></articulations></notations></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><beam number="1">end</beam></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><beam number="1">begin</beam></note>
+<note><unpitched><display-step>A</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>x</notehead><beam number="1">end</beam><notations><articulations><strong-accent placement="above" type="up"/></articulations></notations></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>up</stem><beam number="1">begin</beam></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>up</stem><beam number="1">continue</beam><beam number="2">begin</beam></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>up</stem><beam number="1">end</beam><beam number="2">end</beam></note>
+<note><unpitched><display-step>E</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">begin</beam><beam number="2">begin</beam></note>
+<note><unpitched><display-step>E</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">continue</beam><beam number="2">continue</beam></note>
+<note><unpitched><display-step>A</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">continue</beam><beam number="2">continue</beam></note>
+<note><unpitched><display-step>A</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">end</beam><beam number="2">end</beam></note>
+</measure>
+<measure number="17">
+<note><unpitched><display-step>A</display-step><display-octave>5</display-octave></unpitched><duration>96</duration><voice>1</voice><type>whole</type><stem>down</stem><notehead>x</notehead><notations><articulations><strong-accent placement="above" type="up"/></articulations></notations></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>96</duration><voice>1</voice><type>whole</type><stem>down</stem><notehead filled="yes">normal</notehead></note>
+</measure>
+<measure number="18">
+<note><rest measure="yes"/><duration>96</duration><voice>1</voice></note>
+</measure>
+<measure number="19">
+<note><rest measure="yes"/><duration>96</duration><voice>1</voice></note>
+</measure>
+<measure number="20">
+<print new-system="yes"/>
+<note><rest measure="yes"/><duration>96</duration><voice>1</voice></note>
+</measure>
+<measure number="21">
+<note><rest measure="yes"/><duration>96</duration><voice>1</voice></note>
+</measure>
+<measure number="22">
+<note><rest measure="yes"/><duration>96</duration><voice>1</voice></note>
+</measure>
+<measure number="23">
+<note><rest measure="yes"/><duration>96</duration><voice>1</voice></note>
+</measure>
+<measure number="24">
+<note><rest measure="yes"/><duration>96</duration><voice>1</voice></note>
+</measure>
+<measure number="25">
+<note><rest></rest><duration>12</duration><voice>1</voice><type>eighth</type></note>
+<note><unpitched><display-step>E</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><rest></rest><duration>12</duration><voice>1</voice><type>eighth</type></note>
+<note><unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><rest></rest><duration>12</duration><voice>1</voice><type>eighth</type></note>
+<note><unpitched><display-step>A</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>up</stem></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem></note>
+</measure>
+<measure number="26">
+<note><unpitched><display-step>A</display-step><display-octave>5</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem><notehead>x</notehead><notations><articulations><strong-accent placement="above" type="up"/></articulations></notations></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><beam number="1">end</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem><notehead>circle-x</notehead></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">continue</beam><beam number="2">begin</beam></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">end</beam><beam number="2">end</beam></note>
+</measure>
+<measure number="27">
+<print new-system="yes"/>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><beam number="1">end</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem><notehead>circle-x</notehead></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem><notehead>circle-x</notehead></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem><notehead>circle-x</notehead></note>
+</measure>
+<measure number="28">
+<note><unpitched><display-step>A</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>x</notehead><beam number="1">begin</beam><notations><articulations><strong-accent placement="above" type="up"/></articulations></notations></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><beam number="1">end</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><beam number="1">end</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem><notehead>circle-x</notehead></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">continue</beam><beam number="2">begin</beam></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">end</beam><beam number="2">end</beam></note>
+</measure>
+<measure number="29">
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><beam number="1">end</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem><notehead>circle-x</notehead></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>up</stem><beam number="1">begin</beam></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>up</stem><beam number="1">end</beam></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>up</stem><beam number="1">begin</beam></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>up</stem><beam number="1">end</beam></note>
+</measure>
+<measure number="30">
+<note><unpitched><display-step>A</display-step><display-octave>5</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem><notehead>x</notehead><notations><articulations><strong-accent placement="above" type="up"/></articulations></notations></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><beam number="1">end</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem><notehead>circle-x</notehead></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">continue</beam><beam number="2">begin</beam></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">end</beam><beam number="2">end</beam></note>
+</measure>
+<measure number="31">
+<print new-system="yes"/>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><beam number="1">end</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem><notehead>circle-x</notehead></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem><notehead>circle-x</notehead></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">continue</beam><beam number="2">begin</beam></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">end</beam><beam number="2">end</beam></note>
+</measure>
+<measure number="32">
+<note><unpitched><display-step>A</display-step><display-octave>5</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem><notehead>x</notehead><notations><articulations><strong-accent placement="above" type="up"/></articulations></notations></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">continue</beam><beam number="2">begin</beam></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">end</beam><beam number="2">end</beam></note>
+<note><unpitched><display-step>A</display-step><display-octave>5</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem><notehead>x</notehead><notations><articulations><strong-accent placement="above" type="up"/></articulations></notations></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">continue</beam><beam number="2">begin</beam></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">end</beam><beam number="2">end</beam></note>
+</measure>
+<measure number="33">
+<note><unpitched><display-step>A</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>x</notehead><beam number="1">begin</beam><notations><articulations><strong-accent placement="above" type="up"/></articulations></notations></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>A</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>up</stem><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>A</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>up</stem></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>up</stem></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>up</stem><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>A</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>up</stem></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>up</stem></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>up</stem><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>A</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>up</stem></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>up</stem></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>up</stem><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>A</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>up</stem></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>up</stem></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>up</stem><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>A</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>up</stem></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>up</stem></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>up</stem><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>A</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>up</stem></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>up</stem></note>
+</measure>
+<measure number="34">
+<print new-system="yes"/>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">begin</beam><beam number="2">begin</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">continue</beam><beam number="2">continue</beam></note>
+<note><unpitched><display-step>E</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">continue</beam><beam number="2">continue</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem></note>
+<note><unpitched><display-step>E</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">end</beam><beam number="2">end</beam></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>up</stem><beam number="1">begin</beam><beam number="2">begin</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>up</stem></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>up</stem><beam number="1">continue</beam><beam number="2">continue</beam></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>up</stem><beam number="1">continue</beam><beam number="2">continue</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>up</stem></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>up</stem><beam number="1">end</beam><beam number="2">end</beam></note>
+<note><unpitched><display-step>E</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">begin</beam><beam number="2">begin</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem></note>
+<note><unpitched><display-step>E</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">continue</beam><beam number="2">continue</beam></note>
+<note><unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">continue</beam><beam number="2">continue</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem></note>
+<note><unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">end</beam><beam number="2">end</beam></note>
+<note><unpitched><display-step>A</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>up</stem><beam number="1">begin</beam><beam number="2">begin</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>up</stem></note>
+<note><unpitched><display-step>A</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>up</stem><beam number="1">continue</beam><beam number="2">continue</beam></note>
+<note><unpitched><display-step>A</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>up</stem><beam number="1">continue</beam><beam number="2">continue</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>up</stem></note>
+<note><unpitched><display-step>A</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>up</stem><beam number="1">end</beam><beam number="2">end</beam></note>
+</measure>
+<measure number="35">
+<note><unpitched><display-step>A</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>x</notehead><beam number="1">begin</beam><notations><articulations><strong-accent placement="above" type="up"/></articulations></notations></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+</measure>
+<measure number="36">
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead filled="yes">diamond</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+</measure>
+<measure number="37">
+<note><unpitched><display-step>A</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>x</notehead><beam number="1">begin</beam><notations><articulations><strong-accent placement="above" type="up"/></articulations></notations></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+</measure>
+<measure number="38">
+<print new-system="yes"/>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">begin</beam><beam number="2">begin</beam></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">continue</beam><beam number="2">continue</beam></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">continue</beam><beam number="2">continue</beam></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">end</beam><beam number="2">end</beam></note>
+</measure>
+<measure number="39">
+<note><unpitched><display-step>A</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>x</notehead><beam number="1">begin</beam><notations><articulations><strong-accent placement="above" type="up"/></articulations></notations></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+</measure>
+<measure number="40">
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead filled="yes">diamond</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+</measure>
+<measure number="41">
+<note><unpitched><display-step>A</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>x</notehead><beam number="1">begin</beam><notations><articulations><strong-accent placement="above" type="up"/></articulations></notations></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">continue</beam><beam number="2">begin</beam></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">end</beam><beam number="2">end</beam></note>
+</measure>
+<measure number="42">
+<print new-system="yes"/>
+<note><unpitched><display-step>A</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>x</notehead><beam number="1">begin</beam><notations><articulations><strong-accent placement="above" type="up"/></articulations></notations></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">continue</beam><beam number="2">begin</beam></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">end</beam><beam number="2">end</beam></note>
+<note><unpitched><display-step>A</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>x</notehead><beam number="1">begin</beam><notations><articulations><strong-accent placement="above" type="up"/></articulations></notations></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">continue</beam><beam number="2">begin</beam></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">end</beam><beam number="2">end</beam></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>up</stem><beam number="1">begin</beam><beam number="2">begin</beam></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>up</stem><beam number="1">continue</beam><beam number="2">continue</beam></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>up</stem><beam number="1">continue</beam><beam number="2">continue</beam></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>up</stem><beam number="1">end</beam><beam number="2">end</beam></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">begin</beam><beam number="2">begin</beam></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">continue</beam><beam number="2">continue</beam></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">continue</beam><beam number="2">continue</beam></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">end</beam><beam number="2">end</beam></note>
+</measure>
+<measure number="43">
+<note><unpitched><display-step>A</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>x</notehead><beam number="1">begin</beam><notations><articulations><strong-accent placement="above" type="up"/></articulations></notations></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+</measure>
+<measure number="44">
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead filled="yes">diamond</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+</measure>
+<measure number="45">
+<note><unpitched><display-step>A</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>x</notehead><beam number="1">begin</beam><notations><articulations><strong-accent placement="above" type="up"/></articulations></notations></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+</measure>
+<measure number="46">
+<print new-system="yes"/>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">begin</beam><beam number="2">begin</beam></note>
+<note><unpitched><display-step>E</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">continue</beam><beam number="2">continue</beam></note>
+<note><unpitched><display-step>A</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">continue</beam><beam number="2">continue</beam></note>
+<note><unpitched><display-step>A</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">end</beam><beam number="2">end</beam></note>
+</measure>
+<measure number="47">
+<note><unpitched><display-step>A</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>x</notehead><beam number="1">begin</beam><notations><articulations><strong-accent placement="above" type="up"/></articulations></notations></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead filled="yes">diamond</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+</measure>
+<measure number="48">
+<note><unpitched><display-step>A</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>x</notehead><beam number="1">begin</beam><notations><articulations><strong-accent placement="above" type="up"/></articulations></notations></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>A</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>x</notehead><beam number="1">begin</beam><notations><articulations><strong-accent placement="above" type="up"/></articulations></notations></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><beam number="1">end</beam></note>
+</measure>
+<measure number="49">
+<note><unpitched><display-step>A</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>x</notehead><beam number="1">begin</beam><notations><articulations><strong-accent placement="above" type="up"/></articulations></notations></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+</measure>
+<measure number="50">
+<print new-system="yes"/>
+<note><unpitched><display-step>A</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>x</notehead><beam number="1">begin</beam><notations><articulations><strong-accent placement="above" type="up"/></articulations></notations></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><beam number="1">end</beam></note>
+<note><unpitched><display-step>A</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>x</notehead><beam number="1">begin</beam><notations><articulations><strong-accent placement="above" type="up"/></articulations></notations></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><beam number="1">end</beam></note>
+<note><unpitched><display-step>A</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>x</notehead><beam number="1">begin</beam><notations><articulations><strong-accent placement="above" type="up"/></articulations></notations></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">continue</beam><beam number="2">begin</beam></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">end</beam><beam number="2">end</beam></note>
+<note><unpitched><display-step>E</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">begin</beam><beam number="2">begin</beam></note>
+<note><unpitched><display-step>E</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">continue</beam><beam number="2">continue</beam></note>
+<note><unpitched><display-step>A</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">continue</beam><beam number="2">continue</beam></note>
+<note><unpitched><display-step>A</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">end</beam><beam number="2">end</beam></note>
+</measure>
+<measure number="51">
+<note><unpitched><display-step>A</display-step><display-octave>5</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem><notehead>x</notehead><notations><articulations><strong-accent placement="above" type="up"/></articulations></notations></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem><notehead>circle-x</notehead></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><beam number="1">begin</beam></note>
+<note><unpitched><display-step>E</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><beam number="1">end</beam></note>
+<note><unpitched><display-step>A</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><beam number="1">begin</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>x</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+</measure>
+<measure number="52">
+<note><rest></rest><duration>12</duration><voice>1</voice><type>eighth</type></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>up</stem></note>
+<note><rest></rest><duration>12</duration><voice>1</voice><type>eighth</type></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>up</stem></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><beam number="1">begin</beam></note>
+<note><unpitched><display-step>E</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">continue</beam><beam number="2">begin</beam></note>
+<note><unpitched><display-step>E</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">end</beam><beam number="2">end</beam></note>
+<note><unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">begin</beam><beam number="2">begin</beam></note>
+<note><unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">continue</beam><beam number="2">continue</beam></note>
+<note><unpitched><display-step>A</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">continue</beam><beam number="2">continue</beam></note>
+<note><unpitched><display-step>A</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">end</beam><beam number="2">end</beam></note>
+</measure>
+<measure number="53">
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem><notehead>x</notehead></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem></note>
+<note><rest></rest><duration>12</duration><voice>1</voice><type>eighth</type></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>up</stem><beam number="1">begin</beam><beam number="2">begin</beam></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>up</stem><beam number="1">end</beam><beam number="2">end</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead filled="yes">diamond</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>x</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>x</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+</measure>
+<measure number="54">
+<print new-system="yes"/>
+<note><rest></rest><duration>12</duration><voice>1</voice><type>eighth</type></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>up</stem></note>
+<note><rest></rest><duration>12</duration><voice>1</voice><type>eighth</type></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>up</stem></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>up</stem><beam number="1">begin</beam></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>up</stem><beam number="1">continue</beam><beam number="2">begin</beam></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>up</stem><beam number="1">end</beam><beam number="2">end</beam></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem></note>
+<note><chord/><unpitched><display-step>A</display-step><display-octave>4</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem></note>
+</measure>
+<measure number="55">
+<note><unpitched><display-step>A</display-step><display-octave>5</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem><notehead>x</notehead><notations><articulations><strong-accent placement="above" type="up"/></articulations></notations></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">continue</beam><beam number="2">begin</beam></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">end</beam><beam number="2">end</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><beam number="1">end</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><beam number="1">end</beam></note>
+</measure>
+<measure number="56">
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><beam number="1">end</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><beam number="1">end</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">continue</beam><beam number="2">begin</beam></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">end</beam><beam number="2">end</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><beam number="1">end</beam></note>
+</measure>
+<measure number="57">
+<note><unpitched><display-step>A</display-step><display-octave>5</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem><notehead>x</notehead><notations><articulations><strong-accent placement="above" type="up"/></articulations></notations></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">continue</beam><beam number="2">begin</beam></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">end</beam><beam number="2">end</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><beam number="1">end</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><beam number="1">end</beam></note>
+</measure>
+<measure number="58">
+<print new-system="yes"/>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><beam number="1">end</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead>circle-x</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">continue</beam><beam number="2">begin</beam></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">end</beam><beam number="2">end</beam></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>up</stem><beam number="1">begin</beam><beam number="2">begin</beam></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>up</stem><beam number="1">continue</beam><beam number="2">continue</beam></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>up</stem><beam number="1">continue</beam><beam number="2">continue</beam></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>up</stem><beam number="1">end</beam><beam number="2">end</beam></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">begin</beam><beam number="2">begin</beam></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">continue</beam><beam number="2">continue</beam></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">continue</beam><beam number="2">continue</beam></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">end</beam><beam number="2">end</beam></note>
+</measure>
+<measure number="59">
+<note><unpitched><display-step>A</display-step><display-octave>5</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem><notehead>x</notehead><notations><articulations><strong-accent placement="above" type="up"/></articulations></notations></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><notehead filled="yes">diamond</notehead><beam number="1">begin</beam><beam number="2">begin</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">continue</beam><beam number="2">continue</beam></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">continue</beam><beam number="2">continue</beam></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">end</beam><beam number="2">end</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead filled="yes">diamond</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><beam number="1">end</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead filled="yes">diamond</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><beam number="1">end</beam></note>
+</measure>
+<measure number="60">
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead filled="yes">diamond</notehead><beam number="1">begin</beam></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><beam number="1">end</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead filled="yes">diamond</notehead><beam number="1">begin</beam></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><beam number="1">end</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead filled="yes">diamond</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><beam number="1">end</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead filled="yes">diamond</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">continue</beam><beam number="2">begin</beam></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">end</beam><beam number="2">end</beam></note>
+</measure>
+<measure number="61">
+<print new-system="yes"/>
+<note><unpitched><display-step>A</display-step><display-octave>5</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem><notehead>x</notehead><notations><articulations><strong-accent placement="above" type="up"/></articulations></notations></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><notehead filled="yes">diamond</notehead><beam number="1">begin</beam><beam number="2">begin</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">continue</beam><beam number="2">continue</beam></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">continue</beam><beam number="2">continue</beam></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">end</beam><beam number="2">end</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead filled="yes">diamond</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><beam number="1">end</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead filled="yes">diamond</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><beam number="1">end</beam></note>
+</measure>
+<measure number="62">
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead filled="yes">diamond</notehead><beam number="1">begin</beam></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><beam number="1">end</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead filled="yes">diamond</notehead><beam number="1">begin</beam></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">continue</beam><beam number="2">begin</beam></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">end</beam><beam number="2">end</beam></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>up</stem><beam number="1">begin</beam><beam number="2">begin</beam></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>up</stem><beam number="1">continue</beam><beam number="2">continue</beam></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>up</stem><beam number="1">continue</beam><beam number="2">continue</beam></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>up</stem><beam number="1">end</beam><beam number="2">end</beam></note>
+<note><unpitched><display-step>E</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">begin</beam><beam number="2">begin</beam></note>
+<note><unpitched><display-step>E</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">continue</beam><beam number="2">continue</beam></note>
+<note><unpitched><display-step>A</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">continue</beam><beam number="2">continue</beam></note>
+<note><unpitched><display-step>A</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">end</beam><beam number="2">end</beam></note>
+</measure>
+<measure number="63">
+<note><unpitched><display-step>A</display-step><display-octave>5</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem><notehead>x</notehead><notations><articulations><strong-accent placement="above" type="up"/></articulations></notations></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><notehead filled="yes">diamond</notehead><beam number="1">begin</beam><beam number="2">begin</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">continue</beam><beam number="2">continue</beam></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">continue</beam><beam number="2">continue</beam></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">end</beam><beam number="2">end</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead filled="yes">diamond</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><beam number="1">end</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead filled="yes">diamond</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><beam number="1">end</beam></note>
+</measure>
+<measure number="64">
+<print new-system="yes"/>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead filled="yes">diamond</notehead><beam number="1">begin</beam></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><beam number="1">end</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead filled="yes">diamond</notehead><beam number="1">begin</beam></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><beam number="1">end</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead filled="yes">diamond</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead filled="yes">diamond</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead filled="yes">diamond</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead filled="yes">diamond</notehead><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+</measure>
+<measure number="65">
+<note><unpitched><display-step>A</display-step><display-octave>5</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem><notehead>x</notehead><notations><articulations><strong-accent placement="above" type="up"/></articulations></notations></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>24</duration><voice>1</voice><type>quarter</type><stem>down</stem></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><notehead filled="yes">diamond</notehead><beam number="1">begin</beam><beam number="2">begin</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">continue</beam><beam number="2">continue</beam></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">continue</beam><beam number="2">continue</beam></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>6</duration><voice>1</voice><type>16th</type><stem>down</stem><beam number="1">end</beam><beam number="2">end</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead filled="yes">diamond</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><beam number="1">end</beam></note>
+<note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><notehead filled="yes">diamond</notehead><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><beam number="1">end</beam></note>
+</measure>
+<measure number="66">
+<note><unpitched><display-step>E</display-step><display-octave>5</display-octave></unpitched><duration>4</duration><voice>1</voice><type>16th</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes></time-modification><stem>down</stem><beam number="1">begin</beam><beam number="2">begin</beam><notations><tuplet type="start" bracket="yes" placement="below"/></notations></note>
+<note><unpitched><display-step>E</display-step><display-octave>5</display-octave></unpitched><duration>4</duration><voice>1</voice><type>16th</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes></time-modification><stem>down</stem><beam number="1">continue</beam><beam number="2">continue</beam></note>
+<note><unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched><duration>4</duration><voice>1</voice><type>16th</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes></time-modification><stem>down</stem><beam number="1">continue</beam><beam number="2">end</beam><notations><tuplet type="stop"/></notations></note>
+<note><unpitched><display-step>D</display-step><display-octave>5</display-octave></unpitched><duration>4</duration><voice>1</voice><type>16th</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes></time-modification><stem>down</stem><beam number="1">continue</beam><beam number="2">begin</beam><notations><tuplet type="start" bracket="yes" placement="below"/></notations></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>4</duration><voice>1</voice><type>16th</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes></time-modification><stem>down</stem><beam number="1">continue</beam><beam number="2">continue</beam></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>4</duration><voice>1</voice><type>16th</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes></time-modification><stem>down</stem><beam number="1">end</beam><beam number="2">end</beam><notations><tuplet type="stop"/></notations></note>
+<note><unpitched><display-step>E</display-step><display-octave>5</display-octave></unpitched><duration>4</duration><voice>1</voice><type>16th</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes></time-modification><stem>down</stem><beam number="1">begin</beam><beam number="2">begin</beam><notations><tuplet type="start" bracket="yes" placement="below"/></notations></note>
+<note><unpitched><display-step>E</display-step><display-octave>5</display-octave></unpitched><duration>4</duration><voice>1</voice><type>16th</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes></time-modification><stem>down</stem><beam number="1">continue</beam><beam number="2">continue</beam></note>
+<note><unpitched><display-step>A</display-step><display-octave>4</display-octave></unpitched><duration>4</duration><voice>1</voice><type>16th</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes></time-modification><stem>down</stem><beam number="1">continue</beam><beam number="2">end</beam><notations><tuplet type="stop"/></notations></note>
+<note><unpitched><display-step>A</display-step><display-octave>4</display-octave></unpitched><duration>4</duration><voice>1</voice><type>16th</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes></time-modification><stem>down</stem><beam number="1">continue</beam><beam number="2">begin</beam><notations><tuplet type="start" bracket="yes" placement="below"/></notations></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>4</duration><voice>1</voice><type>16th</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes></time-modification><stem>down</stem><beam number="1">continue</beam><beam number="2">continue</beam></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>4</duration><voice>1</voice><type>16th</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes></time-modification><stem>down</stem><beam number="1">end</beam><beam number="2">end</beam><notations><tuplet type="stop"/></notations></note>
+<note><unpitched><display-step>E</display-step><display-octave>5</display-octave></unpitched><duration>4</duration><voice>1</voice><type>16th</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes></time-modification><stem>down</stem><beam number="1">begin</beam><beam number="2">begin</beam><notations><tuplet type="start" bracket="yes" placement="below"/></notations></note>
+<note><unpitched><display-step>E</display-step><display-octave>5</display-octave></unpitched><duration>4</duration><voice>1</voice><type>16th</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes></time-modification><stem>down</stem><beam number="1">continue</beam><beam number="2">continue</beam></note>
+<note><unpitched><display-step>A</display-step><display-octave>4</display-octave></unpitched><duration>4</duration><voice>1</voice><type>16th</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes></time-modification><stem>down</stem><beam number="1">continue</beam><beam number="2">end</beam><notations><tuplet type="stop"/></notations></note>
+<note><unpitched><display-step>A</display-step><display-octave>4</display-octave></unpitched><duration>4</duration><voice>1</voice><type>16th</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes></time-modification><stem>down</stem><beam number="1">continue</beam><beam number="2">begin</beam><notations><tuplet type="start" bracket="yes" placement="below"/></notations></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>4</duration><voice>1</voice><type>16th</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes></time-modification><stem>down</stem><beam number="1">continue</beam><beam number="2">continue</beam></note>
+<note><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>4</duration><voice>1</voice><type>16th</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes></time-modification><stem>down</stem><beam number="1">end</beam><beam number="2">end</beam><notations><tuplet type="stop"/></notations></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><beam number="1">begin</beam></note>
+<note><chord/><unpitched><display-step>A</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+<note><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem><beam number="1">end</beam></note>
+<note><chord/><unpitched><display-step>A</display-step><display-octave>4</display-octave></unpitched><duration>12</duration><voice>1</voice><type>eighth</type><stem>down</stem></note>
+</measure>
+<measure number="67">
+<note><unpitched><display-step>A</display-step><display-octave>5</display-octave></unpitched><duration>96</duration><voice>1</voice><type>whole</type><stem>down</stem><notehead>x</notehead><notations><articulations><strong-accent placement="above" type="up"/></articulations></notations></note>
+<note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>96</duration><voice>1</voice><type>whole</type><stem>down</stem><notehead filled="yes">normal</notehead></note>
+<barline location="right"><bar-style>light-heavy</bar-style></barline>
+</measure>
+</part></score-partwise>
