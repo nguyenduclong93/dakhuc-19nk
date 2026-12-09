@@ -15,12 +15,12 @@
  "status": "needs-review",
  "sample": false,
  "source": {
-  "platform": "PDF + audio",
-  "url": "",
-  "video_type": "sheet-pdf",
-  "note": "Đàn Cá Gỗ OST. Logan gửi sheet PDF + bản nhạc không trống (12-09)."
+  "platform": "YouTube",
+  "url": "https://www.youtube.com/watch?v=7tgsdB-XNKA",
+  "video_type": "drum-lesson-audio",
+  "note": "Sheet PDF Woodymusic + bản nhạc không trống + audio bài học có trống (Tran Tin Drumlesson)."
  },
- "current_version": "v001",
+ "current_version": "v002",
  "cover": "cover.jpg",
  "groups": [
   "Nhạc Việt"
@@ -33,13 +33,54 @@
    "author": "pipeline",
    "created_at": "2026-12-10",
    "note": "Chép từ sheet PDF (Woodymusic / Tran Tin Drumlesson, MuseScore): đọc bằng mắt đủ 37 ô trên ảnh 600 dpi, ghi đúng cách ghi của sheet (ride, hi-hat mở ⊗, crash, ghost snare trong ngoặc, láy, liên ba, liên sáu, gạch rền, ký hiệu tay R/L). Tiếng: Nhạc = file \"no drum\" anh gửi; Trống = tiếng trống tổng hợp chơi đúng sheet (không có trống thật). Nhịp: ♩=72 đều, ô 1 bắt đầu ở 93.3 s của bài (trước đó trống nghỉ, sheet bắt đầu từ phiên khúc 2)."
+  },
+  {
+   "id": "v002",
+   "label": "Sửa ô 1, 2 + trống thật",
+   "file": "versions/v002.drum.json",
+   "author": "pipeline",
+   "created_at": "2026-12-10",
+   "note": "Sửa theo góp ý của anh: ô 2 có 3 nốt crash (× xuyên dòng phụ) bản trước chép nhầm thành ride; chữ R/L đặt riêng trên từng nốt như sheet; snare trong ngoặc vẽ nhỏ. Tiếng: dùng audio bài học có trống thật, khớp với bản không trống đến từng mẫu âm, nên Trống = bản có trống trừ đi bản không trống (sạch hơn tách bằng AI), Nhạc = bản không trống. Thời gian ô khớp tiếng trống thật: ♩=72, 335/418 nốt lệch dưới 50 ms (trung vị 13 ms)."
   }
  ],
  "duration": 255.092,
  "preview": {
-  "file": "preview.mp4",
+  "file": "preview_v2.mp4",
   "start": 130.0,
   "dur": 20,
   "how": "đầu điệp khúc (ô 12, đoạn B), nhạc nền + trống tổng hợp"
- }
+ },
+ "fixes": [
+  {
+   "from": "v001",
+   "to": "v002",
+   "bars": [
+    1,
+    2,
+    8,
+    9,
+    10,
+    12,
+    13,
+    14,
+    15,
+    16,
+    18,
+    19,
+    20,
+    22,
+    23,
+    24,
+    25,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33
+   ],
+   "at": "2026-12-10"
+  }
+ ]
 }
