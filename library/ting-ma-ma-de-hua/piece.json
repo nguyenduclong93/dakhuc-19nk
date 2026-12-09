@@ -1,0 +1,49 @@
+{
+ "id": "ting-ma-ma-de-hua",
+ "kind": "drum",
+ "title": "听妈妈的话",
+ "title_vi": "Nghe Lời Mẹ",
+ "artist": "周杰伦",
+ "cover_by": "Sheet trống: DRUMMATE",
+ "key": null,
+ "time_sig": "4/4",
+ "tempo": 93,
+ "measures": 106,
+ "difficulty": null,
+ "tags": [
+  "drum"
+ ],
+ "status": "reviewed",
+ "sample": false,
+ "source": {
+  "platform": "YouTube",
+  "url": "https://www.youtube.com/watch?v=PsuHRM4sf1w",
+  "video_type": "drum-sheet"
+ },
+ "current_version": "v001",
+ "cover": "cover.jpg",
+ "groups": [
+  "Jay Chou"
+ ],
+ "versions": [
+  {
+   "id": "v001",
+   "label": "Chép từ sheet video",
+   "file": "versions/v001.drum.json",
+   "author": "pipeline",
+   "created_at": "2026-12-09",
+   "note": "Chép lại từ sheet trong video: đọc bằng mắt đủ 106 ô theo đúng thứ tự video hiện (đoạn nhắc lại, khung 1./2.), có liên 6, liên 3, chấm dôi, dấu o mở và + đóng hi-hat, lời bài dưới ô như video. Tiếng gốc tách thành Trống và Nhạc (2 lượt: BS-RoFormer SW + htdemucs_ft). Khớp tiếng trống tách: 825/874 nốt trong 50 ms, lệch trung vị 4.5 ms, 93 bpm đều."
+  }
+ ],
+ "duration": 273.6,
+ "preview": {
+  "file": "preview.mp4",
+  "start": 55.15,
+  "dur": 20,
+  "how": "điệp khúc đầu tiên 听妈妈的话 (ô 23)"
+ },
+ "blobs": {
+  "audio/music.mp4": "/_blob/ec1bbe056df9d92a7eeea1ab24464cfd",
+  "audio/drums.mp4": "/_blob/adfb33bd9e5a32136535ef98d846e3e4"
+ }
+}
