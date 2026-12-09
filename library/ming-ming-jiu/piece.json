@@ -1,0 +1,45 @@
+{
+ "id": "ming-ming-jiu",
+ "kind": "drum",
+ "title": "明明就",
+ "title_vi": "Minh Minh Tựu",
+ "artist": "周杰伦",
+ "cover_by": "Sheet trống: 陈老师",
+ "key": null,
+ "time_sig": "4/4",
+ "tempo": 56.5,
+ "measures": 59,
+ "difficulty": null,
+ "tags": [
+  "drum"
+ ],
+ "status": "needs-review",
+ "sample": false,
+ "source": {
+  "platform": "YouTube",
+  "url": "https://www.youtube.com/watch?v=7KzkLpCvCWA",
+  "video_type": "drum-sheet"
+ },
+ "current_version": "v001",
+ "cover": "cover.jpg",
+ "groups": [
+  "Jay Chou"
+ ],
+ "versions": [
+  {
+   "id": "v001",
+   "label": "Chép từ sheet video",
+   "file": "versions/v001.drum.json",
+   "author": "pipeline",
+   "created_at": "2026-12-10",
+   "note": "Chép lại từ sheet trong video: đọc bằng mắt đủ 59 ô (13 ô nghỉ đầu như video; cross-stick, crash 2 ngồi trên dòng phụ ở 13 chỗ, crash rung nối dây, láy, dấu o mở hi-hat, hi-hat chân ô 58). Tiếng gốc tách thành Trống và Nhạc (BS-RoFormer SW + htdemucs_ft). Khớp tiếng trống tách: 341/405 nốt trong 50 ms, lệch trung vị 10 ms."
+  }
+ ],
+ "duration": 258.368,
+ "preview": {
+  "file": "preview.mp4",
+  "start": 218.34,
+  "dur": 20,
+  "how": "đoạn lặp lại nhiều nhất (SSM chroma) + ranh giới đoạn (Foote), khớp ô 52"
+ }
+}
