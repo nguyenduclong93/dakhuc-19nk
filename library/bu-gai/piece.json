@@ -1,0 +1,45 @@
+{
+ "id": "bu-gai",
+ "kind": "drum",
+ "title": "不該",
+ "title_vi": "Không Nên",
+ "artist": "周杰倫, 張惠妹",
+ "cover_by": "Sheet trống: PoppingCharlie",
+ "key": null,
+ "time_sig": "4/4",
+ "tempo": 75,
+ "measures": 88,
+ "difficulty": null,
+ "tags": [
+  "drum"
+ ],
+ "status": "reviewed",
+ "sample": false,
+ "source": {
+  "platform": "YouTube",
+  "url": "https://www.youtube.com/watch?v=NF6-wy_dCIo",
+  "video_type": "drum-sheet"
+ },
+ "current_version": "v001",
+ "cover": "cover.jpg",
+ "groups": [
+  "Jay Chou"
+ ],
+ "versions": [
+  {
+   "id": "v001",
+   "file": "versions/v001.drum.json",
+   "author": "pipeline",
+   "created_at": "2026-12-09",
+   "label": "Chép từ sheet video",
+   "note": "Chép từ nửa đầu video (có trống): đọc bằng mắt đủ 88 ô trên ảnh làm nét x4, so từng dòng với video. Ghi đúng cách ghi của video (crash là × xuyên dòng phụ, o = hi-hat mở, liên sáu, gạch rền, láy). Phần Nhạc lấy từ nửa sau không trống của chính video (đã lọc tiếng metronome); lưới ô theo metronome 75 bpm. Khớp tiếng trống tách: 724/735 nốt lệch dưới 50 ms (kick 182/184, snare/tom 225/226, crash 37/38, hi-hat 280/287), trung vị 10 ms."
+  }
+ ],
+ "preview": {
+  "file": "preview.mp4",
+  "start": 102.23,
+  "dur": 20,
+  "how": "điệp khúc đầu (ô 33); SSM gợi ý 118 s giữa điệp khúc, lấy đầu đoạn"
+ },
+ "duration": 282.0
+}
