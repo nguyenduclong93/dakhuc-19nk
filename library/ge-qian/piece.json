@@ -41,5 +41,9 @@
   "start": 177.51,
   "dur": 20,
   "how": "điệp khúc ô 46 (hi-hat mở), chọn tay"
+ },
+ "blobs": {
+  "audio/drums.mp4": "/_blob/63c5ea01a1527dad8f5209c3fcc0b26f",
+  "audio/music.mp4": "/_blob/0e6e67edf07d87f2e04291d3c003357f"
  }
 }

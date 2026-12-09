@@ -82,5 +82,11 @@
    ],
    "at": "2026-12-10"
   }
- ]
+ ],
+ "blobs": {
+  "audio/drums.mp4": "/_blob/535f9e0b4edc70c4ef556f793e4816f4",
+  "audio/drums_v2.mp4": "/_blob/27fbc8423e8e84e85f6ac4049ba0b076",
+  "audio/music.mp4": "/_blob/c31709f8df04a87812c1e90cd0d6e7b2",
+  "audio/music_v2.mp4": "/_blob/31564dc9d21f8846da71acfc094ead24"
+ }
 }

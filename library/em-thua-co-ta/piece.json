@@ -40,5 +40,9 @@
   "start": 61.28,
   "dur": 20,
   "how": "đoạn lặp lại nhiều nhất (SSM chroma) + ranh giới đoạn, khớp ô 35 (vào điệp khúc)"
+ },
+ "blobs": {
+  "audio/drums.mp4": "/_blob/6fb76e3b09433df23ca6b1bb0f518d20",
+  "audio/music.mp4": "/_blob/3729b89e53275e5733b9f523273597c0"
  }
 }

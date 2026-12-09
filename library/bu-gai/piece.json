@@ -41,5 +41,9 @@
   "dur": 20,
   "how": "điệp khúc đầu (ô 33); SSM gợi ý 118 s giữa điệp khúc, lấy đầu đoạn"
  },
- "duration": 282.0
+ "duration": 282.0,
+ "blobs": {
+  "audio/drums.mp4": "/_blob/661484d002f69d3fca1d7ca362a942e2",
+  "audio/music.mp4": "/_blob/0de1f4c9d68331569dda361e5cdfea9a"
+ }
 }

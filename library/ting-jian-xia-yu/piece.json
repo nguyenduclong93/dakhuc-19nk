@@ -41,5 +41,9 @@
   "start": 83.51,
   "dur": 20,
   "how": "điệp khúc đầu (ô 30)"
+ },
+ "blobs": {
+  "audio/drums.mp4": "/_blob/0348cc2af2d72f64eea696072a7c7dfc",
+  "audio/music.mp4": "/_blob/3316fdc5cd18bf30acc2e738d44efafa"
  }
 }

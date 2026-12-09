@@ -41,5 +41,9 @@
   "start": 144.68,
   "dur": 20,
   "how": "đầu điệp khúc (ô 46, crash)"
+ },
+ "blobs": {
+  "audio/drums.mp4": "/_blob/5b738b9c8be14d4ee4a545e60fc23d25",
+  "audio/music.mp4": "/_blob/93bd91b2d84d61399c67e02bfb399bf4"
  }
 }
