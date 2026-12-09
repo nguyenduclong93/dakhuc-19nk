@@ -1,0 +1,49 @@
+{
+ "id": "bu-neng-shuo-de-mi-mi",
+ "kind": "drum",
+ "title": "不能说的秘密（新版）",
+ "title_vi": "Bí Mật Không Thể Nói (Bản mới)",
+ "artist": "周杰伦",
+ "cover_by": "Sheet trống: 陈老师",
+ "key": null,
+ "time_sig": "4/4",
+ "tempo": 72,
+ "measures": 84,
+ "difficulty": null,
+ "tags": [
+  "drum"
+ ],
+ "status": "reviewed",
+ "sample": false,
+ "source": {
+  "platform": "YouTube",
+  "url": "https://www.youtube.com/watch?v=d1U0phxPuak",
+  "video_type": "drum-sheet"
+ },
+ "current_version": "v001",
+ "cover": "cover.jpg",
+ "groups": [
+  "Jay Chou"
+ ],
+ "versions": [
+  {
+   "id": "v001",
+   "label": "Chép từ sheet video",
+   "file": "versions/v001.drum.json",
+   "author": "pipeline",
+   "created_at": "2026-12-10",
+   "note": "Chép lại từ sheet trong video: đọc bằng mắt đủ 84 ô (soát từng ⊗ crash / crash 2 theo dòng phụ, dấu o mở hi-hat, láy, khung chữ Half Open / Full Open, vạch kép như video). Tiếng gốc tách thành Trống và Nhạc (BS-RoFormer SW + htdemucs_ft lượt 2). Khớp tiếng trống tách: 457/494 nốt trong 50 ms, lệch trung vị 9 ms; nhịp đều 72."
+  }
+ ],
+ "duration": 296.96,
+ "preview": {
+  "file": "preview.mp4",
+  "start": 200.4,
+  "dur": 20,
+  "how": "ô 61 (Full Open), chọn tay"
+ },
+ "blobs": {
+  "audio/music.mp4": "/_blob/204cccdbfa1d4de4b73204dae83cff2d",
+  "audio/drums.mp4": "/_blob/573b2469d3c7baaaedc3fc03ca18a4fe"
+ }
+}
