@@ -1,0 +1,45 @@
+{
+ "id": "phep-mau",
+ "kind": "drum",
+ "title": "Phép Màu",
+ "artist": "MAYDAYs, Minh Tốc",
+ "cover_by": "Sheet trống: Woodymusic (Tran Tin Drumlesson)",
+ "key": null,
+ "time_sig": "4/4",
+ "tempo": 72,
+ "measures": 39,
+ "difficulty": null,
+ "tags": [
+  "drum"
+ ],
+ "status": "needs-review",
+ "sample": false,
+ "source": {
+  "platform": "PDF + audio",
+  "url": "",
+  "video_type": "sheet-pdf",
+  "note": "Đàn Cá Gỗ OST. Logan gửi sheet PDF + bản nhạc không trống (12-09)."
+ },
+ "current_version": "v001",
+ "cover": "cover.jpg",
+ "groups": [
+  "Nhạc Việt"
+ ],
+ "versions": [
+  {
+   "id": "v001",
+   "label": "Chép từ sheet PDF",
+   "file": "versions/v001.drum.json",
+   "author": "pipeline",
+   "created_at": "2026-12-10",
+   "note": "Chép từ sheet PDF (Woodymusic / Tran Tin Drumlesson, MuseScore): đọc bằng mắt đủ 37 ô trên ảnh 600 dpi, ghi đúng cách ghi của sheet (ride, hi-hat mở ⊗, crash, ghost snare trong ngoặc, láy, liên ba, liên sáu, gạch rền, ký hiệu tay R/L). Tiếng: Nhạc = file \"no drum\" anh gửi; Trống = tiếng trống tổng hợp chơi đúng sheet (không có trống thật). Nhịp: ♩=72 đều, ô 1 bắt đầu ở 93.3 s của bài (trước đó trống nghỉ, sheet bắt đầu từ phiên khúc 2)."
+  }
+ ],
+ "duration": 255.092,
+ "preview": {
+  "file": "preview.mp4",
+  "start": 130.0,
+  "dur": 20,
+  "how": "đầu điệp khúc (ô 12, đoạn B), nhạc nền + trống tổng hợp"
+ }
+}
