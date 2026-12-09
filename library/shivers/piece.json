@@ -20,7 +20,7 @@
   "url": "https://www.youtube.com/watch?v=Il0S8BoucSA",
   "video_type": "audio-only"
  },
- "current_version": "v001",
+ "current_version": "v002",
  "cover": "cover.jpg",
  "groups": [
   "Nhạc Âu Mỹ"
@@ -33,6 +33,14 @@
    "author": "pipeline",
    "created_at": "2026-12-09",
    "note": "Sheet trắng để tự soạn: 132 ô 4/4, ♩=141 (đo từ tiếng trống tách, lệch trung vị 4 ms), 4 ô một dòng, mỗi đoạn bắt đầu dòng mới. Tên đoạn suy từ giọng hát và trống tách: Mở đầu 1-4 (chưa có trống), Dạo đầu 5-12, Phiên khúc 1 13-28, Tiền điệp khúc 1 29-36, Điệp khúc 1 37-52, Phiên khúc 2 53-68, Tiền điệp khúc 2 69-76, Điệp khúc 2 77-92, Cầu nối 93-108, Điệp khúc cuối 109-132. Trống nghỉ hẳn ở ô 84 và 109. Tiếng gốc tách Trống / Nhạc (BS-RoFormer SW)."
+  },
+  {
+   "id": "v002",
+   "label": "Tách trống kỹ hơn",
+   "file": "versions/v002.drum.json",
+   "author": "pipeline",
+   "created_at": "2026-12-09",
+   "note": "Giống v001 (sheet trắng để soạn), chỉ đổi tiếng tách: lượt 1 BS-RoFormer SW, lượt 2 htdemucs_ft chạy trên phần Nhạc còn lại để gom trống bị sót (chỉ giữ phần tiếng gõ). Stem Trống to hơn khoảng 4,5 dB, phần Nhạc còn ít trống hơn hẳn."
   }
  ],
  "duration": 237.842
