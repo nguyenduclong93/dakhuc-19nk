@@ -1,0 +1,45 @@
+{
+ "id": "ge-qian",
+ "kind": "drum",
+ "title": "搁浅（新版）",
+ "title_vi": "Mắc Cạn (Bản mới)",
+ "artist": "周杰伦",
+ "cover_by": "Sheet trống: 陈老师",
+ "key": null,
+ "time_sig": "4/4",
+ "tempo": 61.5,
+ "measures": 56,
+ "difficulty": null,
+ "tags": [
+  "drum"
+ ],
+ "status": "reviewed",
+ "sample": false,
+ "source": {
+  "platform": "YouTube",
+  "url": "https://www.youtube.com/watch?v=z_3wEO_h7Z0",
+  "video_type": "drum-sheet"
+ },
+ "current_version": "v001",
+ "cover": "cover.jpg",
+ "groups": [
+  "Jay Chou"
+ ],
+ "versions": [
+  {
+   "id": "v001",
+   "label": "Chép từ sheet video",
+   "file": "versions/v001.drum.json",
+   "author": "pipeline",
+   "created_at": "2026-12-09",
+   "note": "Chép lại từ sheet trong video: đọc bằng mắt đủ 56 ô (soát từng ⊗ crash / crash 2, dấu o mở hi-hat, láy, móc tam, vạch kép như video). Tiếng gốc tách thành Trống và Nhạc (BS-RoFormer SW + htdemucs_ft lượt 2). Khớp tiếng trống tách: 369/392 nốt trong 50 ms, lệch trung vị 10 ms; crash 31/31, snare/tom 115/116, kick 169/174."
+  }
+ ],
+ "duration": 262.3,
+ "preview": {
+  "file": "preview.mp4",
+  "start": 177.51,
+  "dur": 20,
+  "how": "điệp khúc ô 46 (hi-hat mở), chọn tay"
+ }
+}
