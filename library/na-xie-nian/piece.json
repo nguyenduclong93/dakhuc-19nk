@@ -20,7 +20,7 @@
   "url": "https://www.youtube.com/watch?v=abbsS_OPHq8",
   "video_type": "drum-sheet"
  },
- "current_version": "v005",
+ "current_version": "v006",
  "cover": "cover.jpg",
  "groups": [
   "Nhạc Trung"
@@ -65,6 +65,14 @@
    "author": "pipeline",
    "created_at": "2026-12-07",
    "note": "Sửa các ô anh đánh dấu: ô 52, 94, 110 là crash 2 (× trên dòng phụ) chứ không phải crash ✱; ô 52 gạch nối ⊗ với × qua phách như ảnh; ô 110 bỏ dấu lặng chân thừa ở phách 4; nghỉ nhiều ô (ô 48) vẽ thanh ngang như ảnh. Ô 73, 77, 108 em so với ảnh nét và tiếng trống chưa thấy lệch."
+  },
+  {
+   "id": "v006",
+   "label": "Sửa ô 85, 90, 98 (crash 2)",
+   "file": "versions/v006.drum.json",
+   "author": "pipeline",
+   "created_at": "2026-12-09",
+   "note": "Sửa ô anh đánh dấu 90 và soát cả bài cùng lỗi: ô 85 (phách 3), 90 (phách 2), 98 (phách 4) là crash 2 (× ngồi trên dòng phụ) chứ không phải crash (× có dòng phụ gạch ngang giữa). Ô 86 so ảnh nét và tiếng trống không thấy lệch."
   }
  ],
  "fixes": [
@@ -100,6 +108,15 @@
     110
    ],
    "at": "2026-12-07"
+  },
+  {
+   "from": "v005",
+   "to": "v006",
+   "bars": [
+    86,
+    90
+   ],
+   "at": "2026-12-09"
   }
  ],
  "duration": 371.2
