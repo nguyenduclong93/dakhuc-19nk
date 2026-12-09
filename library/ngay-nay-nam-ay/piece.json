@@ -1,0 +1,45 @@
+{
+ "id": "ngay-nay-nam-ay",
+ "kind": "drum",
+ "title": "Ngày Này Năm Ấy (dễ)",
+ "artist": "Việt Anh",
+ "cover_by": "Sheet trống: Duy Hải Drums (Rock, bản dễ)",
+ "key": null,
+ "time_sig": "4/4",
+ "tempo": 140,
+ "measures": 134,
+ "difficulty": "easy",
+ "tags": [
+  "drum",
+  "easy"
+ ],
+ "status": "reviewed",
+ "sample": false,
+ "source": {
+  "platform": "YouTube",
+  "url": "https://www.youtube.com/watch?v=npmTC9og8mY",
+  "video_type": "drum-sheet"
+ },
+ "current_version": "v001",
+ "cover": "cover.jpg",
+ "groups": [
+  "Nhạc Việt"
+ ],
+ "versions": [
+  {
+   "id": "v001",
+   "label": "Chép từ sheet video",
+   "file": "versions/v001.drum.json",
+   "author": "pipeline",
+   "created_at": "2026-12-10",
+   "note": "Chép lại từ sheet trong video (bản dễ, cuộn ngang): đọc bằng mắt đủ 134 ô, chia dòng 4 ô theo đoạn Intro, A1, B1, Solo. Giữ chữ S/1/2/3/R/S+3, choke, lời, dấu tăng dần như video. Tiếng gốc tách Trống và Nhạc (2 lượt). Khớp tiếng trống tách: 591/593 nốt trong 50 ms, lệch trung vị 6 ms."
+  }
+ ],
+ "duration": 230.4,
+ "preview": {
+  "file": "preview.mp4",
+  "start": 188.49,
+  "dur": 20,
+  "how": "đoạn lặp lại nhiều nhất (SSM chroma) + ranh giới đoạn (Foote), khớp ô 111"
+ }
+}
