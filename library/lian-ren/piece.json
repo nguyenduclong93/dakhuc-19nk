@@ -20,7 +20,7 @@
   "url": "https://www.youtube.com/watch?v=xjdKom4UHwE",
   "video_type": "drum-sheet"
  },
- "current_version": "v002",
+ "current_version": "v003",
  "cover": "cover.jpg",
  "groups": [
   "Nhạc Trung"
@@ -41,6 +41,14 @@
    "author": "pipeline",
    "created_at": "2026-12-09",
    "note": "Ô 60 phách 4: chân đánh ở móc kép thứ 2 và thứ 4, so le với trống lẫy (lặng móc kép ẩn đầu phách). Ô 62, 64, 66 nốt cuối là × trên dòng phụ (crash 2, B5), không phải crash A5; ô 64 anh chưa đánh dấu nhưng cùng lỗi."
+  },
+  {
+   "id": "v003",
+   "label": "Sửa ô 62",
+   "file": "versions/v003.drum.json",
+   "author": "pipeline",
+   "created_at": "2026-12-10",
+   "note": "Ô 62 phách 4 (chân): lặng móc kép, móc kép, móc đơn như ảnh (bản trước ghi móc đơn rồi móc kép, chân cuối lệch sang móc kép thứ 4). Tiếng chân tách ra cũng ở móc kép thứ 2 và thứ 3. Đã so lại cả 11 dòng ở cỡ lớn, không còn chỗ lệch."
   }
  ],
  "duration": 275.923,
@@ -55,6 +63,14 @@
     66
    ],
    "at": "2026-12-09"
+  },
+  {
+   "from": "v002",
+   "to": "v003",
+   "bars": [
+    62
+   ],
+   "at": "2026-12-10"
   }
  ],
  "preview": {
