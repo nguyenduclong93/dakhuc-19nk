@@ -1,0 +1,45 @@
+{
+ "id": "ting-jian-xia-yu",
+ "kind": "drum",
+ "title": "听见下雨的声音",
+ "title_vi": "Nghe Thấy Tiếng Mưa Rơi",
+ "artist": "周杰伦",
+ "cover_by": "Sheet trống: 陈老师 (Good Sheet Music – Drums)",
+ "key": null,
+ "time_sig": "4/4",
+ "tempo": 86,
+ "measures": 95,
+ "difficulty": null,
+ "tags": [
+  "drum"
+ ],
+ "status": "needs-review",
+ "sample": false,
+ "source": {
+  "platform": "YouTube",
+  "url": "https://www.youtube.com/watch?v=UcwB9m91i8Q",
+  "video_type": "drum-sheet"
+ },
+ "current_version": "v001",
+ "cover": "cover.jpg",
+ "groups": [
+  "Jay Chou"
+ ],
+ "versions": [
+  {
+   "id": "v001",
+   "label": "Chép từ sheet video",
+   "file": "versions/v001.drum.json",
+   "author": "pipeline",
+   "created_at": "2026-12-09",
+   "note": "Chép lại từ sheet trong video: đọc bằng mắt đủ 95 ô (ô 1-11 và 55-56 nghỉ nhiều ô, ô 79 là 2/4; crash và crash 2 phân biệt theo dòng phụ, nốt ngoặc, dấu o mở hi-hat như video). Tiếng gốc tách Trống / Nhạc (2 lượt: BS-RoFormer SW + htdemucs_ft). Khớp tiếng trống tách: 640/776 nốt trong 50 ms, lệch trung vị 9 ms, ♩=86 đều."
+  }
+ ],
+ "duration": 279.638,
+ "preview": {
+  "file": "preview.mp4",
+  "start": 83.51,
+  "dur": 20,
+  "how": "điệp khúc đầu (ô 30)"
+ }
+}
