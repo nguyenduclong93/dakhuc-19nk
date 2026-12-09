@@ -20,7 +20,7 @@
   "url": "https://www.youtube.com/watch?v=0N8B8RxfLUw",
   "video_type": "drum-sheet"
  },
- "current_version": "v001",
+ "current_version": "v002",
  "cover": "cover.jpg",
  "groups": [
   "Nhạc Trung"
@@ -33,7 +33,26 @@
    "created_at": "2026-12-09",
    "label": "Chép từ sheet video",
    "note": "Chép từ ảnh sheet trong video: đọc bằng mắt đủ 58 ô trên ảnh làm nét, ghi đúng cách ghi của video (ký hiệu \"o\" hi-hat mở, láy, liên ba, gạch rền, nhấn, ô 2/4). Khớp tiếng trống tách: kick 132/135, snare/tom 141/154, crash 27/27 nốt, lệch trung vị 6 ms."
+  },
+  {
+   "id": "v002",
+   "label": "Hiện đủ dấu o",
+   "file": "versions/v002.drum.json",
+   "author": "pipeline",
+   "created_at": "2026-12-09",
+   "note": "Dữ liệu giữ nguyên bản v001 (so ảnh ô 27, 54 không thấy chép sai). Lỗi là dấu o mở hi-hat bị cắt ở mép trên dòng; app đã sửa để hiện đủ."
   }
  ],
- "duration": 249.429
+ "duration": 249.429,
+ "fixes": [
+  {
+   "from": "v001",
+   "to": "v002",
+   "bars": [
+    27,
+    54
+   ],
+   "at": "2026-12-09"
+  }
+ ]
 }

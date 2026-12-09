@@ -2,3 +2,12 @@
 .dk-back,.dk-new{position:fixed;z-index:9999;top:10px;font:600 15px/1 Lato,sans-serif;border-radius:999px;padding:10px 14px;text-decoration:none;border:0}
 .dk-back{left:8px;background:#f1efea;color:#111}
 .dk-new{top:auto;bottom:14px;right:14px;background:#f1efea;color:#111}
+/* 12-09 thanh đoạn của bài (mở từ "Soạn bài này") */
+body.dk-has-secs{padding-bottom:84px}
+.dk-secs{position:fixed;z-index:9998;left:0;right:0;bottom:0;display:flex;gap:6px;overflow-x:auto;padding:8px 150px 10px 8px;background:#1b1d22;box-shadow:0 -2px 10px rgba(0,0,0,.25);-webkit-overflow-scrolling:touch}
+.dk-sec{flex:0 0 auto;display:flex;flex-direction:column;align-items:flex-start;min-height:52px;padding:6px 12px;border:0;border-radius:10px;background:#2a2e36;color:#e8e5de;font:600 14px/1.2 Lato,sans-serif;cursor:pointer}
+.dk-sec small{font-weight:400;font-size:12px;color:#9aa1ac;margin-top:2px}
+.dk-sec.done b::after{content:" ●";color:#d3b06a;font-size:10px}
+.dk-sec.on{background:#d3b06a;color:#1a1508}.dk-sec.on small{color:#3b2f12}
+.dk-copy{flex:0 0 auto;min-height:52px;border-radius:10px;border:0;background:#2a2e36;color:#e8e5de;font:14px Lato,sans-serif;padding:0 10px}
+body.dk-has-secs .dk-new{bottom:84px;z-index:9999}

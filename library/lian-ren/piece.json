@@ -20,7 +20,7 @@
   "url": "https://www.youtube.com/watch?v=xjdKom4UHwE",
   "video_type": "drum-sheet"
  },
- "current_version": "v001",
+ "current_version": "v002",
  "cover": "cover.jpg",
  "groups": [
   "Nhạc Trung"
@@ -33,7 +33,28 @@
    "created_at": "2026-12-09",
    "label": "Sheet chép lại",
    "note": "Chép tay từ ảnh sheet 1080p trong video (đã làm nét Real-ESRGAN): đọc bằng mắt đủ 72 ô, gồm 4 đoạn nghỉ nhiều ô (8, 12, 7, 7), liên ba ô 36, cross-stick ô 37-43, láy ô 52, móc tam ô 60, 62, 64; mọi ô đủ nhịp, so từng dòng với ảnh video. Đối chiếu tiếng trống tách: 461/472 nốt khớp, lệch trung vị 5 ms. Trống bắt đầu từ ô 29."
+  },
+  {
+   "id": "v002",
+   "label": "Sửa ô 60, 62, 64, 66",
+   "file": "versions/v002.drum.json",
+   "author": "pipeline",
+   "created_at": "2026-12-09",
+   "note": "Ô 60 phách 4: chân đánh ở móc kép thứ 2 và thứ 4, so le với trống lẫy (lặng móc kép ẩn đầu phách). Ô 62, 64, 66 nốt cuối là × trên dòng phụ (crash 2, B5), không phải crash A5; ô 64 anh chưa đánh dấu nhưng cùng lỗi."
   }
  ],
- "duration": 275.923
+ "duration": 275.923,
+ "fixes": [
+  {
+   "from": "v001",
+   "to": "v002",
+   "bars": [
+    60,
+    62,
+    64,
+    66
+   ],
+   "at": "2026-12-09"
+  }
+ ]
 }

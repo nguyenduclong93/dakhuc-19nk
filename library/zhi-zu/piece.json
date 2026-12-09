@@ -20,7 +20,7 @@
   "url": "https://www.youtube.com/watch?v=cDn9PfFQClU",
   "video_type": "drum-sheet"
  },
- "current_version": "v001",
+ "current_version": "v002",
  "cover": "cover.jpg",
  "groups": [
   "Nhạc Trung"
@@ -33,7 +33,30 @@
    "author": "pipeline",
    "created_at": "2026-12-09",
    "note": "Chép lại từ sheet trong video: đọc bằng mắt đủ 98 ô (có 2 ô 2/4, láy, liên ba, rền, nốt ngoặc, dấu o mở hi-hat như video). Tiếng gốc tách thành Trống và Nhạc (BS-RoFormer SW). Khớp tiếng trống tách: 636/802 nốt trong 50 ms, lệch trung vị 14 ms."
+  },
+  {
+   "id": "v002",
+   "label": "Sửa ô 93, dòng cuối",
+   "file": "versions/v002.drum.json",
+   "author": "pipeline",
+   "created_at": "2026-12-09",
+   "note": "Ô 93 phách 3 sửa theo ảnh: ride móc kép, trống lẫy móc kép, ride móc đơn (bản cũ ghi móc đơn trước). Dòng cuối (ô 95-98) căn lại đúng vạch nhịp như ảnh. Ô 9, 75, 76, 83 chép đúng; lỗi là dấu o và gạch nối bị cắt ở mép dòng, đã sửa trong app."
   }
  ],
- "duration": 317.9
+ "duration": 317.9,
+ "fixes": [
+  {
+   "from": "v001",
+   "to": "v002",
+   "bars": [
+    9,
+    75,
+    76,
+    83,
+    93,
+    95
+   ],
+   "at": "2026-12-09"
+  }
+ ]
 }
