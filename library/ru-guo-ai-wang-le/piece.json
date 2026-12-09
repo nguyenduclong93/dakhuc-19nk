@@ -41,5 +41,9 @@
   "start": 130.5,
   "dur": 20,
   "how": "đoạn lặp lại nhiều nhất (SSM chroma), dời tới đầu đoạn điệp khúc ô 40 (vạch kép trong sheet)"
+ },
+ "blobs": {
+  "audio/music.mp4": "/_blob/4c1e79c44b82db48caeeb2b463856c9b",
+  "audio/drums.mp4": "/_blob/6d809f82ee9c43e99b9b4eadc20598b3"
  }
 }
