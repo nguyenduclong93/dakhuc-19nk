@@ -21,7 +21,8 @@
    "confidence": "versions/v002.confidence.json",
    "label": "Sửa gạch nối móc",
    "hands": "versions/v002.hands.json",
-   "parent": "v001"
+   "parent": "v001",
+   "perf": "versions/v002.perf.json"
   }
  ],
  "tags": [

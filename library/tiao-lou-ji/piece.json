@@ -43,7 +43,8 @@
    "confidence": "versions/v004.confidence.json",
    "label": "Sửa ô 2 + gạch nối",
    "parent": "v003",
-   "hands": "versions/v004.hands.json"
+   "hands": "versions/v004.hands.json",
+   "perf": "versions/v004.perf.json"
   }
  ],
  "tags": [
