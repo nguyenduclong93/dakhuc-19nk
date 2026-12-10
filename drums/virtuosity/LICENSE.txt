@@ -1,0 +1,5 @@
+Drum samples: Virtuosity Drums by Versilian Studios (drummer Austin McMahon, recorded at Virtuosity Musical Instruments, Boston),
+https://github.com/sfzinstruments/virtuosity_drums
+License: CC0 1.0 Universal (public domain dedication). Credit given as a courtesy.
+Changes: overhead + room (+ close kick/snare) mics mixed to stereo, 5 velocity layers x 2 takes per instrument picked by loudness,
+trimmed, faded, MP3 128k. High tom pitched down 3 semitones for the middle tom.

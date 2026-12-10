@@ -1,0 +1,4 @@
+Drum samples: Swirly Drums by Karoryfer Samples (all drums played with brushes), https://shop.karoryfer.com/pages/free-swirly-drums
+License: CC0 1.0 Universal (public domain dedication). Credit given as a courtesy.
+Changes: close + "wet" ambience mics mixed to stereo, 5 velocity layers x 2 takes per instrument picked by loudness,
+trimmed, faded, MP3 128k.
