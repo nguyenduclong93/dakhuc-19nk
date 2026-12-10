@@ -1,0 +1,47 @@
+{
+ "id": "dk-vai-lan-don-dua",
+ "profile": "duong",
+ "added": "2026-12-10T13:56:20Z",
+ "versions": [
+  {
+   "id": "v001",
+   "file": "versions/v001.musicxml",
+   "author": "pipeline",
+   "created_at": "2026-12-10",
+   "note": "Chép từ bản MIDI Dương tự thu (đàn tự do, rubato nặng, bỏ 894 s im lặng đầu file). Phách dò lại bằng quy hoạch động theo độ khớp lưới (nốt trong mỗi phách phải nằm trên lưới móc kép hoặc liên ba), rồi khớp lại tempo từng phách theo bản nhạc đã lượng tử, 3 vòng. Nhịp 4/4, khoảng 58 phách/phút, 22 ô, Son thứ, kết Son trưởng. 206/274 cụm nốt lệch ≤50 ms, 265/274 lệch ≤100 ms so với bản thu. Giữ đủ 100% nốt (đã gộp 5 nốt bấm đúp). Hợp âm tự nhận từng nửa ô.",
+   "label": "Từ MIDI tự thu"
+  }
+ ],
+ "title": "Vài Lần Đón Đưa",
+ "artist": "Soobin Hoàng Sơn",
+ "cover_by": "Dương Kylie (tự thu MIDI)",
+ "key": "Son thứ",
+ "time_sig": "4/4",
+ "tempo": 58,
+ "measures": 22,
+ "difficulty": null,
+ "tags": [
+  "piano"
+ ],
+ "status": "needs-review",
+ "sample": false,
+ "source": {
+  "platform": "MIDI tự thu",
+  "file": "Vai_lan_don_dua.mid",
+  "video_type": "midi",
+  "midi": "source.mid"
+ },
+ "current_version": "v001",
+ "cover": "cover.jpg",
+ "cover_src": "Deezer: Soobin Hoàng Sơn - Vài Lần Đón Đưa (single)",
+ "groups": [
+  "Nhạc Việt"
+ ],
+ "moods": [],
+ "preview": {
+  "file": "preview.mp4",
+  "start": 52.48,
+  "dur": 20,
+  "how": "dựng từ bản MIDI gốc của Dương (lực bấm + pedal) bằng bộ tiếng Salamander, đoạn dày và vang nhất"
+ }
+}
