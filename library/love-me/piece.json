@@ -1,0 +1,48 @@
+{
+ "id": "love-me",
+ "versions": [
+  {
+   "id": "v001",
+   "file": "versions/v001.auto.musicxml",
+   "author": "pipeline",
+   "created_at": "2026-12-10",
+   "note": "Sheet trong video là gốc: ghép dải sheet cuộn ngang, đọc bằng mắt đủ 70/70 ô (trường độ, dấu nối, nốt hoa mỹ, liên ba, rải, 8va, đổi khoá, gạch nối theo đúng sheet). Đối chiếu tiếng trong video: 99,4% nốt có tiếng đúng cao độ đúng lúc, không thấy nốt nào bị sót. Nhịp 70 đều như video. Đủ hợp âm từng ô. Video không có tay người chơi nên chưa có bàn tay.",
+   "label": "Theo sheet + hợp âm"
+  }
+ ],
+ "title": "Love Me",
+ "artist": "Yiruma",
+ "cover_by": "이상한 나라의 시드뮤 (YouTube)",
+ "key": "Fa trưởng",
+ "time_sig": "4/4",
+ "tempo": 70,
+ "measures": 70,
+ "difficulty": null,
+ "tags": [
+  "piano",
+  "new-age"
+ ],
+ "status": "needs-review",
+ "sample": false,
+ "source": {
+  "platform": "YouTube",
+  "url": "https://www.youtube.com/watch?v=3s2wQyOXGMU",
+  "video_type": "sheet-on-screen"
+ },
+ "current_version": "v001",
+ "cover": "cover.jpg",
+ "cover_src": "iTunes: Yiruma 2nd Album 'First Love' (2001)",
+ "groups": [
+  "Yiruma"
+ ],
+ "moods": [
+  "Trong trẻo",
+  "Lãng mạn"
+ ],
+ "preview": {
+  "file": "preview.mp4",
+  "start": 165.18,
+  "dur": 20,
+  "how": "đầu ô 50, vào đoạn điệp khúc lần hai (SSM chroma gợi ý ô 54, lùi về đầu câu)"
+ }
+}
