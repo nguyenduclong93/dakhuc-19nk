@@ -1,0 +1,41 @@
+{
+ "id": "river-flows-in-you",
+ "versions": [
+  {
+   "id": "v001",
+   "file": "versions/v001.auto.musicxml",
+   "author": "pipeline",
+   "created_at": "2026-12-10",
+   "note": "Sheet trong video là gốc: đọc bằng mắt đủ 46/46 ô (trường độ, dấu nối, nốt hoa mỹ, rải, fermata, sắc thái, gạch nối theo đúng sheet). Cao độ đối chiếu nốt rơi: 839/839 nốt khớp, không thêm không bớt. Nhịp từng ô lấy theo video (bài chơi tự do, 56–78 bpm, chậm dần ở 4 ô cuối). Đủ hợp âm từng ô. Video Synthesia, không có tay người chơi nên chưa có bàn tay.",
+   "label": "Theo sheet + hợp âm"
+  }
+ ],
+ "title": "River Flows in You",
+ "artist": "Yiruma",
+ "cover_by": "TutorialsByHugo (YouTube)",
+ "key": "La trưởng",
+ "time_sig": "4/4",
+ "tempo": 70,
+ "measures": 46,
+ "difficulty": null,
+ "tags": ["piano", "new-age"],
+ "status": "needs-review",
+ "sample": false,
+ "source": {
+  "platform": "YouTube",
+  "url": "https://www.youtube.com/watch?v=lT5Xm8sc2YU",
+  "video_type": "sheet-on-screen"
+ },
+ "current_version": "v001",
+ "cover": "cover.jpg",
+ "cover_src": "iTunes: Yiruma 2nd Album 'First Love' (2001)",
+ "groups": ["Yiruma"],
+ "moods": ["Trong trẻo", "Lãng mạn"],
+ "review": "review/r001.json",
+ "preview": {
+  "file": "preview.mp4",
+  "start": 93.38,
+  "dur": 20,
+  "how": "đoạn lặp lại nhiều nhất (SSM chroma), bắt đầu ô 26"
+ }
+}
