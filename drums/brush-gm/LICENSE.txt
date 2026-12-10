@@ -1,0 +1,3 @@
+Drum samples: GeneralUser GS v2.0.3 by S. Christian Collins (https://www.schristiancollins.com/generaluser),
+drum kit preset rendered with FluidSynth at 5 velocities, MP3 128k.
+License: GeneralUser GS License v2.0: free to use without restriction, including in software projects; may be modified.
