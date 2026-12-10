@@ -1,0 +1,55 @@
+{
+ "id": "ride-with-me",
+ "title": "Ride With Me",
+ "title_vi": "Chở Em Đi",
+ "artist": "周杰伦 (Jay Chou)",
+ "cover_by": "Deezer (Secret OST)",
+ "key": "Rê trưởng",
+ "time_sig": "4/4",
+ "tempo": 104,
+ "measures": 36,
+ "difficulty": null,
+ "tags": [
+  "ost",
+  "c-pop",
+  "instrumental"
+ ],
+ "status": "needs-review",
+ "sample": false,
+ "source": {
+  "platform": "Sheet (Overture .ove)",
+  "url": "https://www.multistars.com",
+  "video_type": "sheet-file"
+ },
+ "current_version": "v001",
+ "versions": [
+  {
+   "id": "v001",
+   "file": "versions/v001.auto.musicxml",
+   "author": "pipeline",
+   "created_at": "2026-12-10",
+   "note": "Dựng từ sheet gốc chính thức (Overture .ove, OST phim 2007) chuyển sang MusicXML. Giữ nguyên 100% nốt và trường độ của sheet; chỉ thêm hợp âm từng ô (suy từ nốt hai tay, ưu tiên nốt trầm làm gốc) và bù dấu lặng cho ô thiếu nhịp. Không có video nên không dùng nốt rơi/bàn tay.",
+   "label": "Theo sheet gốc + hợp âm"
+  }
+ ],
+ "cover": "cover.jpg",
+ "groups": [
+  "OST"
+ ],
+ "film": {
+  "title": "不能说的秘密",
+  "title_vi": "Bí Mật Không Thể Nói",
+  "year": 2007
+ },
+ "film_track": 7,
+ "moods": [
+  "Rộn ràng",
+  "Vui"
+ ],
+ "preview": {
+  "file": "preview.mp4",
+  "start": 48.2,
+  "dur": 20,
+  "how": "đoạn RMS cao nhất 20s (nhạc synth từ sheet)"
+ }
+}

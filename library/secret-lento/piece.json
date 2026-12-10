@@ -1,0 +1,55 @@
+{
+ "id": "secret-lento",
+ "title": "不能说的秘密（慢板）",
+ "title_vi": "Bí Mật Không Thể Nói (Bản Chậm)",
+ "artist": "周杰伦 (Jay Chou)",
+ "cover_by": "Deezer (Secret OST)",
+ "key": "Mi thứ",
+ "time_sig": "4/4",
+ "tempo": 80,
+ "measures": 24,
+ "difficulty": null,
+ "tags": [
+  "ost",
+  "c-pop",
+  "instrumental"
+ ],
+ "status": "needs-review",
+ "sample": false,
+ "source": {
+  "platform": "Sheet (Overture .ove)",
+  "url": "https://www.multistars.com",
+  "video_type": "sheet-file"
+ },
+ "current_version": "v001",
+ "versions": [
+  {
+   "id": "v001",
+   "file": "versions/v001.auto.musicxml",
+   "author": "pipeline",
+   "created_at": "2026-12-10",
+   "note": "Dựng từ sheet gốc chính thức (Overture .ove, OST phim 2007) chuyển sang MusicXML. Giữ nguyên 100% nốt và trường độ của sheet; chỉ thêm hợp âm từng ô (suy từ nốt hai tay, ưu tiên nốt trầm làm gốc) và bù dấu lặng cho ô thiếu nhịp. Không có video nên không dùng nốt rơi/bàn tay.",
+   "label": "Theo sheet gốc + hợp âm"
+  }
+ ],
+ "cover": "cover.jpg",
+ "groups": [
+  "OST"
+ ],
+ "film": {
+  "title": "不能说的秘密",
+  "title_vi": "Bí Mật Không Thể Nói",
+  "year": 2007
+ },
+ "film_track": 18,
+ "moods": [
+  "Da diết",
+  "Lãng mạn"
+ ],
+ "preview": {
+  "file": "preview.mp4",
+  "start": 46.5,
+  "dur": 20,
+  "how": "đoạn RMS cao nhất 20s (nhạc synth từ sheet)"
+ }
+}
