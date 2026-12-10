@@ -1,0 +1,49 @@
+{
+ "id": "dk-tinh-thoi-xot-xa",
+ "profile": "duong",
+ "added": "2026-12-10T13:58:32Z",
+ "versions": [
+  {
+   "id": "v001",
+   "file": "versions/v001.musicxml",
+   "author": "pipeline",
+   "created_at": "2026-12-10",
+   "note": "Chép từ bản MIDI Dương tự thu (đàn tự do, không máy đếm nhịp). Phách dò bằng mô hình PM2S + quy hoạch động giữ nhịp liền mạch; nhịp 12/8, 30 ô. Lượng tử theo từng phách (móc kép hoặc liên ba, mịn hơn chỉ khi nốt sát nhau), không còn trường độ siêu ngắn do trễ tay; nốt rải gom thành hợp âm rải, nốt lướt thành nốt hoa mỹ. Phát lại theo tempo từng phách của bản thu (227/272 cụm nốt lệch ≤50 ms). Hợp âm tự nhận từng nửa ô.",
+   "label": "Từ MIDI tự thu"
+  }
+ ],
+ "title": "Tình Thôi Xót Xa",
+ "artist": "Lam Phương · Lam Trường",
+ "cover_by": "Dương Kylie (tự thu MIDI)",
+ "key": "Đô trưởng",
+ "time_sig": "12/8",
+ "tempo": 69,
+ "measures": 30,
+ "difficulty": null,
+ "tags": [
+  "piano"
+ ],
+ "status": "needs-review",
+ "sample": false,
+ "source": {
+  "platform": "MIDI tự thu",
+  "file": "Tinh_thoi_xot_xa.mid",
+  "video_type": "midi",
+  "midi": "source.mid"
+ },
+ "current_version": "v001",
+ "cover": "cover.jpg",
+ "cover_src": "Deezer: Lam Trường – Tình Thôi Xót Xa",
+ "groups": [
+  "Nhạc Việt"
+ ],
+ "moods": [
+  "Da diết"
+ ],
+ "preview": {
+  "file": "preview.mp4",
+  "start": 73.55,
+  "dur": 20,
+  "how": "dựng từ bản MIDI gốc của Dương (lực bấm + pedal) bằng bộ tiếng Salamander, đoạn dày và vang nhất"
+ }
+}
