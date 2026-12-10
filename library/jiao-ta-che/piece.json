@@ -1,0 +1,58 @@
+{
+ "id": "jiao-ta-che",
+ "title": "脚踏车",
+ "title_vi": "Xe Đạp",
+ "artist": "周杰伦 (Jay Chou)",
+ "cover_by": "Deezer (Secret OST)",
+ "key": "Đô trưởng",
+ "time_sig": "4/4",
+ "tempo": 56,
+ "measures": 25,
+ "difficulty": null,
+ "tags": [
+  "ost",
+  "c-pop",
+  "instrumental",
+  "song-tau"
+ ],
+ "status": "needs-review",
+ "sample": false,
+ "staves": 3,
+ "ensemble": "3hands",
+ "source": {
+  "platform": "Sheet (Overture .ove)",
+  "url": "https://www.multistars.com",
+  "video_type": "sheet-file"
+ },
+ "current_version": "v001",
+ "versions": [
+  {
+   "id": "v001",
+   "file": "versions/v001.auto.musicxml",
+   "author": "pipeline",
+   "created_at": "2026-12-10",
+   "note": "Song tấu 3 tay (3 khuông: khuông trên = bè người 2; 2 khuông dưới = đàn chính tay phải+trái). Dựng từ sheet gốc chính thức (Overture .ove), giữ nguyên 100% nốt+trường độ cả 3 khuông; thêm hợp âm từng ô (suy từ nốt) + bù dấu lặng. Xem/phát ở chế độ Cả; nút chọn bè riêng sẽ bổ sung ở bản app sau.",
+   "label": "Theo sheet gốc + hợp âm"
+  }
+ ],
+ "cover": "cover.jpg",
+ "groups": [
+  "OST"
+ ],
+ "film": {
+  "title": "不能说的秘密",
+  "title_vi": "Bí Mật Không Thể Nói",
+  "year": 2007
+ },
+ "film_track": 2,
+ "moods": [
+  "Nhẹ nhàng",
+  "Trong trẻo"
+ ],
+ "preview": {
+  "file": "preview.mp4",
+  "start": 47.1,
+  "dur": 20,
+  "how": "đoạn RMS cao nhất 20s (nhạc synth từ sheet)"
+ }
+}
