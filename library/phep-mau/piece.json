@@ -21,7 +21,7 @@
   "note": "Sheet PDF Woodymusic + bản nhạc không trống + audio bài học có trống (Tran Tin Drumlesson)."
  },
  "current_version": "v002",
- "cover": "cover.jpg",
+ "cover": "cover_v2.jpg",
  "groups": [
   "Nhạc Việt"
  ],
@@ -48,7 +48,7 @@
   "file": "preview_v2.mp4",
   "start": 130.0,
   "dur": 20,
-  "how": "đầu điệp khúc (ô 12, đoạn B), nhạc nền + trống tổng hợp"
+  "how": "đầu điệp khúc (ô 12, đoạn B), nhạc nền + trống thật"
  },
  "fixes": [
   {
