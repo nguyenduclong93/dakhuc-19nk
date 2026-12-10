@@ -1,0 +1,45 @@
+{
+ "id": "zui-chang-de-dian-ying",
+ "versions": [
+  {
+   "id": "v001",
+   "file": "versions/v001.musicxml",
+   "author": "pipeline",
+   "created_at": "2026-12-10",
+   "note": "Đọc thẳng file sheet gốc .ove (MuseScore 3.6 mở .ove), không đoán nốt: mọi ô khớp 100% với file gốc. Đoạn lặp ô 45-52 trải ra theo thứ tự đàn nên thành 66 ô. Đủ hợp âm từng ô. Không có video nên chưa có bàn tay.",
+   "label": "Theo sheet gốc + hợp âm"
+  }
+ ],
+ "title": "最长的电影",
+ "title_vi": "Bộ Phim Dài Nhất",
+ "artist": "周杰伦",
+ "cover_by": "Sheet leeyang521 (gangqinpu, Overture .ove)",
+ "key": "Mi trưởng",
+ "time_sig": "4/4",
+ "tempo": 60,
+ "measures": 66,
+ "difficulty": null,
+ "tags": [
+  "piano",
+  "c-pop"
+ ],
+ "status": "needs-review",
+ "sample": false,
+ "source": {
+  "platform": "File sheet Overture (.ove)",
+  "url": "",
+  "video_type": "sheet-file"
+ },
+ "current_version": "v001",
+ "cover": "cover.jpg",
+ "cover_src": "iTunes: 我很忙 (周杰倫, 2007)",
+ "groups": [
+  "Jay Chou"
+ ],
+ "preview": {
+  "file": "preview.mp4",
+  "start": 80.0,
+  "dur": 20,
+  "how": "tổng hợp từ sheet bằng tiếng piano của app (không có bản thu gốc), bắt đầu ô 21 (điệp khúc)"
+ }
+}

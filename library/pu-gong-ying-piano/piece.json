@@ -1,0 +1,45 @@
+{
+ "id": "pu-gong-ying-piano",
+ "versions": [
+  {
+   "id": "v001",
+   "file": "versions/v001.musicxml",
+   "author": "pipeline",
+   "created_at": "2026-12-10",
+   "note": "Đọc thẳng file sheet gốc .ove (MuseScore 3.6 mở .ove), không đoán nốt: mọi ô khớp 100% với file gốc. Đoạn lặp (ô 17-40, hai khung kết) trải ra theo đúng thứ tự đàn nên thành 70 ô. Ô 32-35 nối gạch móc kép theo phách cho dễ đọc, nốt giữ nguyên. Đủ hợp âm từng ô. Không có video nên chưa có bàn tay.",
+   "label": "Theo sheet gốc + hợp âm"
+  }
+ ],
+ "title": "蒲公英的约定",
+ "title_vi": "Hẹn Ước Bồ Công Anh",
+ "artist": "周杰伦",
+ "cover_by": "Sheet 小武SakuraWu (Overture .ove)",
+ "key": "Đô trưởng",
+ "time_sig": "4/4",
+ "tempo": 70,
+ "measures": 70,
+ "difficulty": null,
+ "tags": [
+  "piano",
+  "c-pop"
+ ],
+ "status": "needs-review",
+ "sample": false,
+ "source": {
+  "platform": "File sheet Overture (.ove)",
+  "url": "",
+  "video_type": "sheet-file"
+ },
+ "current_version": "v001",
+ "cover": "cover.jpg",
+ "cover_src": "iTunes: 我很忙 (周杰倫, 2007)",
+ "groups": [
+  "Jay Chou"
+ ],
+ "preview": {
+  "file": "preview.mp4",
+  "start": 62.74,
+  "dur": 20,
+  "how": "tổng hợp từ sheet bằng tiếng piano của app (không có bản thu gốc), bắt đầu ô 17 (điệp khúc)"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "id": "dao-xiang",
+ "versions": [
+  {
+   "id": "v001",
+   "file": "versions/v001.musicxml",
+   "author": "pipeline",
+   "created_at": "2026-12-10",
+   "note": "Gốc là 7 trang ảnh sheet (melody, bè trầm, strings). Đọc bằng mắt đủ 61/61 ô của 2 khuông piano (cao độ đối chiếu máy dò đầu nốt, trường độ kiểm đủ nhịp từng ô). Bè Strings (khuông thứ 3, nhạc cụ khác) chưa đưa vào. Sheet không ghi tempo, đặt 80. Đủ hợp âm từng ô. Không có video nên chưa có bàn tay.",
+   "label": "Theo sheet gốc + hợp âm"
+  }
+ ],
+ "title": "稻香",
+ "title_vi": "Đạo Hương",
+ "artist": "周杰伦",
+ "cover_by": "Sheet gangqinpu (绯村剑心制作)",
+ "key": "La trưởng",
+ "time_sig": "4/4",
+ "tempo": 80,
+ "measures": 61,
+ "difficulty": null,
+ "tags": [
+  "piano",
+  "c-pop"
+ ],
+ "status": "needs-review",
+ "sample": false,
+ "source": {
+  "platform": "Ảnh sheet (7 trang GIF, gangqinpu)",
+  "url": "",
+  "video_type": "sheet-image"
+ },
+ "current_version": "v001",
+ "cover": "cover.jpg",
+ "cover_src": "iTunes: 魔杰座 (周杰倫, 2008)",
+ "groups": [
+  "Jay Chou"
+ ],
+ "preview": {
+  "file": "preview.mp4",
+  "start": 51.0,
+  "dur": 20,
+  "how": "tổng hợp từ sheet bằng tiếng piano của app (không có bản thu gốc), bắt đầu ô 18 (điệp khúc)"
+ }
+}
