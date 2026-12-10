@@ -1,0 +1,48 @@
+{
+ "id": "mia-sebastian-theme",
+ "versions": [
+  {
+   "id": "v001",
+   "file": "versions/v001.auto.musicxml",
+   "author": "pipeline",
+   "created_at": "2026-12-10",
+   "note": "Chép theo sheet trong video: đọc bằng mắt đủ 41/41 ô (trường độ, bè, dấu hoá, móc, pedal, fermata, rải, sắc thái). Cao độ và tay (phải xanh lá, trái xanh dương) đối chiếu nốt rơi: 379/379 nốt khớp. Nhịp từng ô theo video (bài rubato 40–112 bpm). Đủ hợp âm mọi ô. Video không quay tay thật nên bàn tay/ngón do app tự suy.",
+   "label": "Theo sheet + hợp âm"
+  }
+ ],
+ "tags": [
+  "ost",
+  "film"
+ ],
+ "sample": false,
+ "title": "Mia & Sebastian's Theme (10th Anniversary Version)",
+ "artist": "Justin Hurwitz",
+ "cover_by": "TutorialsByHugo (YouTube)",
+ "key": "La trưởng",
+ "time_sig": "3/4",
+ "tempo": 76,
+ "measures": 41,
+ "status": "needs-review",
+ "difficulty": null,
+ "source": {
+  "platform": "YouTube",
+  "url": "https://youtu.be/sDo3l1xhAR8",
+  "video_type": "sheet-on-screen"
+ },
+ "current_version": "v001",
+ "cover": "cover.jpg",
+ "cover_src": "iTunes: Mia & Sebastian’s Theme (10th Anniversary Version) - Single (Justin Hurwitz, 2026)",
+ "groups": [
+  "OST"
+ ],
+ "film": {
+  "title": "La La Land",
+  "year": 2016
+ },
+ "preview": {
+  "file": "preview.mp4",
+  "start": 16.8,
+  "dur": 20,
+  "how": "đoạn lặp lại nhiều nhất (SSM chroma), lùi về đầu câu ô 5"
+ }
+}
