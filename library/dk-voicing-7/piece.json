@@ -1,0 +1,47 @@
+{
+ "id": "dk-voicing-7",
+ "profile": "duong",
+ "added": "2026-12-10T14:05:11Z",
+ "versions": [
+  {
+   "id": "v001",
+   "file": "versions/v001.musicxml",
+   "author": "pipeline",
+   "created_at": "2026-12-10",
+   "note": "Chép từ bản MIDI Dương tự thu (đàn tự do, không máy đếm nhịp). Phách dò bằng mô hình PM2S + quy hoạch động giữ nhịp liền mạch; nhịp 4/4, 19 ô. Lượng tử theo từng phách (móc kép hoặc liên ba, mịn hơn chỉ khi nốt sát nhau), không còn trường độ siêu ngắn do trễ tay; nốt rải gom thành hợp âm rải, nốt lướt thành nốt hoa mỹ. Phát lại theo tempo từng phách của bản thu (119/158 cụm nốt lệch ≤50 ms). Hợp âm tự nhận từng nửa ô. Nhịp: máy đoán 3/4 ~98, nhưng mỗi hợp âm chia đều 4 phần nên chép lại 4/4 ~67 (đồng bộ với Voicing 4-6).",
+   "label": "Từ MIDI tự thu"
+  }
+ ],
+ "title": "Voicing 7",
+ "artist": "Dương Kylie",
+ "cover_by": "Dương Kylie (tự thu MIDI)",
+ "key": "Si giáng trưởng",
+ "time_sig": "4/4",
+ "tempo": 67,
+ "measures": 19,
+ "difficulty": null,
+ "tags": [
+  "piano"
+ ],
+ "status": "needs-review",
+ "sample": false,
+ "source": {
+  "platform": "MIDI tự thu",
+  "file": "Voicing_7.mid",
+  "video_type": "midi",
+  "midi": "source.mid"
+ },
+ "current_version": "v001",
+ "cover": "cover.jpg",
+ "cover_src": "Bìa trung tính tự dựng (bài tập voicing, không có bài hát gốc)",
+ "groups": [
+  "Voicing"
+ ],
+ "moods": [],
+ "preview": {
+  "file": "preview.mp4",
+  "start": 39.08,
+  "dur": 20,
+  "how": "dựng từ bản MIDI gốc của Dương (lực bấm + pedal) bằng bộ tiếng Salamander, đoạn dày và vang nhất"
+ }
+}
