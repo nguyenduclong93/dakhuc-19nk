@@ -1,0 +1,2 @@
+Greg Sullivan's E-Pianos (Wurlitzer EP200, Yamaha CP80), SFZ mapping by kinwie (https://github.com/sfzinstruments/GregSullivan.E-Pianos).
+License: Creative Commons Attribution 3.0 Unported. Changes: one velocity layer, loops extended with natural decay, trimmed, MP3 96k.

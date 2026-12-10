@@ -1,0 +1,2 @@
+Headroom Piano (Yamaha C3) by Bengt Nilsson, SFZ mapping by kinwie (https://github.com/sfzinstruments/BengtNilsson.HeadroomPiano). License CC-BY 4.0 (as listed by sfzinstruments).
+Changes: close + Decca mics mixed, one velocity layer, trimmed to 8 s, MP3 96k; "grand-soft" = softest layer with a gentle low-pass (like the library's own "Intimate Piano").
