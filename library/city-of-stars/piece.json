@@ -1,0 +1,53 @@
+{
+ "id": "city-of-stars",
+ "versions": [
+  {
+   "id": "v001",
+   "file": "versions/v001.musicxml",
+   "author": "pipeline",
+   "created_at": "2026-12-10",
+   "note": "Chép lại theo đúng sheet trong video (TutorialsByHugo, bản song ca Sebastian & Mia): đọc bằng mắt đủ 61/61 ô, trường độ, dấu lặng, dấu nối, rải, 8va, sắc thái theo sheet; cao độ và thời điểm đối chiếu nốt rơi (99,9% nốt có trong video, 98,7% lệch ≤50 ms). Nhịp 12/8, ♩. = 106, ô 57–61 chậm dần (rit.) đo từ video. Đủ hợp âm từng ô. Video không quay tay thật nên bàn tay do app tự tính; tay phải/trái theo màu nốt rơi (khớp 100% với khuông).",
+   "label": "Theo sheet + hợp âm"
+  }
+ ],
+ "tags": [
+  "ost",
+  "film"
+ ],
+ "sample": false,
+ "title": "City Of Stars",
+ "artist": "Ryan Gosling & Emma Stone",
+ "cover_by": "TutorialsByHugo (YouTube)",
+ "key": "Fa trưởng",
+ "time_sig": "12/8",
+ "tempo": 106,
+ "measures": 61,
+ "status": "needs-review",
+ "difficulty": null,
+ "source": {
+  "platform": "YouTube",
+  "url": "https://youtu.be/oIQiGtETz3I",
+  "video_type": "sheet-on-screen"
+ },
+ "current_version": "v001",
+ "cover": "cover.jpg",
+ "cover_src": "iTunes: La La Land (Original Motion Picture Soundtrack), track 9",
+ "groups": [
+  "OST"
+ ],
+ "film": {
+  "title": "La La Land",
+  "year": 2016
+ },
+ "film_track": 9,
+ "moods": [
+  "Lãng mạn"
+ ],
+ "review": "review/r001.json",
+ "preview": {
+  "file": "preview.mp4",
+  "start": 50.66,
+  "dur": 20,
+  "how": "ô 21: điệp khúc 'City of stars' lần hai, đầy hợp âm (chọn tay theo cấu trúc bài)"
+ }
+}
