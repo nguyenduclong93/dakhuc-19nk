@@ -10,6 +10,14 @@
    "created_at": "2026-12-10",
    "note": "Chép từ bản MIDI Dương tự thu (đàn tự do, không máy đếm nhịp). Phách dò bằng mô hình PM2S + quy hoạch động giữ nhịp liền mạch; nhịp 12/8, 17 ô. Lượng tử theo từng phách (móc kép hoặc liên ba, mịn hơn chỉ khi nốt sát nhau), không còn trường độ siêu ngắn do trễ tay; nốt rải gom thành hợp âm rải, nốt lướt thành nốt hoa mỹ. Phát lại theo tempo từng phách của bản thu (119/163 cụm nốt lệch ≤50 ms). Hợp âm tự nhận từng nửa ô.",
    "label": "Từ MIDI tự thu"
+  },
+  {
+   "id": "v002",
+   "file": "versions/v002.musicxml",
+   "author": "pipeline",
+   "created_at": "2026-12-10",
+   "note": "Chạy lại công cụ chép đã sửa (12-10): giữ đủ 100% nốt của bản thu, không còn phần dư trường độ lệch lưới, xuất liên ba không làm rơi nốt. Bỏ 5 nốt bấm đúp (cùng phím cách nhau dưới 40 ms) mà v001 còn giữ.",
+   "label": "Công cụ chép đã sửa"
   }
  ],
  "title": "Perfect",
@@ -17,7 +25,7 @@
  "cover_by": "Dương Kylie (tự thu MIDI)",
  "key": "Đô trưởng",
  "time_sig": "12/8",
- "tempo": 57,
+ "tempo": 56,
  "measures": 17,
  "difficulty": null,
  "tags": [
@@ -31,7 +39,7 @@
   "video_type": "midi",
   "midi": "source.mid"
  },
- "current_version": "v001",
+ "current_version": "v002",
  "cover": "cover.jpg",
  "cover_src": "Deezer: Ed Sheeran – ÷ (Divide), 2017",
  "groups": [],
