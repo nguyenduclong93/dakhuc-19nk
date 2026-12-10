@@ -21,7 +21,7 @@
   "video_type": "drum-sheet"
  },
  "current_version": "v001",
- "cover": "cover.jpg",
+ "cover": "cover_v2.jpg",
  "groups": [
   "Jay Chou"
  ],
@@ -45,5 +45,6 @@
  "blobs": {
   "audio/music.mp4": "/_blob/ec1bbe056df9d92a7eeea1ab24464cfd",
   "audio/drums.mp4": "/_blob/adfb33bd9e5a32136535ef98d846e3e4"
- }
+ },
+ "cover_src": "Bìa album 依然范特西 (周杰倫, 2006), Apple Music"
 }

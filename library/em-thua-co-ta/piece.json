@@ -20,7 +20,7 @@
   "video_type": "drum-sheet"
  },
  "current_version": "v001",
- "cover": "cover.jpg",
+ "cover": "cover_v2.jpg",
  "groups": [
   "Nhạc Việt"
  ],
@@ -44,5 +44,6 @@
  "blobs": {
   "audio/drums.mp4": "/_blob/6fb76e3b09433df23ca6b1bb0f518d20",
   "audio/music.mp4": "/_blob/3729b89e53275e5733b9f523273597c0"
- }
+ },
+ "cover_src": "Bìa single Em Thua Cô Ta (Min Quỳnh Anh, sáng tác Jin Tuấn Nam, 2025), Apple Music"
 }
