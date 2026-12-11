@@ -10,6 +10,14 @@
    "created_at": "2026-12-10",
    "note": "Chép từ bản MIDI Dương tự thu (đàn theo máy đếm nhịp 66). Phách dò bằng mô hình PM2S + quy hoạch động giữ nhịp liền mạch; nhịp 4/4, 19 ô. Lượng tử theo từng phách (móc kép hoặc liên ba, mịn hơn chỉ khi nốt sát nhau), không còn trường độ siêu ngắn do trễ tay; nốt rải gom thành hợp âm rải, nốt lướt thành nốt hoa mỹ. Phát lại theo tempo từng phách của bản thu (105/137 cụm nốt lệch ≤50 ms). Hợp âm tự nhận từng nửa ô.",
    "label": "Từ MIDI tự thu"
+  },
+  {
+   "id": "v002",
+   "file": "versions/v002.musicxml",
+   "author": "pipeline",
+   "created_at": "2026-12-11",
+   "label": "Giai điệu + hợp âm",
+   "note": "Theo yêu cầu của Logan: chỉ một khuông giai điệu tay phải, là nốt trên cùng của mỗi thế bấm voicing (120 nốt), bỏ tay trái và các nốt dưới của tay phải. Hợp âm (37 ký hiệu, ô nào cũng có) tự nhận từ ĐẦY ĐỦ các nốt của bản v001 trước khi rút gọn: mỗi nửa ô, tách từng phách khi bè trầm đổi; có quãng căng (9, 11, 13, b9, #9, #11, b13) và bè trầm (C/E). Nhịp, trường độ, tempo từng phách giữ y như v001. Bản đầy đủ hai tay vẫn ở v001."
   }
  ],
  "title": "Voicing 6",
@@ -31,7 +39,7 @@
   "video_type": "midi",
   "midi": "source.mid"
  },
- "current_version": "v001",
+ "current_version": "v002",
  "cover": "cover.jpg",
  "cover_src": "Bìa trung tính tự dựng (bài tập voicing, không có bài hát gốc)",
  "groups": [
