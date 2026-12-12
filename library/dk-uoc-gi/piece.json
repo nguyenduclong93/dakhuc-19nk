@@ -9,7 +9,17 @@
    "author": "pipeline",
    "created_at": "2026-12-10",
    "note": "Chép từ bản MIDI Dương tự thu (đàn tự do, không máy đếm nhịp). Phách dò bằng mô hình PM2S + quy hoạch động giữ nhịp liền mạch; nhịp 4/4, 35 ô. Lượng tử theo từng phách (móc kép hoặc liên ba, mịn hơn chỉ khi nốt sát nhau), không còn trường độ siêu ngắn do trễ tay; nốt rải gom thành hợp âm rải, nốt lướt thành nốt hoa mỹ. Phát lại theo tempo từng phách của bản thu (257/358 cụm nốt lệch ≤50 ms). Hợp âm tự nhận từng nửa ô.",
-   "label": "Từ MIDI tự thu"
+   "label": "Từ MIDI tự thu",
+   "arr": "full"
+  },
+  {
+   "id": "v002",
+   "file": "versions/v002.lead.musicxml",
+   "author": "pipeline",
+   "created_at": "2026-12-12",
+   "label": "Giai điệu + hợp âm",
+   "arr": "melody",
+   "note": "Bản Giai điệu + hợp âm rút từ bản đầy đủ v001 (bản v001 giữ nguyên, không sửa nốt nào). Một khuông: giai điệu là nốt cao nhất của tay phải ở mỗi thời điểm (284 nốt), bỏ tay trái và các nốt dưới. Hợp âm giữ y bộ hợp âm của v001 (65 ký hiệu, cùng vị trí). Nhịp, trường độ, tempo giữ như bản đầy đủ."
   }
  ],
  "title": "Ước Gì",
@@ -45,5 +55,24 @@
   "start": 91.35,
   "dur": 20,
   "how": "dựng từ bản MIDI gốc của Dương (lực bấm + pedal) bằng bộ tiếng Salamander, đoạn dày và vang nhất"
- }
+ },
+ "sections": [
+  {
+   "bar": "1",
+   "label": "Dạo đầu"
+  },
+  {
+   "bar": "4",
+   "label": "Phiên khúc"
+  },
+  {
+   "bar": "22",
+   "label": "Điệp khúc"
+  },
+  {
+   "bar": "33",
+   "label": "Kết"
+  }
+ ],
+ "sections_by": "auto"
 }

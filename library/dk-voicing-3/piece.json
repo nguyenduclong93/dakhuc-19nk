@@ -65,5 +65,28 @@
   "start": 49.99,
   "dur": 20,
   "how": "cắt từ chính bản thu âm thanh gốc của Dương (Voicing_3), đoạn dày và vang nhất"
- }
+ },
+ "sections": [
+  {
+   "bar": "1",
+   "label": "Dạo đầu"
+  },
+  {
+   "bar": "4",
+   "label": "Đoạn A"
+  },
+  {
+   "bar": "8",
+   "label": "Đoạn B"
+  },
+  {
+   "bar": "15",
+   "label": "Đoạn C"
+  },
+  {
+   "bar": "20",
+   "label": "Kết"
+  }
+ ],
+ "sections_by": "auto"
 }

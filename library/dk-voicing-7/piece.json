@@ -63,5 +63,24 @@
   "start": 39.08,
   "dur": 20,
   "how": "dựng từ bản MIDI gốc của Dương (lực bấm + pedal) bằng bộ tiếng Salamander, đoạn dày và vang nhất"
- }
+ },
+ "sections": [
+  {
+   "bar": "1",
+   "label": "Đoạn A"
+  },
+  {
+   "bar": "9",
+   "label": "Đoạn B"
+  },
+  {
+   "bar": "13",
+   "label": "Đoạn A"
+  },
+  {
+   "bar": "18",
+   "label": "Kết"
+  }
+ ],
+ "sections_by": "auto"
 }

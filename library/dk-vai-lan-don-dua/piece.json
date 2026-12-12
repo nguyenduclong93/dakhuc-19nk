@@ -9,7 +9,17 @@
    "author": "pipeline",
    "created_at": "2026-12-10",
    "note": "Chép từ bản MIDI Dương tự thu (đàn tự do, rubato nặng, bỏ 894 s im lặng đầu file). Phách dò lại bằng quy hoạch động theo độ khớp lưới (nốt trong mỗi phách phải nằm trên lưới móc kép hoặc liên ba), rồi khớp lại tempo từng phách theo bản nhạc đã lượng tử, 3 vòng. Nhịp 4/4, khoảng 58 phách/phút, 22 ô, Son thứ, kết Son trưởng. 206/274 cụm nốt lệch ≤50 ms, 265/274 lệch ≤100 ms so với bản thu. Giữ đủ 100% nốt (đã gộp 5 nốt bấm đúp). Hợp âm tự nhận từng nửa ô.",
-   "label": "Từ MIDI tự thu"
+   "label": "Từ MIDI tự thu",
+   "arr": "full"
+  },
+  {
+   "id": "v002",
+   "file": "versions/v002.lead.musicxml",
+   "author": "pipeline",
+   "created_at": "2026-12-12",
+   "label": "Giai điệu + hợp âm",
+   "arr": "melody",
+   "note": "Bản Giai điệu + hợp âm rút từ bản đầy đủ v001 (bản v001 giữ nguyên, không sửa nốt nào). Một khuông: giai điệu là nốt cao nhất của tay phải ở mỗi thời điểm (196 nốt), bỏ tay trái và các nốt dưới. Hợp âm giữ y bộ hợp âm của v001 (43 ký hiệu, cùng vị trí). Nhịp, trường độ, tempo giữ như bản đầy đủ."
   }
  ],
  "title": "Vài Lần Đón Đưa",
@@ -43,5 +53,24 @@
   "start": 52.48,
   "dur": 20,
   "how": "dựng từ bản MIDI gốc của Dương (lực bấm + pedal) bằng bộ tiếng Salamander, đoạn dày và vang nhất"
- }
+ },
+ "sections": [
+  {
+   "bar": "1",
+   "label": "Dạo đầu"
+  },
+  {
+   "bar": "3",
+   "label": "Phiên khúc"
+  },
+  {
+   "bar": "9",
+   "label": "Điệp khúc"
+  },
+  {
+   "bar": "21",
+   "label": "Kết"
+  }
+ ],
+ "sections_by": "auto"
 }
