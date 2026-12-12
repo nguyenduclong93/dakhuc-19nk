@@ -2,12 +2,13 @@
  * Built from sw/sw.js by vite.config.ts (BUILD and SHELL are filled in at build time).
  * Strategies follow Workbox / Chrome "Offline Cookbook":
  *   app shell (index.html + this build's JS/CSS/worker/fonts)  precache, cache-first; a new build installs a new worker
- *   index.json, piece.json, versions/*                          network-first, 1.5 s timeout, then the saved copy
+ *   index.json, piece.json                                      saved copy at once, server copy checked behind (app reloads its list if changed)
+ *   versions/* (never edited in place: a fix is a new version)   saved copy at once, refreshed behind
  *   covers, incipits, sheet page images, review images          stale-while-revalidate
  *   audio stems, previews, piano/drum sound sets                cache-first (Range requests answered from the saved file)
  * Every network fetch is retried (mobile networks drop connections that carry many parallel requests). */
-const BUILD = "2026-12-12T11:15:29.942Z";
-const SHELL = ["index.html","assets/index-BQpHL3ow.css","assets/index-JmnIh5fb.js","assets/ink.worker-DDV86dms.js","assets/verovio.worker-DrYzt1V1.js","manifest.webmanifest","icon.svg","icon-192.png","icon-512.png","fonts/edwin-bold.otf","fonts/edwin-italic.otf","fonts/edwin-roman.woff2"];
+const BUILD = "2026-12-12T11:41:51.063Z";
+const SHELL = ["index.html","assets/index-BQpHL3ow.css","assets/index-DVmcXOMD.js","assets/ink.worker-DDV86dms.js","assets/verovio.worker-DrYzt1V1.js","manifest.webmanifest","icon.svg","icon-192.png","icon-512.png","fonts/edwin-bold.otf","fonts/edwin-italic.otf","fonts/edwin-roman.woff2"];
 const C_SHELL = 'dk-shell', C_DATA = 'dk-data', C_MEDIA = 'dk-media', C_EXT = 'dk-ext';
 const SCOPE = self.registration.scope; // .../dakhuc-19nk/
 
@@ -52,7 +53,6 @@ function kind(url) {
   if (p === '' || p === 'index.html') return 'nav';
   if (p === 'sw.js') return null;
   if (/^library\/(index\.json|[^/]+\/piece\.json)$/.test(p)) return 'meta';
-  if (/^library\/[^/]+\/versions\//.test(p)) return 'fresh';
   if (/^library\/[^/]+\/(cover[^/]*\.(jpg|png|webp)|incipit\.webp|pages\/|review\/)/.test(p)) return 'swr';
   if (/^library\/[^/]+\/(audio\/|preview\.)|^(pianos|drums|samples)\//.test(p)) return 'media';
   if (/^(assets|fonts|soan)\/|^icon|^manifest/.test(p)) return 'shell';
