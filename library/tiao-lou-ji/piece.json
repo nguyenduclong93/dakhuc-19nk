@@ -44,7 +44,17 @@
    "label": "Sửa ô 2 + gạch nối",
    "parent": "v003",
    "hands": "versions/v004.hands.json",
-   "perf": "versions/v004.perf.json"
+   "perf": "versions/v004.perf.json",
+   "arr": "full"
+  },
+  {
+   "id": "v005",
+   "file": "versions/v005.lead.musicxml",
+   "author": "pipeline",
+   "created_at": "2026-12-12",
+   "label": "Giai điệu + hợp âm",
+   "arr": "melody",
+   "note": "Bản Giai điệu + hợp âm rút từ bản đầy đủ v004 (bản v004 giữ nguyên, không sửa nốt nào). Một khuông: giai điệu là nốt cao nhất của tay phải ở mỗi thời điểm (613 nốt), bỏ tay trái và các nốt dưới. Hợp âm giữ y bộ hợp âm của v004 (100 ký hiệu, cùng vị trí) để hai bản khớp nhau. Nhịp, trường độ, tempo giữ như bản đầy đủ. Nút Giai điệu / Đầy đủ trên thanh tiêu đề chuyển giữa hai bản."
   }
  ],
  "tags": [

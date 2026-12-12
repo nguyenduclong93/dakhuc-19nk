@@ -22,7 +22,17 @@
    "label": "Sửa gạch nối móc",
    "hands": "versions/v002.hands.json",
    "parent": "v001",
-   "perf": "versions/v002.perf.json"
+   "perf": "versions/v002.perf.json",
+   "arr": "full"
+  },
+  {
+   "id": "v003",
+   "file": "versions/v003.lead.musicxml",
+   "author": "pipeline",
+   "created_at": "2026-12-12",
+   "label": "Giai điệu + hợp âm",
+   "arr": "melody",
+   "note": "Bản Giai điệu + hợp âm rút từ bản đầy đủ v002 (bản v002 giữ nguyên, không sửa nốt nào). Một khuông: giai điệu là nốt cao nhất của tay phải ở mỗi thời điểm (514 nốt), bỏ tay trái và các nốt dưới. Hợp âm giữ y bộ hợp âm của v002 (115 ký hiệu, cùng vị trí) để hai bản khớp nhau. Nhịp, trường độ, tempo giữ như bản đầy đủ. Nút Giai điệu / Đầy đủ trên thanh tiêu đề chuyển giữa hai bản."
   }
  ],
  "tags": [

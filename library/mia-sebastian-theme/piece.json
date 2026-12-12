@@ -8,7 +8,17 @@
    "author": "pipeline",
    "created_at": "2026-12-10",
    "note": "Chép theo sheet trong video: đọc bằng mắt đủ 41/41 ô (trường độ, bè, dấu hoá, móc, pedal, fermata, rải, sắc thái). Cao độ và tay (phải xanh lá, trái xanh dương) đối chiếu nốt rơi: 379/379 nốt khớp. Nhịp từng ô theo video (bài rubato 40–112 bpm). Đủ hợp âm mọi ô. Video không quay tay thật nên bàn tay/ngón do app tự suy.",
-   "label": "Theo sheet + hợp âm"
+   "label": "Theo sheet + hợp âm",
+   "arr": "full"
+  },
+  {
+   "id": "v002",
+   "file": "versions/v002.lead.musicxml",
+   "author": "pipeline",
+   "created_at": "2026-12-12",
+   "label": "Giai điệu + hợp âm",
+   "arr": "melody",
+   "note": "Bản Giai điệu + hợp âm rút từ bản đầy đủ v001 (bản v001 giữ nguyên, không sửa nốt nào). Một khuông: giai điệu là nốt cao nhất của tay phải ở mỗi thời điểm (147 nốt), bỏ tay trái và các nốt dưới. Hợp âm giữ y bộ hợp âm của v001 (42 ký hiệu, cùng vị trí) để hai bản khớp nhau. Nhịp, trường độ, tempo giữ như bản đầy đủ. Nút Giai điệu / Đầy đủ trên thanh tiêu đề chuyển giữa hai bản."
   }
  ],
  "tags": [

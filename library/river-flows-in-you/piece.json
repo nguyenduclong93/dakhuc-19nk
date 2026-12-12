@@ -8,7 +8,17 @@
    "author": "pipeline",
    "created_at": "2026-12-10",
    "note": "Sheet trong video là gốc: đọc bằng mắt đủ 46/46 ô (trường độ, dấu nối, nốt hoa mỹ, rải, fermata, sắc thái, gạch nối theo đúng sheet). Cao độ đối chiếu nốt rơi: 839/839 nốt khớp, không thêm không bớt. Nhịp từng ô lấy theo video (bài chơi tự do, 56–78 bpm, chậm dần ở 4 ô cuối). Đủ hợp âm từng ô. Video Synthesia, không có tay người chơi nên chưa có bàn tay.",
-   "label": "Theo sheet + hợp âm"
+   "label": "Theo sheet + hợp âm",
+   "arr": "full"
+  },
+  {
+   "id": "v002",
+   "file": "versions/v002.lead.musicxml",
+   "author": "pipeline",
+   "created_at": "2026-12-12",
+   "label": "Giai điệu + hợp âm",
+   "arr": "melody",
+   "note": "Bản Giai điệu + hợp âm rút từ bản đầy đủ v001 (bản v001 giữ nguyên, không sửa nốt nào). Một khuông: giai điệu là nốt cao nhất của tay phải ở mỗi thời điểm (808 nốt), bỏ tay trái và các nốt dưới. Hợp âm giữ y bộ hợp âm của v001 (88 ký hiệu, cùng vị trí) để hai bản khớp nhau. Nhịp, trường độ, tempo giữ như bản đầy đủ. Nút Giai điệu / Đầy đủ trên thanh tiêu đề chuyển giữa hai bản."
   }
  ],
  "title": "River Flows in You",
@@ -19,7 +29,10 @@
  "tempo": 70,
  "measures": 46,
  "difficulty": null,
- "tags": ["piano", "new-age"],
+ "tags": [
+  "piano",
+  "new-age"
+ ],
  "status": "needs-review",
  "sample": false,
  "source": {
@@ -30,8 +43,13 @@
  "current_version": "v001",
  "cover": "cover.jpg",
  "cover_src": "iTunes: Yiruma 2nd Album 'First Love' (2001)",
- "groups": ["Yiruma"],
- "moods": ["Trong trẻo", "Lãng mạn"],
+ "groups": [
+  "Yiruma"
+ ],
+ "moods": [
+  "Trong trẻo",
+  "Lãng mạn"
+ ],
  "review": "review/r001.json",
  "preview": {
   "file": "preview.mp4",

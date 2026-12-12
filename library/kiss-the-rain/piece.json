@@ -8,7 +8,17 @@
    "author": "pipeline",
    "created_at": "2026-12-10",
    "note": "Sheet trong video là gốc: đọc bằng mắt đủ 67 ô (ô đà + 66 ô theo đúng thứ tự đàn: đoạn lặp ô 9–30 viết ra lần hai, khung 1 ở ô 31–32, khung 2 ở ô 55, đổi sang La trưởng từ ô 56). Trường độ, dấu nối, nốt hoa mỹ, chùm ba, 8va, sắc thái, khoá nhạc, gạch nối theo sheet. Cao độ đối chiếu nốt rơi: 1051/1051 nốt khớp, không thêm không bớt. Nhịp 64 đều, chậm dần 3 ô cuối như video. Đủ hợp âm từng ô. Video Synthesia, không có tay người chơi nên chưa có bàn tay thật.",
-   "label": "Theo sheet + hợp âm"
+   "label": "Theo sheet + hợp âm",
+   "arr": "full"
+  },
+  {
+   "id": "v002",
+   "file": "versions/v002.lead.musicxml",
+   "author": "pipeline",
+   "created_at": "2026-12-12",
+   "label": "Giai điệu + hợp âm",
+   "arr": "melody",
+   "note": "Bản Giai điệu + hợp âm rút từ bản đầy đủ v001 (bản v001 giữ nguyên, không sửa nốt nào). Một khuông: giai điệu là nốt cao nhất của tay phải ở mỗi thời điểm (372 nốt), bỏ tay trái và các nốt dưới. Hợp âm giữ y bộ hợp âm của v001 (89 ký hiệu, cùng vị trí) để hai bản khớp nhau. 11 ô giai điệu chuyển giữa hai bè tay phải nên được dựng lại theo nốt cao nhất (ô 17, 18, 19, 23, 29, 41, 42, 43, 47, 53, 61). Nhịp, trường độ, tempo giữ như bản đầy đủ. Nút Giai điệu / Đầy đủ trên thanh tiêu đề chuyển giữa hai bản."
   }
  ],
  "title": "Kiss The Rain",
@@ -19,7 +29,10 @@
  "tempo": 64,
  "measures": 66,
  "difficulty": null,
- "tags": ["piano", "new-age"],
+ "tags": [
+  "piano",
+  "new-age"
+ ],
  "status": "needs-review",
  "sample": false,
  "source": {
@@ -30,8 +43,13 @@
  "current_version": "v001",
  "cover": "cover.jpg",
  "cover_src": "iTunes: Yiruma 3rd Album 'From The Yellow Room' (2003)",
- "groups": ["Yiruma"],
- "moods": ["Lãng mạn", "Da diết"],
+ "groups": [
+  "Yiruma"
+ ],
+ "moods": [
+  "Lãng mạn",
+  "Da diết"
+ ],
  "review": "review/r001.json",
  "preview": {
   "file": "preview.mp4",

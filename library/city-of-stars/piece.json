@@ -8,7 +8,17 @@
    "author": "pipeline",
    "created_at": "2026-12-10",
    "note": "Chép lại theo đúng sheet trong video (TutorialsByHugo, bản song ca Sebastian & Mia): đọc bằng mắt đủ 61/61 ô, trường độ, dấu lặng, dấu nối, rải, 8va, sắc thái theo sheet; cao độ và thời điểm đối chiếu nốt rơi (99,9% nốt có trong video, 98,7% lệch ≤50 ms). Nhịp 12/8, ♩. = 106, ô 57–61 chậm dần (rit.) đo từ video. Đủ hợp âm từng ô. Video không quay tay thật nên bàn tay do app tự tính; tay phải/trái theo màu nốt rơi (khớp 100% với khuông).",
-   "label": "Theo sheet + hợp âm"
+   "label": "Theo sheet + hợp âm",
+   "arr": "full"
+  },
+  {
+   "id": "v002",
+   "file": "versions/v002.lead.musicxml",
+   "author": "pipeline",
+   "created_at": "2026-12-12",
+   "label": "Giai điệu + hợp âm",
+   "arr": "melody",
+   "note": "Bản Giai điệu + hợp âm rút từ bản đầy đủ v001 (bản v001 giữ nguyên, không sửa nốt nào). Một khuông: giai điệu là nốt cao nhất của tay phải ở mỗi thời điểm (213 nốt), bỏ tay trái và các nốt dưới. Hợp âm giữ y bộ hợp âm của v001 (63 ký hiệu, cùng vị trí) để hai bản khớp nhau. 1 ô giai điệu chuyển giữa hai bè tay phải nên được dựng lại theo nốt cao nhất (ô 57). Nhịp, trường độ, tempo giữ như bản đầy đủ. Nút Giai điệu / Đầy đủ trên thanh tiêu đề chuyển giữa hai bản."
   }
  ],
  "tags": [

@@ -33,7 +33,17 @@
    "author": "pipeline",
    "created_at": "2026-12-10",
    "note": "Song tấu 3 tay (3 khuông: khuông trên = bè người 2; 2 khuông dưới = đàn chính tay phải+trái). Dựng từ sheet gốc chính thức (Overture .ove), giữ nguyên 100% nốt+trường độ cả 3 khuông; thêm hợp âm từng ô (suy từ nốt) + bù dấu lặng. Xem/phát ở chế độ Cả; nút chọn bè riêng sẽ bổ sung ở bản app sau.",
-   "label": "Theo sheet gốc + hợp âm"
+   "label": "Theo sheet gốc + hợp âm",
+   "arr": "full"
+  },
+  {
+   "id": "v002",
+   "file": "versions/v002.lead.musicxml",
+   "author": "pipeline",
+   "created_at": "2026-12-12",
+   "label": "Giai điệu + hợp âm",
+   "arr": "melody",
+   "note": "Bản Giai điệu + hợp âm rút từ bản đầy đủ v001 (bản v001 giữ nguyên, không sửa nốt nào). Một khuông: giai điệu là nốt cao nhất của tay phải ở mỗi thời điểm (173 nốt), bỏ tay trái và các nốt dưới. Hợp âm giữ y bộ hợp âm của v001 (55 ký hiệu, cùng vị trí) để hai bản khớp nhau. Nhịp, trường độ, tempo giữ như bản đầy đủ. Nút Giai điệu / Đầy đủ trên thanh tiêu đề chuyển giữa hai bản."
   }
  ],
  "cover": "cover.jpg",

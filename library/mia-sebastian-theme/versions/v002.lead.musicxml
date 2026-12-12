@@ -1,0 +1,333 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 4.0 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
+<score-partwise version="3.1"><work><work-title>Mia &amp; Sebastian's Theme</work-title></work>
+<identification><creator type="composer">Justin Hurwitz</creator><creator type="arranger">TutorialsByHugo (10th Anniversary Version)</creator></identification>
+<part-list><score-part id="P1"><part-name print-object="no">Piano</part-name></score-part></part-list><part id="P1">
+<measure number="1">
+<attributes><divisions>2</divisions><key><fifths>3</fifths></key><time><beats>3</beats><beat-type>4</beat-type></time><clef><sign>G</sign><line>2</line></clef></attributes>
+<direction><direction-type><words/></direction-type><sound tempo="80.24"/></direction>
+<harmony placement="above"><root><root-step>A</root-step></root><kind text="maj7">major-seventh</kind></harmony>
+<direction placement="below"><direction-type><dynamics><p/></dynamics></direction-type></direction>
+<note id="m1-r0"><pitch><step>C</step><alter>1</alter><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m1-r1"><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+<note id="m1-r2"><pitch><step>G</step><alter>1</alter><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m1-r3"><pitch><step>A</step><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+<note id="m1-r4"><pitch><step>G</step><alter>1</alter><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m1-r5"><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+</measure>
+<measure number="2">
+<direction><direction-type><words/></direction-type><sound tempo="67.1"/></direction>
+<harmony placement="above"><root><root-step>B</root-step></root><kind text="m7">minor-seventh</kind></harmony>
+<note id="m2-r6"><pitch><step>D</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>half</type><dot/></note>
+</measure>
+<measure number="3">
+<direction><direction-type><words/></direction-type><sound tempo="79.52"/></direction>
+<harmony placement="above"><root><root-step>E</root-step></root><kind text="7sus4">suspended-fourth</kind></harmony>
+<note id="m3-r7"><pitch><step>D</step><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m3-r8"><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+<note id="m3-r9"><pitch><step>G</step><alter>1</alter><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m3-r10"><pitch><step>A</step><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+<note id="m3-r11"><pitch><step>G</step><alter>1</alter><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m3-r12"><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+</measure>
+<measure number="4">
+<direction><direction-type><words/></direction-type><sound tempo="54.55"/></direction>
+<harmony placement="above"><root><root-step>A</root-step></root><kind text="maj7">major-seventh</kind></harmony>
+<note id="m4-r13"><pitch><step>C</step><alter>1</alter><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>half</type><dot/></note>
+</measure>
+<measure number="5">
+<direction><direction-type><words/></direction-type><sound tempo="81.84"/></direction>
+<harmony placement="above"><root><root-step>A</root-step></root><kind text="maj7">major-seventh</kind></harmony>
+<note id="m5-r14"><pitch><step>C</step><alter>1</alter><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m5-r15"><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+<note id="m5-r16"><pitch><step>G</step><alter>1</alter><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m5-r17"><pitch><step>A</step><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+<note id="m5-r18"><pitch><step>G</step><alter>1</alter><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m5-r19"><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+</measure>
+<measure number="6">
+<direction><direction-type><words/></direction-type><sound tempo="71.08"/></direction>
+<harmony placement="above"><root><root-step>B</root-step></root><kind text="m7">minor-seventh</kind></harmony>
+<note id="m6-r20"><pitch><step>D</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>half</type><dot/></note>
+</measure>
+<measure number="7">
+<direction><direction-type><words/></direction-type><sound tempo="78.32"/></direction>
+<harmony placement="above"><root><root-step>E</root-step></root><kind text="7sus4">suspended-fourth</kind></harmony>
+<note id="m7-r21"><pitch><step>B</step><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m7-r22"><pitch><step>A</step><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+<note id="m7-r23"><pitch><step>G</step><alter>1</alter><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m7-r24"><pitch><step>A</step><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+<note id="m7-r25"><pitch><step>G</step><alter>1</alter><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m7-r26"><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+</measure>
+<measure number="8">
+<direction><direction-type><words/></direction-type><sound tempo="43.8"/></direction>
+<harmony placement="above"><root><root-step>A</root-step></root><kind text="maj7">major-seventh</kind></harmony>
+<note id="m8-r27"><pitch><step>C</step><alter>1</alter><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>half</type><dot/></note>
+</measure>
+<measure number="9">
+<direction><direction-type><words/></direction-type><sound tempo="82.86"/></direction>
+<harmony placement="above"><root><root-step>A</root-step></root><kind text="maj7">major-seventh</kind></harmony>
+<note id="m9-r29"><pitch><step>C</step><alter>1</alter><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m9-r31"><pitch><step>F</step><alter>1</alter><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+<note id="m9-r33"><pitch><step>G</step><alter>1</alter><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m9-r35"><pitch><step>A</step><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+<note id="m9-r37"><pitch><step>G</step><alter>1</alter><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m9-r39"><pitch><step>F</step><alter>1</alter><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+</measure>
+<measure number="10">
+<direction><direction-type><words/></direction-type><sound tempo="70.63"/></direction>
+<harmony placement="above"><root><root-step>B</root-step></root><kind text="m7">minor-seventh</kind></harmony>
+<note id="m10-r41"><pitch><step>D</step><octave>5</octave></pitch><duration>6</duration><voice>1</voice><type>half</type><dot/></note>
+</measure>
+<measure number="11">
+<direction><direction-type><words/></direction-type><sound tempo="82.03"/></direction>
+<harmony placement="above"><root><root-step>E</root-step></root><kind text="7sus4">suspended-fourth</kind></harmony>
+<note id="m11-r43"><pitch><step>D</step><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m11-r45"><pitch><step>F</step><alter>1</alter><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+<note id="m11-r47"><pitch><step>G</step><alter>1</alter><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m11-r49"><pitch><step>A</step><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+<note id="m11-r51"><pitch><step>G</step><alter>1</alter><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m11-r53"><pitch><step>F</step><alter>1</alter><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+</measure>
+<measure number="12">
+<direction><direction-type><words/></direction-type><sound tempo="61.42"/></direction>
+<harmony placement="above"><root><root-step>A</root-step></root><kind text="maj7">major-seventh</kind></harmony>
+<note id="m12-r55"><pitch><step>C</step><alter>1</alter><octave>5</octave></pitch><duration>6</duration><voice>1</voice><type>half</type><dot/></note>
+</measure>
+<measure number="13">
+<direction><direction-type><words/></direction-type><sound tempo="83.36"/></direction>
+<harmony placement="above"><root><root-step>A</root-step></root><kind text="maj7">major-seventh</kind></harmony>
+<note id="m13-r57"><pitch><step>C</step><alter>1</alter><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m13-r59"><pitch><step>F</step><alter>1</alter><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+<note id="m13-r61"><pitch><step>G</step><alter>1</alter><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m13-r63"><pitch><step>A</step><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+<note id="m13-r65"><pitch><step>G</step><alter>1</alter><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m13-r67"><pitch><step>F</step><alter>1</alter><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+</measure>
+<measure number="14">
+<direction><direction-type><words/></direction-type><sound tempo="69.88"/></direction>
+<harmony placement="above"><root><root-step>B</root-step></root><kind text="m7">minor-seventh</kind></harmony>
+<note id="m14-r69"><pitch><step>D</step><octave>5</octave></pitch><duration>6</duration><voice>1</voice><type>half</type><dot/></note>
+</measure>
+<measure number="15">
+<direction><direction-type><words/></direction-type><sound tempo="83.03"/></direction>
+<harmony placement="above"><root><root-step>E</root-step></root><kind text="7sus4">suspended-fourth</kind></harmony>
+<note id="m15-r71"><pitch><step>B</step><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m15-r73"><pitch><step>A</step><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+<note id="m15-r75"><pitch><step>G</step><alter>1</alter><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m15-r77"><pitch><step>A</step><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+<note id="m15-r79"><pitch><step>G</step><alter>1</alter><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m15-r81"><pitch><step>F</step><alter>1</alter><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+</measure>
+<measure number="16">
+<direction><direction-type><words/></direction-type><sound tempo="73.28"/></direction>
+<harmony placement="above"><root><root-step>A</root-step></root><kind text="">major</kind></harmony>
+<note id="m16-r83"><pitch><step>C</step><alter>1</alter><octave>5</octave></pitch><duration>2</duration><voice>1</voice><type>quarter</type></note>
+<direction placement="below"><direction-type><wedge type="crescendo"/></direction-type></direction>
+<note id="m16-r84"><pitch><step>E</step><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m16-r85"><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+<note id="m16-r86"><pitch><step>G</step><alter>1</alter><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m16-r87"><pitch><step>A</step><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+<direction placement="below"><direction-type><wedge type="stop"/></direction-type></direction>
+</measure>
+<measure number="17">
+<direction><direction-type><words/></direction-type><sound tempo="83.94"/></direction>
+<harmony placement="above"><root><root-step>B</root-step></root><kind text="m7">minor-seventh</kind></harmony>
+<direction placement="below"><direction-type><dynamics><mp/></dynamics></direction-type></direction>
+<note id="m17-r88"><pitch><step>D</step><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m17-r89"><pitch><step>C</step><alter>1</alter><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+<note id="m17-r90"><pitch><step>B</step><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m17-r91"><pitch><step>C</step><alter>1</alter><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+<note id="m17-r92"><pitch><step>B</step><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m17-r93"><pitch><step>A</step><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+</measure>
+<measure number="18">
+<direction><direction-type><words/></direction-type><sound tempo="83.38"/></direction>
+<harmony placement="above"><root><root-step>E</root-step></root><kind text="7sus4">suspended-fourth</kind></harmony>
+<note id="m18-r96"><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>half</type></note>
+<note id="m18-r97"><pitch><step>G</step><alter>1</alter><octave>4</octave></pitch><duration>2</duration><voice>1</voice><type>quarter</type></note>
+</measure>
+<measure number="19">
+<direction><direction-type><words/></direction-type><sound tempo="85.47"/></direction>
+<harmony placement="above"><root><root-step>A</root-step></root><kind text="maj7">major-seventh</kind></harmony>
+<note id="m19-r98"><pitch><step>C</step><alter>1</alter><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m19-r99"><pitch><step>B</step><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+<note id="m19-r100"><pitch><step>A</step><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m19-r101"><pitch><step>B</step><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+<note id="m19-r102"><pitch><step>A</step><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m19-r103"><pitch><step>G</step><alter>1</alter><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+</measure>
+<measure number="20">
+<direction><direction-type><words/></direction-type><sound tempo="70.84"/></direction>
+<harmony placement="above"><root><root-step>D</root-step></root><kind text="maj7">major-seventh</kind></harmony>
+<note id="m20-r104"><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>half</type><dot/></note>
+</measure>
+<measure number="21">
+<direction><direction-type><words/></direction-type><sound tempo="86.81"/></direction>
+<harmony placement="above"><root><root-step>B</root-step></root><kind text="m7">minor-seventh</kind></harmony>
+<note id="m21-r105"><pitch><step>D</step><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m21-r106"><pitch><step>C</step><alter>1</alter><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+<note id="m21-r107"><pitch><step>B</step><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m21-r108"><pitch><step>C</step><alter>1</alter><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+<note id="m21-r109"><pitch><step>B</step><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m21-r110"><pitch><step>A</step><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+</measure>
+<measure number="22">
+<direction><direction-type><words/></direction-type><sound tempo="82.07"/></direction>
+<harmony placement="above"><root><root-step>E</root-step></root><kind text="7sus4">suspended-fourth</kind></harmony>
+<note id="m22-r112"><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>half</type></note>
+<note id="m22-r113"><pitch><step>G</step><alter>1</alter><octave>4</octave></pitch><duration>2</duration><voice>1</voice><type>quarter</type></note>
+</measure>
+<measure number="23">
+<direction><direction-type><words/></direction-type><sound tempo="86.82"/></direction>
+<harmony placement="above"><root><root-step>A</root-step></root><kind text="">major</kind></harmony>
+<direction placement="below"><direction-type><wedge type="crescendo"/></direction-type><offset>2</offset></direction>
+<harmony placement="above"><root><root-step>A</root-step></root><kind text="+">augmented</kind><offset>4</offset></harmony>
+<note id="m23-r114"><pitch><step>C</step><alter>1</alter><octave>5</octave></pitch><duration>6</duration><voice>1</voice><type>half</type><dot/></note>
+</measure>
+<measure number="24">
+<direction><direction-type><words/></direction-type><sound tempo="87.03"/></direction>
+<harmony placement="above"><root><root-step>F</root-step><root-alter>1</root-alter></root><kind text="m">minor</kind><bass><bass-step>A</bass-step></bass></harmony>
+<note id="m24-r118"><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>2</duration><voice>1</voice><type>quarter</type></note>
+<note id="m24-r119"><pitch><step>A</step><octave>4</octave></pitch><duration>2</duration><voice>1</voice><type>quarter</type></note>
+<note id="m24-r120"><pitch><step>C</step><alter>1</alter><octave>5</octave></pitch><duration>2</duration><voice>1</voice><type>quarter</type></note>
+<direction placement="below"><direction-type><wedge type="stop"/></direction-type></direction>
+</measure>
+<measure number="25">
+<direction><direction-type><words/></direction-type><sound tempo="89.05"/></direction>
+<harmony placement="above"><root><root-step>B</root-step></root><kind text="m7">minor-seventh</kind></harmony>
+<direction placement="below"><direction-type><dynamics><mf/></dynamics></direction-type></direction>
+<note id="m25-r123"><pitch><step>F</step><alter>1</alter><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m25-r125"><pitch><step>E</step><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+<note id="m25-r127"><pitch><step>D</step><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m25-r129"><pitch><step>E</step><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+<note id="m25-r131"><pitch><step>D</step><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m25-r133"><pitch><step>C</step><alter>1</alter><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+</measure>
+<measure number="26">
+<direction><direction-type><words/></direction-type><sound tempo="96.09"/></direction>
+<harmony placement="above"><root><root-step>E</root-step></root><kind text="">major</kind></harmony>
+<note id="m26-r135"><pitch><step>B</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>half</type><dot/></note>
+</measure>
+<measure number="27">
+<direction><direction-type><words/></direction-type><sound tempo="89.15"/></direction>
+<harmony placement="above"><root><root-step>C</root-step><root-alter>1</root-alter></root><kind text="7">dominant</kind></harmony>
+<note id="m27-r137"><pitch><step>G</step><alter>1</alter><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m27-r139"><pitch><step>F</step><alter>1</alter><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+<note id="m27-r141"><pitch><step>E</step><alter>1</alter><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><accidental>sharp</accidental><beam number="1">begin</beam></note>
+<note id="m27-r143"><pitch><step>D</step><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+<note id="m27-r145"><pitch><step>C</step><alter>1</alter><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m27-r147"><pitch><step>B</step><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+</measure>
+<measure number="28">
+<direction><direction-type><words/></direction-type><sound tempo="77.33"/></direction>
+<harmony placement="above"><root><root-step>F</root-step><root-alter>1</root-alter></root><kind text="m">minor</kind></harmony>
+<note id="m28-r148"><pitch><step>A</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>half</type><dot/></note>
+</measure>
+<measure number="29">
+<direction><direction-type><words/></direction-type><sound tempo="89.24"/></direction>
+<harmony placement="above"><root><root-step>D</root-step></root><kind text="">major</kind></harmony>
+<direction placement="below"><direction-type><words font-style="italic">cresc. e accel.</words></direction-type></direction>
+<note id="m29-r152"><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<direction placement="below"><direction-type><dashes type="start"/></direction-type></direction>
+<note id="m29-r153"><pitch><step>G</step><alter>1</alter><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+<note id="m29-r154"><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m29-r155"><pitch><step>G</step><alter>1</alter><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+<note id="m29-r156"><pitch><step>A</step><octave>4</octave></pitch><duration>2</duration><voice>1</voice><type>quarter</type></note>
+</measure>
+<measure number="30">
+<direction><direction-type><words/></direction-type><sound tempo="99.57"/></direction>
+<harmony placement="above"><root><root-step>F</root-step><root-alter>1</root-alter></root><kind text="m">minor</kind><bass><bass-step>C</bass-step><bass-alter>1</bass-alter></bass></harmony>
+<note id="m30-r158"><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m30-r159"><pitch><step>G</step><alter>1</alter><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+<note id="m30-r160"><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m30-r161"><pitch><step>G</step><alter>1</alter><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+<note id="m30-r162"><pitch><step>A</step><octave>4</octave></pitch><duration>2</duration><voice>1</voice><type>quarter</type></note>
+</measure>
+<measure number="31">
+<direction><direction-type><words/></direction-type><sound tempo="104.81"/></direction>
+<harmony placement="above"><root><root-step>D</root-step></root><kind text="">major</kind><bass><bass-step>C</bass-step></bass></harmony>
+<note id="m31-r165"><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m31-r166"><pitch><step>G</step><alter>1</alter><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+<note id="m31-r167"><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m31-r168"><pitch><step>G</step><alter>1</alter><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+<note id="m31-r169"><pitch><step>A</step><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m31-r170"><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+<direction placement="below"><direction-type><dashes type="stop"/></direction-type></direction>
+</measure>
+<measure number="32">
+<direction><direction-type><words/></direction-type><sound tempo="46.96"/></direction>
+<harmony placement="above"><root><root-step>C</root-step><root-alter>1</root-alter></root><kind text="">major</kind></harmony>
+<direction placement="below"><direction-type><dynamics><f/></dynamics></direction-type></direction>
+<note id="m32-r173"><pitch><step>C</step><alter>1</alter><octave>5</octave></pitch><duration>6</duration><voice>1</voice><type>half</type><dot/><notations><fermata type="upright"/></notations></note>
+</measure>
+<measure number="33">
+<direction><direction-type><words/></direction-type><sound tempo="86.85"/></direction>
+<harmony placement="above"><root><root-step>A</root-step></root><kind text="maj7">major-seventh</kind></harmony>
+<direction placement="below"><direction-type><dynamics><p/></dynamics></direction-type></direction>
+<direction placement="below"><direction-type><words font-style="italic">a tempo</words></direction-type></direction>
+<note id="m33-r175"><pitch><step>C</step><alter>1</alter><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m33-r177"><pitch><step>F</step><alter>1</alter><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+<note id="m33-r179"><pitch><step>G</step><alter>1</alter><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m33-r181"><pitch><step>A</step><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+<note id="m33-r183"><pitch><step>G</step><alter>1</alter><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m33-r185"><pitch><step>F</step><alter>1</alter><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+</measure>
+<measure number="34">
+<direction><direction-type><words/></direction-type><sound tempo="68.55"/></direction>
+<harmony placement="above"><root><root-step>B</root-step></root><kind text="m7">minor-seventh</kind></harmony>
+<note id="m34-r187"><pitch><step>D</step><octave>5</octave></pitch><duration>6</duration><voice>1</voice><type>half</type><dot/></note>
+</measure>
+<measure number="35">
+<direction><direction-type><words/></direction-type><sound tempo="86.67"/></direction>
+<harmony placement="above"><root><root-step>E</root-step></root><kind text="7sus4">suspended-fourth</kind></harmony>
+<note id="m35-r189"><pitch><step>D</step><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m35-r191"><pitch><step>F</step><alter>1</alter><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+<note id="m35-r193"><pitch><step>G</step><alter>1</alter><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m35-r195"><pitch><step>A</step><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+<note id="m35-r197"><pitch><step>G</step><alter>1</alter><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m35-r199"><pitch><step>F</step><alter>1</alter><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+</measure>
+<measure number="36">
+<direction><direction-type><words/></direction-type><sound tempo="65.19"/></direction>
+<harmony placement="above"><root><root-step>A</root-step></root><kind text="maj7">major-seventh</kind></harmony>
+<note id="m36-r201"><pitch><step>C</step><alter>1</alter><octave>5</octave></pitch><duration>6</duration><voice>1</voice><type>half</type><dot/></note>
+</measure>
+<measure number="37">
+<direction><direction-type><words/></direction-type><sound tempo="85.44"/></direction>
+<harmony placement="above"><root><root-step>A</root-step></root><kind text="maj7">major-seventh</kind></harmony>
+<note id="m37-r203"><pitch><step>C</step><alter>1</alter><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m37-r205"><pitch><step>F</step><alter>1</alter><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+<note id="m37-r207"><pitch><step>G</step><alter>1</alter><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m37-r209"><pitch><step>A</step><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+<note id="m37-r211"><pitch><step>G</step><alter>1</alter><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m37-r213"><pitch><step>F</step><alter>1</alter><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+</measure>
+<measure number="38">
+<direction><direction-type><words/></direction-type><sound tempo="61.55"/></direction>
+<harmony placement="above"><root><root-step>B</root-step></root><kind text="m7">minor-seventh</kind></harmony>
+<note id="m38-r215"><pitch><step>D</step><octave>5</octave></pitch><duration>6</duration><voice>1</voice><type>half</type><dot/></note>
+</measure>
+<measure number="39">
+<direction><direction-type><words/></direction-type><sound tempo="67.02"/></direction>
+<harmony placement="above"><root><root-step>E</root-step></root><kind text="7sus4">suspended-fourth</kind></harmony>
+<note id="m39-r217"><pitch><step>B</step><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m39-r219"><pitch><step>A</step><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+<note id="m39-r221"><pitch><step>G</step><alter>1</alter><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m39-r223"><pitch><step>A</step><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+<note id="m39-r225"><pitch><step>G</step><alter>1</alter><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">begin</beam></note>
+<note id="m39-r227"><pitch><step>B</step><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type><beam number="1">end</beam></note>
+</measure>
+<measure number="40">
+<direction><direction-type><words/></direction-type><sound tempo="50.87"/></direction>
+<harmony placement="above"><root><root-step>A</root-step></root><kind text="">major</kind></harmony>
+<note id="m40-r229"><pitch><step>A</step><octave>5</octave></pitch><duration>6</duration><voice>1</voice><type>half</type><dot/></note>
+</measure>
+<measure number="41">
+<direction><direction-type><words/></direction-type><sound tempo="39.94"/></direction>
+<harmony placement="above"><root><root-step>A</root-step></root><kind text="">major</kind></harmony>
+<note id="m41-r234"><pitch><step>C</step><alter>1</alter><octave>5</octave></pitch><duration>6</duration><voice>1</voice><type>half</type><dot/></note>
+<barline location="right"><bar-style>light-heavy</bar-style></barline>
+</measure>
+</part></score-partwise>
