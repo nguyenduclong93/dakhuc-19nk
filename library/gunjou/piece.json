@@ -1,0 +1,47 @@
+{
+ "id": "gunjou",
+ "added": "2026-12-12T12:51:30Z",
+ "kind": "drum",
+ "title": "群青",
+ "title_vi": "Gunjou",
+ "artist": "YOASOBI",
+ "cover_by": "Sheet trống: 陈老师 (BOURBON)",
+ "key": null,
+ "time_sig": "4/4",
+ "tempo": 135,
+ "measures": 127,
+ "difficulty": null,
+ "tags": [
+  "drum"
+ ],
+ "status": "needs-review",
+ "sample": false,
+ "source": {
+  "platform": "YouTube",
+  "url": "https://www.youtube.com/watch?v=dHv6s0QDQgs",
+  "video_type": "drum-sheet"
+ },
+ "current_version": "v001",
+ "cover": "cover.jpg",
+ "cover_src": "iTunes: 群青 - Single (YOASOBI, 2020)",
+ "groups": [
+  "Nhạc Nhật"
+ ],
+ "versions": [
+  {
+   "id": "v001",
+   "label": "Chép từ sheet video",
+   "file": "versions/v001.drum.json",
+   "author": "pipeline",
+   "created_at": "2026-12-12",
+   "note": "Chép lại từ sheet trong video: đọc bằng mắt đủ 127 ô (cross-stick có láy, dấu o mở hi-hat, crash và crash 2 phân biệt theo dòng phụ: crash 2 ở ô 23, 88, 92, 102). Đoạn lặp ô 104-111 viết ra hai lần theo thứ tự chơi, nên từ dòng lặp thứ hai số ô trong app lớn hơn số trên ảnh 8. Tiếng gốc tách Trống/Nhạc 2 lượt (BS-RoFormer SW + htdemucs_ft). Khớp tiếng trống tách: 1207/1215 tiếng gõ rơi đúng lưới ô nhịp trong 50 ms (trung vị 7.7 ms), tempo 135 đều; 1082/1607 nốt có tiếng gõ tách riêng được (hi-hat móc kép dày dưới crash khó tách từng tiếng)."
+  }
+ ],
+ "duration": 243.5,
+ "preview": {
+  "file": "preview.mp4",
+  "start": 104.14,
+  "dur": 20,
+  "how": "đoạn lặp lại nhiều nhất (SSM chroma), lùi về đầu câu ô 59 (điệp khúc)"
+ }
+}
