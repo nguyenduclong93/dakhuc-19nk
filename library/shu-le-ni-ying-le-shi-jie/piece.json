@@ -1,0 +1,47 @@
+{
+ "id": "shu-le-ni-ying-le-shi-jie",
+ "added": "2026-12-12T11:48:50Z",
+ "kind": "drum",
+ "title": "输了你赢了世界又如何 (Live)",
+ "title_vi": "Thâu Liễu Nhĩ Doanh Liễu Thế Giới Hựu Như Hà",
+ "artist": "林俊杰",
+ "cover_by": "Sheet trống: 陈老师 (Good Sheet Music – Drums)",
+ "key": null,
+ "time_sig": "4/4",
+ "tempo": 68,
+ "measures": 72,
+ "difficulty": null,
+ "tags": [
+  "drum"
+ ],
+ "status": "reviewed",
+ "sample": false,
+ "source": {
+  "platform": "YouTube",
+  "url": "https://www.youtube.com/watch?v=9iBbYuqLf4c",
+  "video_type": "drum-sheet"
+ },
+ "current_version": "v001",
+ "cover": "cover.jpg",
+ "cover_src": "iTunes: 林俊傑 - 輸了你贏了世界又如何 (Live), 夢想的聲音第二季 第4期 (Live)",
+ "groups": [
+  "Nhạc Trung"
+ ],
+ "versions": [
+  {
+   "id": "v001",
+   "label": "Chép từ sheet video",
+   "file": "versions/v001.drum.json",
+   "author": "pipeline",
+   "created_at": "2026-12-12",
+   "note": "Chép lại từ sheet trong video: đọc bằng mắt đủ 72 ô (đoạn nghỉ 8+4 ô và 3 ô như video, hai ô 2/4, crash rung 3 gạch, láy, liên ba, liên sáu, móc tam, dấu o mở hi-hat; crash và crash 2 phân biệt theo dòng phụ). Tiếng gốc tách Trống/Nhạc 2 lượt (BS-RoFormer SW + htdemucs_ft). Khớp tiếng trống tách: 580/654 nốt trong 50 ms, lệch trung vị 12 ms."
+  }
+ ],
+ "duration": 283.3,
+ "preview": {
+  "file": "preview.mp4",
+  "start": 169.51,
+  "dur": 20,
+  "how": "điệp khúc cuối, ô 48"
+ }
+}
