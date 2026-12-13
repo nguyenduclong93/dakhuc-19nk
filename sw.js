@@ -7,8 +7,8 @@
  *   covers, incipits, sheet page images, review images          stale-while-revalidate
  *   audio stems, previews, piano/drum sound sets                cache-first (Range requests answered from the saved file)
  * Every network fetch is retried (mobile networks drop connections that carry many parallel requests). */
-const BUILD = "2026-12-13T18:26:55.933Z";
-const SHELL = ["index.html","assets/index-CK-Dw_Ah.css","assets/index-gZzXdiu8.js","assets/SignalsmithStretch-CbWaUqaC.js","assets/ink.worker-DDV86dms.js","assets/verovio.worker-DrYzt1V1.js","manifest.webmanifest","icon.svg","icon-192.png","icon-512.png","fonts/edwin-bold.otf","fonts/edwin-italic.otf","fonts/edwin-roman.woff2"];
+const BUILD = "2026-12-13T18:31:25.829Z";
+const SHELL = ["index.html","assets/index-DZ22SClP.css","assets/index-DbQOJRH4.js","assets/SignalsmithStretch-CbWaUqaC.js","assets/ink.worker-DDV86dms.js","assets/verovio.worker-DrYzt1V1.js","manifest.webmanifest","icon.svg","icon-192.png","icon-512.png","fonts/edwin-bold.otf","fonts/edwin-italic.otf","fonts/edwin-roman.woff2"];
 const C_SHELL = 'dk-shell', C_DATA = 'dk-data', C_MEDIA = 'dk-media', C_EXT = 'dk-ext';
 const SCOPE = self.registration.scope; // .../dakhuc-19nk/
 
@@ -165,32 +165,68 @@ async function slice(res, range) {
     'Content-Range': `bytes ${a}-${b}/${buf.byteLength}`, 'Content-Length': String(b - a + 1), 'Accept-Ranges': 'bytes' } });
 }
 
-// "Tải sẵn": the app sends the files every piece needs; they download quietly, two at a time.
-let queue = [], heavyQ = [], running = 0, total = 0, done = 0, bytes = 0, client = null;
+// "Tải sẵn" / "Tải về máy": the app sends the files every piece needs; light files two at a time, drum stems one at a time after them.
+let queue = [], heavyQ = [], running = 0, total = 0, done = 0, bytes = 0, failed = 0;
+const isMedia = (h) => /\/audio\/|\/preview\.|\/(pianos|drums|samples)\//.test(h);
+async function tell(msg) { for (const cl of await self.clients.matchAll({ type: 'window' })) cl.postMessage(msg); }
+const progress = () => tell({ type: 'dk-warm', done, total, bytes, failed, busy: running > 0 || queue.length + heavyQ.length > 0 });
+
 self.addEventListener('message', (e) => {
   const d = e.data || {};
   if (d.type === 'dk-warm') {
-    client = e.source;
+    if (!running && !queue.length && !heavyQ.length) { total = done = bytes = failed = 0; }
     const seen = new Set([...queue, ...heavyQ].map((q) => q.u));
-    for (const u of d.urls || []) { const h = new URL(u, SCOPE).href; if (!seen.has(h)) { seen.add(h); const big = /\/audio\//.test(h); (big ? heavyQ : queue).push({ u: h, media: big || /\/(preview\.)|\/(pianos|drums|samples)\//.test(h) }); total++; } }
+    for (const u of d.urls || []) { const h = new URL(u, SCOPE).href; if (!seen.has(h)) { seen.add(h); (/\/audio\//.test(h) ? heavyQ : queue).push({ u: h, media: isMedia(h) }); total++; } }
     e.waitUntil(pump());
   }
+  if (d.type === 'dk-stop') { total -= queue.length + heavyQ.length; queue = []; heavyQ = []; e.waitUntil(progress()); }
+  if (d.type === 'dk-status') e.waitUntil(status(d.groups || {}, !!d.quick).then((groups) => e.source && e.source.postMessage({ type: 'dk-status', id: d.id, groups })));
+  if (d.type === 'dk-drop') e.waitUntil((async () => {
+    for (const u of d.urls || []) { const h = new URL(u, SCOPE).href; for (const n of [C_MEDIA, C_DATA]) await (await caches.open(n)).delete(h); }
+    if (e.source) e.source.postMessage({ type: 'dk-dropped', id: d.id });
+  })());
 });
+
+/** For each group of files: how many and how many bytes are on the device, and the full size (HEAD for the missing ones). */
+async function status(groups, quick) {
+  const out = {};
+  for (const [name, urls] of Object.entries(groups)) {
+    const g = { n: urls.length, have: 0, size: 0, haveSize: 0, gone: 0 };
+    const missing = [];
+    for (const u of urls) {
+      const h = new URL(u, SCOPE).href;
+      const r = await caches.match(h, { ignoreVary: true });
+      if (!r) { missing.push(h); continue; }
+      let n = Number(r.headers.get('content-length')) || 0;
+      if (!n && !isMedia(h)) n = (await r.blob()).size;
+      g.have++; g.haveSize += n; g.size += n;
+    }
+    g.missing = missing.length;
+    if (quick) { out[name] = g; continue; }
+    for (let i = 0; i < missing.length; i += 16) {
+      // a file the server does not have (404) is not counted: the app already copes without it
+      const ns = await Promise.all(missing.slice(i, i + 16).map((h) => fetch(h, { method: 'HEAD' }).then((r) => { if (r.status === 404) { g.gone++; return 0; } return Number(r.headers.get('content-length')) || 0; }).catch(() => 0)));
+      g.size += ns.reduce((a, b) => a + b, 0);
+    }
+    out[name] = g;
+  }
+  return out;
+}
+
 // a new build is installing: stop taking downloads so this worker can hand over (the new one carries on)
 self.registration.addEventListener('updatefound', () => { queue = []; heavyQ = []; });
 async function pump() {
   const jobs = [];
   if (self.registration.installing || self.registration.waiting) { queue = []; heavyQ = []; }
-  // light files two at a time; drum stems one at a time and only once the light ones are done
-  while (queue.length ? running < 2 : running < 1 && heavyQ.length) {
+  while (queue.length ? running < 4 : running < 2 && heavyQ.length) {
     const q = queue.length ? queue.shift() : heavyQ.shift(); running++;
     jobs.push((async () => {
       try {
         const c = await caches.open(q.media ? C_MEDIA : C_DATA);
-        if (!(await c.match(q.u))) { const r = await net(q.u); if (ok(r)) { bytes += Number(r.headers.get('content-length')) || 0; await c.put(q.u, r); } }
-      } catch { /* try again next start */ }
+        if (!(await c.match(q.u))) { const r = await net(q.u); if (ok(r)) { bytes += Number(r.headers.get('content-length')) || 0; await c.put(q.u, r); } else if (r.status !== 404) failed++; }
+      } catch { failed++; /* try again next time */ }
       running--; done++;
-      if (client && (done === total || done % 5 === 0)) client.postMessage({ type: 'dk-warm', done, total, bytes });
+      await progress();
       await pump();
     })());
   }
