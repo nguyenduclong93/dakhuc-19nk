@@ -7,7 +7,7 @@
  *   covers, incipits, sheet page images, review images          stale-while-revalidate
  *   audio stems, previews, piano/drum sound sets                cache-first (Range requests answered from the saved file)
  * Every network fetch is retried (mobile networks drop connections that carry many parallel requests). */
-const BUILD = "2026-12-15T05:24:46.353Z";
+const BUILD = "2026-12-15T05:41:51.223Z";
 const SHELL = ["index.html","assets/index-ClqwqtM5.css","assets/index-z08nvm7t.js","assets/SignalsmithStretch-CbWaUqaC.js","assets/ink.worker-DDV86dms.js","assets/verovio.worker-DxxALJLT.js","manifest.webmanifest","icon.svg","icon-192.png","icon-512.png","fonts/edwin-bold.otf","fonts/edwin-italic.otf","fonts/edwin-roman.woff2"];
 const C_SHELL = 'dk-shell', C_DATA = 'dk-data', C_MEDIA = 'dk-media', C_EXT = 'dk-ext';
 const SCOPE = self.registration.scope; // .../dakhuc-19nk/
@@ -106,10 +106,13 @@ async function meta(url, e) {
   const c = await caches.open(C_DATA);
   const u = key(url);
   const hit = await c.match(u);
+  // (12-15) read the saved copy NOW: once `hit` is handed to the page its body is used and hit.clone() throws, which
+  // silently killed every update of piece.json/index.json (new fields like "steps" never reached installed apps)
+  const oldP = hit ? hit.clone().text().catch(() => null) : Promise.resolve(null);
   const p = net(u, { cache: 'no-cache' }).then(async (r) => {
     if (!ok(r)) return r;
     const txt = await r.clone().text();
-    const old = hit ? await hit.clone().text() : null;
+    const old = await oldP;
     await c.put(u, r.clone());
     if (old !== null && old !== txt) {
       clearTimeout(metaTimer);
