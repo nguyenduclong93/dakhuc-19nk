@@ -162,80 +162,65 @@
    21,
    36
   ],
-  "intro": "Cả điệp khúc chạy tiến trình 4-5-3-6-2-5-1 (Re♭ Mi♭ Do thứ Fa thứ Si♭ thứ Mi♭ La♭), hai lượt 8 ô. Đây là \"vòng hoàng gia\", rất phổ biến trong nhạc pop Hoa và Nhật. Người soạn dùng một công thức tay trái cho cả đoạn và chỉ đổi nốt theo hợp âm. Học được công thức này là đệm được rất nhiều bài.",
+  "intro": "Tiến trình 4-5-3-6-2-5-1 (Re♭ Mi♭ Dom Fam Si♭m Mi♭ La♭), hai lượt 8 ô.",
   "list": [
    {
     "n": 1,
     "version": "v008",
     "short": "Giai điệu",
     "name": "Giai điệu",
-    "add": "chỉ có giai điệu (nốt cao nhất của tay phải), 107 nốt.",
-    "rule": "Phần đệm nào cũng dựng trên giai điệu. Phải thuộc giai điệu và biết mỗi câu rơi vào hợp âm nào thì mới chọn được nốt đệm.",
-    "tip": "Vừa đàn vừa hát nhẩm. Để ý các nốt dài ở phách 1: chúng hầu như luôn là nốt của hợp âm (ô 24 nốt Fa trên hợp âm Fa thứ, ô 25 nốt Si♭ trên Si♭ thứ)."
+    "add": "chỉ giai điệu (nốt cao nhất tay phải).",
+    "rule": "Đệm luôn dựng trên giai điệu. Cả đoạn chạy vòng 4-5-3-6-2-5-1: Re♭ Mi♭ Dom Fam Si♭m Mi♭ La♭, hai lượt 8 ô. Nốt dài ở phách 1 gần như luôn là nốt của hợp âm.",
+    "tip": "Vừa đàn vừa hát nhẩm, nhìn tên hợp âm trên sheet."
    },
    {
     "n": 2,
     "version": "v009",
-    "short": "+ Bass",
+    "short": "Bass",
     "name": "Thêm bass",
-    "add": "nốt bass của tay trái (68 nốt): nốt gốc của hợp âm, phần lớn đánh quãng 8.",
-    "rule": "Bass là nốt gốc của hợp âm, đánh ở phách 1 và phách 3. Thêm một nốt ở \"và\" của phách 4 để đẩy sang ô sau. Theo tiến trình, bass đi Re♭, Mi♭, Do, Fa, Si♭, Mi♭, La♭. Chỗ ghi Si♭m7/Re♭ hay Mi♭7/Re♭ (ô 21–22, 29–30) là bass đứng yên ở Re♭ trong khi hợp âm bên trên đổi.",
-    "tip": "Đọc to tên hợp âm khi đánh bass. Quãng 8 tay trái dùng ngón 5 và 1, cổ tay thẳng, nhấc cả bàn tay khi đổi hợp âm.",
+    "add": "nốt gốc hợp âm ở tay trái, phần lớn đánh quãng 8.",
+    "rule": "Bass = nốt gốc của hợp âm, đánh ở phách 1 và phách 3, thêm một nốt ở \"và\" của phách 4 để dẫn sang ô sau.",
+    "tip": "Đọc to tên hợp âm khi đánh bass.",
     "grid": [
      {
       "label": "Bass trong một ô · ô 25",
-      "cells": "B.......B.....B.",
-      "note": "Phách 1: quãng 8 · phách 3: nốt gốc · \"và\" của phách 4: quãng 8 đẩy sang ô sau"
+      "cells": "B.......B.....B."
      }
     ]
    },
    {
     "n": 3,
     "version": "v010",
-    "short": "+ Tay trái",
+    "short": "Tay trái",
     "name": "Tay trái đầy đủ",
-    "add": "phần dập và rải của tay trái (144 nốt): nốt 5, nốt gốc ở quãng cao, hợp âm 2 nốt.",
-    "rule": "Đây là công thức \"bass + dập\" của pop Hoa, chia theo móc kép. Phách 1 đánh bass quãng 8. Chữ \"a\" của phách 1 là nốt 5. Phách 2 dập hai nốt trên của hợp âm (La♭+Re♭ trên Si♭ thứ, Fa+La♭ trên Fa thứ). Sau đó nốt 5 và nốt gốc nối nhau, nửa sau ô lặp lại hình đó. Các nốt lệch phách (\"a\", \"và\") làm bài nảy lên mà không cần trống. Bass giữ nền, dập giữ nhịp.",
-    "tip": "Tập riêng tay trái ở ô 25 (bấm lặp ô 25), chỉ một hợp âm, cho đến khi đều. Sau đó đổi qua các hợp âm của tiến trình, cuối cùng mới ghép giai điệu ở 60% tốc độ.",
+    "add": "phần dập của tay trái: nốt 5, nốt gốc cao, hợp âm 2 nốt.",
+    "rule": "Công thức \"bass + dập\" của pop Hoa: bass quãng 8 ở phách 1, nốt 5 ở chữ \"a\", phách 2 dập hai nốt trên của hợp âm, nửa sau ô lặp lại. Cả đoạn chỉ một hình này, đổi nốt theo hợp âm.",
+    "tip": "Lặp riêng ô 25 bằng tay trái cho đều, rồi mới ghép giai điệu ở 60%.",
     "grid": [
      {
-      "label": "Mẫu tay trái điệp khúc · ô 25 (Si♭m)",
+      "label": "Mẫu tay trái · ô 25 (Si♭ thứ)",
       "cells": "B..rD.rrBrr.D.B.",
-      "note": "B = Si♭1+Si♭2 (quãng 8) · • ở \"a\" của phách 1 = Fa3 (nốt 5) · D = La♭3+Re♭4 (nốt 7 và 3)"
+      "note": "B bass quãng 8 · • nốt 5 / nốt gốc · D hai nốt trên của hợp âm"
      }
     ]
    },
    {
     "n": 4,
     "version": "v011",
-    "short": "+ Quãng 8",
+    "short": "Quãng 8",
     "name": "Quãng 8 tay phải",
-    "add": "nốt thấp hơn giai điệu đúng một quãng 8 (77 nốt).",
-    "rule": "Điệp khúc cần dày và vang hơn phiên khúc, và cách đơn giản nhất là nhân đôi giai điệu xuống một quãng 8. Người soạn chỉ nhân đôi nốt dài hoặc nốt rơi vào phách và \"và\". Các nốt móc kép lướt qua thì để đơn, ví dụ ô 23: Sol+Sol, Fa, Sol+Sol, Fa. Phiên khúc (ô 5–12) không có quãng 8 nào, nên vào điệp khúc nghe bung ra.",
-    "tip": "Ngón 1 và 5 giữ khung quãng 8, cổ tay thả lỏng. Nốt đơn xen giữa đánh bằng ngón 4 hoặc 5 để giai điệu liền.",
-    "grid": [
-     {
-      "label": "Mẫu tay trái điệp khúc · ô 25 (Si♭m)",
-      "cells": "B..rD.rrBrr.D.B.",
-      "note": "B = Si♭1+Si♭2 (quãng 8) · • ở \"a\" của phách 1 = Fa3 (nốt 5) · D = La♭3+Re♭4 (nốt 7 và 3)"
-     }
-    ]
+    "add": "nốt thấp hơn giai điệu một quãng 8.",
+    "rule": "Điệp khúc cần dày hơn phiên khúc nên giai điệu được nhân đôi quãng 8, nhưng chỉ ở nốt dài hoặc nốt đúng phách. Nốt móc kép lướt thì để đơn.",
+    "tip": "Ngón 1 và 5 giữ khung quãng 8, cổ tay thả lỏng."
    },
    {
     "n": 5,
     "version": "v012",
     "short": "Đầy đủ",
     "name": "Đầy đủ",
-    "add": "nốt hợp âm chèn vào giữa quãng 8 (57 nốt).",
-    "rule": "Ở phách mạnh đầu câu và nốt cuối câu, người soạn chèn 1–2 nốt của hợp âm vào giữa quãng 8 để chỗ nhấn thành hợp âm 3–4 nốt. Ví dụ ô 24 phách 1 là Fa-La♭-Do-Fa: quãng 8 Fa cộng nốt 3 và nốt 5 của Fa thứ. Nốt chèn luôn thuộc hợp âm đang chạy, và là nốt gần nhất nằm dưới giai điệu.",
-    "tip": "Tập cả đoạn ở 70% rồi tăng dần. Sau đó thử tự chèn nốt hợp âm ở bước 4 trước khi nhìn bản gốc, rồi so lại.",
-    "grid": [
-     {
-      "label": "Mẫu tay trái điệp khúc · ô 25 (Si♭m)",
-      "cells": "B..rD.rrBrr.D.B.",
-      "note": "B = Si♭1+Si♭2 (quãng 8) · • ở \"a\" của phách 1 = Fa3 (nốt 5) · D = La♭3+Re♭4 (nốt 7 và 3)"
-     }
-    ]
+    "add": "nốt hợp âm chèn giữa quãng 8.",
+    "rule": "Ở chỗ nhấn đầu câu và cuối câu, chèn 1–2 nốt của hợp âm vào giữa quãng 8 (ô 24: Fa-La♭-Do-Fa).",
+    "tip": "Tập cả đoạn ở 70% rồi tăng dần."
    }
   ],
   "sources": [
