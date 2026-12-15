@@ -77,49 +77,58 @@
    "note": "Bản Giai điệu + hợp âm rút từ bản đầy đủ v006 (bản v006 giữ nguyên, không sửa nốt nào). Một khuông: giai điệu là nốt cao nhất của tay phải ở mỗi thời điểm (625 nốt), bỏ tay trái và các nốt dưới. Hợp âm giữ y bộ hợp âm của v006 (110 ký hiệu, cùng vị trí) để hai bản khớp nhau. Nhịp, trường độ, tempo giữ như bản đầy đủ. Nút Giai điệu / Đầy đủ trên thanh tiêu đề chuyển giữa hai bản."
   },
   {
-   "id": "v008",
-   "file": "versions/v008.step.musicxml",
+   "id": "v013",
+   "file": "versions/v013.step.musicxml",
    "author": "pipeline",
    "created_at": "2026-12-15",
    "step": 1,
-   "label": "Dựng ĐK1 · 1 Giai điệu",
-   "note": "Bước 1/5 dựng điệp khúc 1 (ô 21–36), tách từ chính bản đầy đủ v006, không thêm nốt nào. Nốt vàng = nốt mới thêm ở bước này."
+   "label": "Dựng ĐK1 · 1 Hợp âm khối (bản tập)",
+   "note": "Bản tập viết từ tên hợp âm của bản v006 để luyện kỹ năng đệm, KHÔNG phải bản chép. Bước 1/6 dựng điệp khúc 1 (ô 21–36). Nốt vàng = phần cần chú ý ở bước này."
   },
   {
-   "id": "v009",
-   "file": "versions/v009.step.musicxml",
+   "id": "v014",
+   "file": "versions/v014.step.musicxml",
    "author": "pipeline",
    "created_at": "2026-12-15",
    "step": 2,
-   "label": "Dựng ĐK1 · 2 Thêm bass",
-   "note": "Bước 2/5 dựng điệp khúc 1 (ô 21–36), tách từ chính bản đầy đủ v006, không thêm nốt nào. Nốt vàng = nốt mới thêm ở bước này."
+   "label": "Dựng ĐK1 · 2 Theo phách (bản tập)",
+   "note": "Bản tập viết từ tên hợp âm của bản v006 để luyện kỹ năng đệm, KHÔNG phải bản chép. Bước 2/6 dựng điệp khúc 1 (ô 21–36). Nốt vàng = phần cần chú ý ở bước này."
   },
   {
-   "id": "v010",
-   "file": "versions/v010.step.musicxml",
+   "id": "v015",
+   "file": "versions/v015.step.musicxml",
    "author": "pipeline",
    "created_at": "2026-12-15",
    "step": 3,
-   "label": "Dựng ĐK1 · 3 Tay trái đầy đủ",
-   "note": "Bước 3/5 dựng điệp khúc 1 (ô 21–36), tách từ chính bản đầy đủ v006, không thêm nốt nào. Nốt vàng = nốt mới thêm ở bước này."
+   "label": "Dựng ĐK1 · 3 Luyện mẫu (bản tập)",
+   "note": "Bản tập viết từ tên hợp âm của bản v006 để luyện kỹ năng đệm, KHÔNG phải bản chép. Bước 3/6 dựng điệp khúc 1 (ô 21–36). Nốt vàng = phần cần chú ý ở bước này."
   },
   {
-   "id": "v011",
-   "file": "versions/v011.step.musicxml",
+   "id": "v016",
+   "file": "versions/v016.step.musicxml",
    "author": "pipeline",
    "created_at": "2026-12-15",
    "step": 4,
-   "label": "Dựng ĐK1 · 4 Quãng 8 tay phải",
-   "note": "Bước 4/5 dựng điệp khúc 1 (ô 21–36), tách từ chính bản đầy đủ v006, không thêm nốt nào. Nốt vàng = nốt mới thêm ở bước này."
+   "label": "Dựng ĐK1 · 4 Áp mẫu (bản tập)",
+   "note": "Bản tập viết từ tên hợp âm của bản v006 để luyện kỹ năng đệm, KHÔNG phải bản chép. Bước 4/6 dựng điệp khúc 1 (ô 21–36). Nốt vàng = phần cần chú ý ở bước này."
   },
   {
-   "id": "v012",
-   "file": "versions/v012.step.musicxml",
+   "id": "v017",
+   "file": "versions/v017.step.musicxml",
    "author": "pipeline",
    "created_at": "2026-12-15",
    "step": 5,
-   "label": "Dựng ĐK1 · 5 Đầy đủ",
-   "note": "Bước 5/5 dựng điệp khúc 1 (ô 21–36), tách từ chính bản đầy đủ v006, không thêm nốt nào. Nốt vàng = nốt mới thêm ở bước này."
+   "label": "Dựng ĐK1 · 5 Bản thật",
+   "note": "Lấy nguyên từ bản đầy đủ v006, không thêm nốt nào. Bước 5/6 dựng điệp khúc 1 (ô 21–36). Nốt vàng = phần cần chú ý ở bước này."
+  },
+  {
+   "id": "v018",
+   "file": "versions/v018.step.musicxml",
+   "author": "pipeline",
+   "created_at": "2026-12-15",
+   "step": 6,
+   "label": "Dựng ĐK1 · 6 Đầy đủ",
+   "note": "Lấy nguyên từ bản đầy đủ v006, không thêm nốt nào. Bước 6/6 dựng điệp khúc 1 (ô 21–36). Nốt vàng = phần cần chú ý ở bước này."
   }
  ],
  "tags": [
@@ -162,72 +171,85 @@
    21,
    36
   ],
-  "intro": "Tiến trình 4-5-3-6-2-5-1 (Re♭ Mi♭ Dom Fam Si♭m Mi♭ La♭), hai lượt 8 ô.",
+  "intro": "Bước 1–4 là bản tập viết từ hợp âm để luyện kỹ năng; bước 5–6 là bản chép thật.",
   "list": [
    {
     "n": 1,
-    "version": "v008",
-    "short": "Giai điệu",
-    "name": "Giai điệu",
-    "add": "chỉ giai điệu (nốt cao nhất tay phải).",
-    "rule": "Đệm luôn dựng trên giai điệu. Cả đoạn chạy vòng 4-5-3-6-2-5-1: Re♭ Mi♭ Dom Fam Si♭m Mi♭ La♭, hai lượt 8 ô. Nốt dài ở phách 1 gần như luôn là nốt của hợp âm.",
-    "tip": "Vừa đàn vừa hát nhẩm, nhìn tên hợp âm trên sheet."
+    "version": "v013",
+    "short": "Hợp âm khối",
+    "name": "Giai điệu + hợp âm khối",
+    "drill": true,
+    "add": "tay trái giữ hợp âm khối (bass + 3 nốt), đổi khi tên hợp âm đổi.",
+    "rule": "Chưa cần nhịp: tay phải hát giai điệu, tay trái chỉ cần đúng hợp âm. Cả đoạn là vòng 4-5-3-6-2-5-1 (Re♭ Mi♭ Dom Fam Si♭m Mi♭ La♭), chạy hai lượt 8 ô.",
+    "tip": "Đàn đến khi đổi hợp âm không phải nhìn tay."
    },
    {
     "n": 2,
-    "version": "v009",
-    "short": "Bass",
-    "name": "Thêm bass",
-    "add": "nốt gốc hợp âm ở tay trái, phần lớn đánh quãng 8.",
-    "rule": "Bass = nốt gốc của hợp âm, đánh ở phách 1 và phách 3, thêm một nốt ở \"và\" của phách 4 để dẫn sang ô sau.",
-    "tip": "Đọc to tên hợp âm khi đánh bass.",
+    "version": "v014",
+    "short": "Theo phách",
+    "name": "Bass + hợp âm theo phách",
+    "drill": true,
+    "add": "tay trái tách ra: bass quãng 8 ở phách 1 và 3, hợp âm ở phách 2 và 4.",
+    "rule": "Đây là khung \"bass rồi hợp âm\" mà kiểu dập nào cũng dựa vào: tay trái nhảy xuống bass, lên hợp âm, đều như máy đếm.",
+    "tip": "Bật máy đếm, 60%.",
     "grid": [
      {
-      "label": "Bass trong một ô · ô 25",
-      "cells": "B.......B.....B."
+      "label": "Mỗi ô",
+      "cells": "B...D...B...D..."
      }
     ]
    },
    {
     "n": 3,
-    "version": "v010",
-    "short": "Tay trái",
-    "name": "Tay trái đầy đủ",
-    "add": "phần dập của tay trái: nốt 5, nốt gốc cao, hợp âm 2 nốt.",
-    "rule": "Công thức \"bass + dập\" của pop Hoa: bass quãng 8 ở phách 1, nốt 5 ở chữ \"a\", phách 2 dập hai nốt trên của hợp âm, nửa sau ô lặp lại. Cả đoạn chỉ một hình này, đổi nốt theo hợp âm.",
-    "tip": "Lặp riêng ô 25 bằng tay trái cho đều, rồi mới ghép giai điệu ở 60%.",
+    "version": "v015",
+    "short": "Luyện mẫu",
+    "name": "Luyện mẫu tay trái",
+    "drill": true,
+    "add": "mẫu \"bass + dập\" thật của bài, trên một hợp âm (Si♭m7), lặp 4 ô.",
+    "rule": "Cả điệp khúc dùng một hình tay trái: 87% nhịp tay trái của người soạn nằm đúng hình này. Thuộc hình trên một hợp âm trước, chưa cần tay phải.",
+    "tip": "Đếm to \"1 e & a\", bật Lặp, đi từ 50%.",
     "grid": [
      {
-      "label": "Mẫu tay trái · ô 25 (Si♭ thứ)",
-      "cells": "B..rD.rrBrr.D.B.",
-      "note": "B bass quãng 8 · • nốt 5 / nốt gốc · D hai nốt trên của hợp âm"
+      "label": "Mẫu tay trái · Si♭m7",
+      "cells": "B..rD.rrbrr.D.B.",
+      "note": "B bass quãng 8 · b bass cao · • một nốt (nốt 5, nốt gốc) · D hai nốt hợp âm"
      }
     ]
    },
    {
     "n": 4,
-    "version": "v011",
-    "short": "Quãng 8",
-    "name": "Quãng 8 tay phải",
-    "add": "nốt thấp hơn giai điệu một quãng 8.",
-    "rule": "Điệp khúc cần dày hơn phiên khúc nên giai điệu được nhân đôi quãng 8, nhưng chỉ ở nốt dài hoặc nốt đúng phách. Nốt móc kép lướt thì để đơn.",
-    "tip": "Ngón 1 và 5 giữ khung quãng 8, cổ tay thả lỏng."
+    "version": "v016",
+    "short": "Áp mẫu",
+    "name": "Áp mẫu cả vòng",
+    "drill": true,
+    "add": "",
+    "rule": "Cùng hình bước 3, chỉ đổi nốt theo tên hợp âm: bass là nốt gốc (hoặc nốt sau dấu /), nốt 5 ở trên, hai nốt hợp âm trên nữa. Hợp âm đổi giữa ô thì nửa sau đổi theo.",
+    "tip": "Nhìn trước tên hợp âm nửa ô. Ghép tay phải khi tay trái đã tự chạy."
    },
    {
     "n": 5,
-    "version": "v012",
+    "version": "v017",
+    "short": "Bản thật",
+    "name": "Tay trái của người soạn",
+    "add": "chỗ nhịp khác mẫu (khoảng 1 trong 9 nốt).",
+    "rule": "Từ bước này là bản chép thật, không nốt nào thêm. Nhịp gần như theo mẫu, người soạn chỉ đổi vài chỗ để nối câu; nốt hợp âm thì xếp tự do hơn: cùng hợp âm, cách xếp khác.",
+    "tip": "Tập riêng các ô có nốt vàng, rồi ghép tay phải ở 60%."
+   },
+   {
+    "n": 6,
+    "version": "v018",
     "short": "Đầy đủ",
-    "name": "Đầy đủ",
-    "add": "nốt hợp âm chèn giữa quãng 8.",
-    "rule": "Ở chỗ nhấn đầu câu và cuối câu, chèn 1–2 nốt của hợp âm vào giữa quãng 8 (ô 24: Fa-La♭-Do-Fa).",
-    "tip": "Tập cả đoạn ở 70% rồi tăng dần."
+    "name": "Quãng 8 + đầy đủ",
+    "add": "tay phải nhân đôi quãng 8 và chèn nốt hợp âm.",
+    "rule": "Điệp khúc dày lên nhờ quãng 8 ở nốt dài hoặc đúng phách (nốt lướt để đơn). Chỗ nhấn đầu, cuối câu chèn 1–2 nốt hợp âm vào giữa (ô 24: Fa-La♭-Do-Fa).",
+    "tip": "Ngón 1 và 5 giữ khung quãng 8. Cả đoạn ở 70% rồi tăng dần."
    }
   ],
   "sources": [
-   "Pianote: một bài dạy theo 5 cấp (Tiny Dancer)",
-   "Piano With Jonny: Add Harmony to a Melody, 6 cấp",
-   "辛笛《钢琴即兴伴奏速成》: 柱式 → 半分解 → 全分解",
-   "flowkey: chọn tay, chậm, lặp đoạn"
+   "辛笛《钢琴即兴伴奏速成》: 柱式 → 半分解 → 全分解 (hợp âm khối trước, rồi mới tách)",
+   "Piano With Jonny: hợp âm khối trước, rồi hình nhịp tay trái",
+   "Pianote: một bài dạy theo nhiều cấp; học tiến trình trước, nhịp tay trái đếm chậm",
+   "Sweller: worked example, giảm dần hướng dẫn (cognitive load theory)"
   ]
  }
 }
