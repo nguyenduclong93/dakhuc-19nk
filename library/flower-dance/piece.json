@@ -1,0 +1,53 @@
+{
+ "id": "flower-dance",
+ "added": "2026-12-16T17:10:00Z",
+ "versions": [
+  {
+   "id": "v001",
+   "file": "versions/v001.auto.musicxml",
+   "author": "pipeline",
+   "created_at": "2026-12-16",
+   "note": "Video nốt rơi có tên nốt + tay thật, không có sheet. Cao độ đọc từ nốt rơi (khung hình zoom ở 1,2 s đầu và lia ngang 2 lần, đã dò theo từng khung), đối chiếu tiếng: 255/255 nốt nghe thấy, không thêm không bớt. Tay trái/phải lấy từ tay thật trong video (tay trái chỉ giữ bè trầm). Nhịp 4/4 ~141, ghi theo móc đơn; ô đà 3 phách; chậm dần ô 14–16 và ô 30 như video, hợp âm cuối ngân ~4 s. Giọng Sol thăng thứ (5 thăng). Đủ hợp âm từng ô. Bàn tay, ngón lấy từ tay thật; tiếng đàn như người chơi (perf).",
+   "label": "Theo video + hợp âm",
+   "arr": "full",
+   "hands": "versions/v001.hands.json",
+   "perf": "versions/v001.perf.json"
+  },
+  {
+   "id": "v002",
+   "file": "versions/v002.lead.musicxml",
+   "author": "pipeline",
+   "created_at": "2026-12-16",
+   "label": "Giai điệu + hợp âm",
+   "arr": "melody",
+   "note": "Bản Giai điệu + hợp âm rút từ bản đầy đủ v001 (v001 giữ nguyên). Một khuông: nốt cao nhất của tay phải ở mỗi thời điểm (223 nốt), bỏ tay trái. Vì tay phải đàn kiểu rải (giai điệu xen nốt lặp), bản này vẫn giữ các nốt rải đó. Hợp âm giữ y v001 (33 ký hiệu)."
+  }
+ ],
+ "title": "Flower Dance",
+ "artist": "DJ Okawari",
+ "cover_by": "Connor Schröder (Facebook reel)",
+ "key": "Sol thăng thứ",
+ "time_sig": "4/4",
+ "tempo": 141,
+ "measures": 31,
+ "difficulty": null,
+ "tags": ["piano", "j-pop"],
+ "status": "needs-review",
+ "sample": false,
+ "source": {
+  "platform": "Facebook",
+  "url": "https://m.facebook.com/watch/?v=2215555082423445",
+  "video_type": "falling-notes"
+ },
+ "current_version": "v001",
+ "cover": "cover.jpg",
+ "cover_src": "Deezer: DJ Okawari album 'Kaleidoscope' (2011), có bài Flower Dance",
+ "groups": ["Nhạc Nhật"],
+ "moods": ["Trong trẻo", "Rộn ràng"],
+ "preview": {
+  "file": "preview.mp4",
+  "start": 30.35,
+  "dur": 20,
+  "how": "đoạn điệp khúc từ ô 17 (vào đoạn cao, giai điệu lặp)"
+ }
+}
