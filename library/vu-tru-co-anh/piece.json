@@ -1,0 +1,46 @@
+{
+ "id": "vu-tru-co-anh",
+ "added": "2026-12-17T17:30:00Z",
+ "kind": "drum",
+ "title": "Vũ Trụ Có Anh",
+ "artist": "Phương Mỹ Chi",
+ "cover_by": "Live Làn Sóng Xanh 2023 · trống Nhật Hào · sheet trắng để tự soạn",
+ "key": null,
+ "time_sig": "4/4",
+ "tempo": 122,
+ "measures": 108,
+ "difficulty": null,
+ "tags": [
+  "drum",
+  "blank"
+ ],
+ "status": "needs-review",
+ "sample": false,
+ "source": {
+  "platform": "YouTube",
+  "url": "https://www.youtube.com/watch?v=D1XWNB9QSB8",
+  "video_type": "audio-only"
+ },
+ "current_version": "v001",
+ "cover": "cover.jpg",
+ "groups": [
+  "Nhạc Việt"
+ ],
+ "versions": [
+  {
+   "id": "v001",
+   "label": "Sheet trắng + Dàn bài",
+   "file": "versions/v001.drum.json",
+   "author": "pipeline",
+   "created_at": "2026-12-17",
+   "note": "Sheet trắng để tự soạn + Dàn bài: 108 ô 4/4, ♩=122 (lưới phách khớp kick + snare của tiếng trống tách, bản live nên lưới chỉnh theo từng phách, lệch tối đa khoảng 20 ms). Mỗi đoạn bắt đầu dòng mới. Tên đoạn suy từ giọng hát tách và mức trống: Mở đầu 1-8 (trống vào cuối ô 8), Dạo đầu 9-18, Phiên khúc 1 19-26, Phiên khúc 1 · dembow 27-34, Tiền điệp khúc 1 35-42, Điệp khúc 1 43-50 (trống nghỉ 43-46), Drop 1 51-58, Rap 1 59-66, Rap 2 67-74, Tiền điệp khúc 2 75-82, Điệp khúc 2 83-90, Drop 2 91-98, Điệp khúc cuối và kết 99-108. Tiếng gốc tách Trống / Nhạc (BS-RoFormer SW + htdemucs_ft). Dàn bài có thẻ \"Nhật Hào\" ở mỗi đoạn = phần trống của Nhật Hào trong video, máy chép, chưa soát tai."
+  }
+ ],
+ "duration": 217.153,
+ "preview": {
+  "file": "preview.mp4",
+  "start": 170.28,
+  "dur": 20,
+  "how": "cuối điệp khúc 2 (ô 87) vào drop 2"
+ }
+}
