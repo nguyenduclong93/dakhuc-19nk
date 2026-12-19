@@ -1,0 +1,46 @@
+{
+ "id": "cant-take-my-eyes-off-you",
+ "added": "2026-12-19T15:00:00Z",
+ "kind": "drum",
+ "title": "Can't Take My Eyes Off You",
+ "artist": "Frankie Valli",
+ "cover_by": "Sheet trống: Lula Band ver.",
+ "key": null,
+ "time_sig": "4/4",
+ "tempo": 125,
+ "measures": 97,
+ "difficulty": null,
+ "tags": [
+  "drum"
+ ],
+ "status": "needs-review",
+ "sample": false,
+ "source": {
+  "platform": "YouTube",
+  "url": "https://www.youtube.com/watch?v=MFq9PKcUNyM",
+  "video_type": "drum-sheet"
+ },
+ "current_version": "v001",
+ "cover": "cover.jpg",
+ "cover_src": "iTunes: Frankie Valli - Solo (1967), album có bản gốc Can't Take My Eyes Off You",
+ "groups": [
+  "Nhạc Âu Mỹ"
+ ],
+ "versions": [
+  {
+   "id": "v001",
+   "label": "Chép từ sheet video",
+   "file": "versions/v001.drum.json",
+   "author": "pipeline",
+   "created_at": "2026-12-19",
+   "note": "Chép lại từ sheet trong video (Lula Band ver.): đọc bằng mắt đủ 97 ô viết trên ảnh làm nét. Video có lặp và khung 1./2., nên trong app mỗi lượt chơi qua một dòng là một dòng riêng (22 dòng), ô không chơi ở lượt đó được bỏ qua khi phát; số ô app in ở đầu dòng là số thứ tự trong bản chép, không phải số trên ảnh. Cowbell (đầu nốt hình thoi trên dòng trên cùng) máy gõ phát bằng tiếng chuông ride. Đoạn OpenH.H: hi-hat chơi mở theo chữ trên sheet, máy gõ phát hi-hat thường. Tiếng gốc tách Trống/Nhạc 2 lượt (BS-RoFormer SW + htdemucs_ft). Khớp tiếng trống tách: 125 bpm đều, 745/845 thời điểm gõ trong 50 ms (trung vị 9.8 ms)."
+  }
+ ],
+ "duration": 232.8,
+ "preview": {
+  "file": "preview.mp4",
+  "start": 94.41,
+  "dur": 20,
+  "how": "điệp khúc đầu (ô 37, cowbell + crash, 'I love you baby')"
+ }
+}
