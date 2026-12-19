@@ -1,0 +1,3 @@
+Cymbal roll samples (suspended cymbal 1 mp roll, suspended cymbal 2 pp roll, sustain + release):
+Versilian Community Sample Library (VCSL), Sam Gossner / Versilian Studios, CC0 1.0 Universal (public domain).
+https://github.com/sgossner/VCSL
