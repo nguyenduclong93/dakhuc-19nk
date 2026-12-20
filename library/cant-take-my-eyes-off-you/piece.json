@@ -20,7 +20,7 @@
   "url": "https://www.youtube.com/watch?v=MFq9PKcUNyM",
   "video_type": "drum-sheet"
  },
- "current_version": "v002",
+ "current_version": "v003",
  "cover": "cover.jpg",
  "cover_src": "iTunes: Frankie Valli - Solo (1967), album có bản gốc Can't Take My Eyes Off You",
  "groups": [
@@ -42,6 +42,14 @@
    "author": "pipeline",
    "created_at": "2026-12-19",
    "note": "v002 (12-19, Logan): đoạn OpenH.H (ô 30-36, 67-73) Máy gõ phát hi-hat MỞ đúng như chữ trên sheet; nốt hình thoi trên dòng trên cùng là chuông ride (tâm ride), không phải cowbell: ký hiệu MuseScore + tiếng trong video có các họa âm chuông 3-5 kHz. Nốt giữ nguyên như v001. Chép lại từ sheet trong video (Lula Band ver.): đọc bằng mắt đủ 97 ô; mỗi lượt chơi qua một dòng là một dòng app (22 dòng), ô không chơi ở lượt đó được bỏ qua. Khớp tiếng trống tách: 125 bpm, 745/845 tiếng gõ trong 50 ms."
+  },
+  {
+   "id": "v003",
+   "label": "Trải phẳng theo thứ tự",
+   "file": "versions/v003.drum.json",
+   "author": "pipeline",
+   "created_at": "2026-12-20",
+   "note": "v003 (12-20, Logan: \"cắt luôn theo nhịp, thành một sheet full theo thứ tự\"): trải phẳng toàn bài theo đúng thứ tự chơi, không còn dấu lặp hay khung 1./2. để phải nhảy: 118 ô đánh số 1-118 từ đầu đến cuối, 4 ô một dòng (dòng cuối mỗi đoạn 5 ô khi đoạn lẻ), mỗi đoạn mới bắt đầu dòng mới, 29 dòng. Nốt, hi-hat mở, chuông ride giữ y như v002. Nút Ảnh ghép lại từ đúng các ô trong video theo thứ tự này (chữ 1./2. và dấu lặp trong ảnh là của video gốc). Khớp tiếng: 125 bpm, 745/845 tiếng gõ trong 50 ms."
   }
  ],
  "duration": 232.8,
