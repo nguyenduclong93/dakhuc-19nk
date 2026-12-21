@@ -20,7 +20,7 @@
   "url": "https://www.youtube.com/watch?v=MFq9PKcUNyM",
   "video_type": "drum-sheet"
  },
- "current_version": "v003",
+ "current_version": "v004",
  "cover": "cover.jpg",
  "cover_src": "iTunes: Frankie Valli - Solo (1967), album có bản gốc Can't Take My Eyes Off You",
  "groups": [
@@ -50,6 +50,14 @@
    "author": "pipeline",
    "created_at": "2026-12-20",
    "note": "v003 (12-20, Logan: \"cắt luôn theo nhịp, thành một sheet full theo thứ tự\"): trải phẳng toàn bài theo đúng thứ tự chơi, không còn dấu lặp hay khung 1./2. để phải nhảy: 118 ô đánh số 1-118 từ đầu đến cuối, 4 ô một dòng (dòng cuối mỗi đoạn 5 ô khi đoạn lẻ), mỗi đoạn mới bắt đầu dòng mới, 29 dòng. Nốt, hi-hat mở, chuông ride giữ y như v002. Nút Ảnh ghép lại từ đúng các ô trong video theo thứ tự này (chữ 1./2. và dấu lặp trong ảnh là của video gốc). Khớp tiếng: 125 bpm, 745/845 tiếng gõ trong 50 ms."
+  },
+  {
+   "id": "v004",
+   "label": "Hiện dấu hi-hat mở",
+   "file": "versions/v004.drum.json",
+   "author": "pipeline",
+   "created_at": "2026-12-21",
+   "note": "v004 (12-21, Logan: sheet gốc có đoạn OpenH.H, từ đó đánh mở, nhưng sheet của mình không thể hiện): mỗi nốt hi-hat mở trong hai đoạn OpenH.H (ô 41-47 và 82-88) có thêm dấu \"o\" phía trên, cách ghi chuẩn trong các bài trống khác (MuseScore, Guitar Pro, sách Weinberg/PAS); chữ OpenH.H của sheet gốc vẫn giữ. Nốt, thứ tự 118 ô, khớp tiếng y như v003."
   }
  ],
  "duration": 232.8,
