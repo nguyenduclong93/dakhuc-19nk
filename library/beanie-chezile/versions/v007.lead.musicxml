@@ -5643,16 +5643,7 @@
         <type>16th</type>
         <beam number="1">end</beam>
         <beam number="2">backward hook</beam></note>
-      <note id="m95-l9">
-        <pitch>
-          <step>D</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>30240</duration>
-        <voice>1</voice>
-        <type>half</type>
-        <dot/>
-        </note>
+      
       </measure>
     
     <measure implicit="no" number="96">
