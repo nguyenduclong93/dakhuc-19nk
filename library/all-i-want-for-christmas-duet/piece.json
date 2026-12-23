@@ -1,0 +1,78 @@
+{
+ "id": "all-i-want-for-christmas-duet",
+ "added": "2026-12-23T02:30:00Z",
+ "profile": "both",
+ "versions": [
+  {
+   "id": "v001",
+   "file": "versions/v001.musicxml",
+   "author": "pipeline",
+   "created_at": "2026-12-23",
+   "note": "Sheet trong video là gốc (4 khuông: Primo 2 khuông trên, Secondo 2 khuông dưới; video là đoạn ô 46–61 của bản gốc, trong app đánh số ô 1–16: ô 1 = ô 46). Đọc bằng mắt đủ 16 ô × 4 khuông trên ảnh phóng to: liên ba, bắt chéo tay (let go of B / under / over), gliss ô 53, 8va từ ô 53, nốt hoa mỹ, ngón 1-2, dấu tenuto/accent như sheet. Đối chiếu tiếng: 92% nốt nghe thấy đúng cao độ, 90% lệch ≤50 ms; phần không nghe ra là nốt giữa hợp âm bị nốt khác lấn tiếng. Đủ trường độ mọi bè. Nhịp ~143, chỉnh theo từng ô như video. Đủ hợp âm từng ô. Tiếng đàn như người chơi (perf). Chưa có bàn tay (video quay 4 tay từ trên xuống, chưa dò).",
+   "label": "Theo sheet + hợp âm",
+   "arr": "full",
+   "perf": "versions/v001.perf.json"
+  },
+  {
+   "id": "v002",
+   "file": "versions/v002.lead.musicxml",
+   "author": "pipeline",
+   "created_at": "2026-12-23",
+   "label": "Giai điệu + hợp âm",
+   "arr": "melody",
+   "note": "Bản Giai điệu + hợp âm rút từ bản đầy đủ v001 (v001 giữ nguyên). Một khuông: nốt cao nhất của tay phải Primo (87 nốt). Ô 50–52 Primo đàn rải liên ba nên bản này giữ các nốt rải đó. Hợp âm giữ y v001 (18 ký hiệu)."
+  }
+ ],
+ "title": "All I Want for Christmas Is You",
+ "artist": "Mariah Carey",
+ "cover_by": "The Meeks Duo (TikTok @themeeksduo)",
+ "key": "Sol trưởng",
+ "time_sig": "4/4",
+ "tempo": 143,
+ "measures": 16,
+ "difficulty": null,
+ "tags": [
+  "piano",
+  "duet",
+  "4 tay",
+  "giáng sinh"
+ ],
+ "status": "needs-review",
+ "sample": false,
+ "source": {
+  "platform": "TikTok",
+  "url": "https://www.tiktok.com/@themeeksduo",
+  "video_type": "sheet-on-screen"
+ },
+ "current_version": "v001",
+ "cover": "cover.jpg",
+ "cover_src": "iTunes: Mariah Carey album 'Merry Christmas' (1994)",
+ "groups": [
+  "Duet 4 hands"
+ ],
+ "moods": [
+  "Rộn ràng",
+  "Ấm áp"
+ ],
+ "sections": [
+  {
+   "bar": 1,
+   "label": "Đoạn A"
+  },
+  {
+   "bar": 5,
+   "label": "Gian tấu"
+  },
+  {
+   "bar": 9,
+   "label": "Điệp khúc"
+  }
+ ],
+ "sections_by": "auto",
+ "preview": {
+  "file": "preview.mp4",
+  "start": 6.4,
+  "dur": 20,
+  "how": "từ ô 5 (ô 50 trong video, đoạn bắt chéo tay) qua điệp khúc"
+ }
+}
