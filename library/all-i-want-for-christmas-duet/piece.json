@@ -11,7 +11,8 @@
    "note": "Sheet trong video là gốc (4 khuông: Primo 2 khuông trên, Secondo 2 khuông dưới; video là đoạn ô 46–61 của bản gốc, trong app đánh số ô 1–16: ô 1 = ô 46). Đọc bằng mắt đủ 16 ô × 4 khuông trên ảnh phóng to: liên ba, bắt chéo tay (let go of B / under / over), gliss ô 53, 8va từ ô 53, nốt hoa mỹ, ngón 1-2, dấu tenuto/accent như sheet. Đối chiếu tiếng: 92% nốt nghe thấy đúng cao độ, 90% lệch ≤50 ms; phần không nghe ra là nốt giữa hợp âm bị nốt khác lấn tiếng. Đủ trường độ mọi bè. Nhịp ~143, chỉnh theo từng ô như video. Đủ hợp âm từng ô. Tiếng đàn như người chơi (perf). Chưa có bàn tay (video quay 4 tay từ trên xuống, chưa dò).",
    "label": "Theo sheet + hợp âm",
    "arr": "full",
-   "perf": "versions/v001.perf.json"
+   "perf": "versions/v001.perf.json",
+   "opts": "versions/v001.opts.json"
   },
   {
    "id": "v002",
