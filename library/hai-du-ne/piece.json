@@ -251,5 +251,58 @@
    "Pianote: một bài dạy theo nhiều cấp; học tiến trình trước, nhịp tay trái đếm chậm",
    "Sweller: worked example, giảm dần hướng dẫn (cognitive load theory)"
   ]
+ },
+ "route": {
+  "section": "Điệp khúc 1",
+  "bars": [
+   21,
+   36
+  ],
+  "chunks": [
+   [
+    21,
+    24
+   ],
+   [
+    25,
+    28
+   ],
+   [
+    29,
+    32
+   ],
+   [
+    33,
+    36
+   ]
+  ],
+  "levels": [
+   {
+    "n": 1,
+    "name": "Dễ",
+    "short": "Dễ",
+    "version": "v013",
+    "tip": "Tay phải giai điệu, tay trái hợp âm khối (bước 1 Dựng bài)"
+   },
+   {
+    "n": 2,
+    "name": "Tay trái thật",
+    "short": "Tay trái thật",
+    "version": "v017",
+    "tip": "Giai điệu + tay trái của người soạn (bước 5 Dựng bài)"
+   },
+   {
+    "n": 3,
+    "name": "Đầy đủ",
+    "short": "Đầy đủ",
+    "version": "v018",
+    "tip": "Bản chép đầy đủ, đúng nốt bản gốc (bước 6 Dựng bài)"
+   }
+  ],
+  "tempos": [
+   0.6,
+   0.8,
+   1
+  ]
  }
 }
