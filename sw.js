@@ -7,8 +7,8 @@
  *   covers, incipits, sheet page images, review images          stale-while-revalidate
  *   audio stems, previews, piano/drum sound sets                cache-first (Range requests answered from the saved file)
  * Every network fetch is retried (mobile networks drop connections that carry many parallel requests). */
-const BUILD = "2026-12-24T18:19:17.557Z";
-const SHELL = ["index.html","assets/index-BmK_Cszq.css","assets/index-DiPuqiop.js","assets/SignalsmithStretch-CbWaUqaC.js","assets/ink.worker-DDV86dms.js","assets/verovio.worker-exBAUd2A.js","manifest.webmanifest","icon.svg","icon-192.png","icon-512.png","fonts/edwin-bold.otf","fonts/edwin-italic.otf","fonts/edwin-roman.woff2"];
+const BUILD = "2026-12-24T18:23:37.090Z";
+const SHELL = ["index.html","assets/index-CtVRHkk6.css","assets/index-D2uKu_hZ.js","assets/SignalsmithStretch-CbWaUqaC.js","assets/ink.worker-DDV86dms.js","assets/verovio.worker-exBAUd2A.js","manifest.webmanifest","icon.svg","icon-192.png","icon-512.png","fonts/edwin-bold.otf","fonts/edwin-italic.otf","fonts/edwin-roman.woff2"];
 const C_SHELL = 'dk-shell', C_DATA = 'dk-data', C_MEDIA = 'dk-media', C_EXT = 'dk-ext';
 const SCOPE = self.registration.scope; // .../dakhuc-19nk/
 
