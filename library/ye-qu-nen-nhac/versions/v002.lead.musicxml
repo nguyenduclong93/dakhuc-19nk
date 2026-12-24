@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 4.0 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
+<score-partwise version="4.0"><work><work-title>夜曲</work-title></work><identification><creator type="composer">周杰伦</creator><creator type="arranger">玫瑰不开了</creator></identification><part-list><score-part id="P1"><part-name>Piano</part-name></score-part></part-list><part id="P1">
+<measure number="1">
+<attributes><divisions>12</divisions><key><fifths>3</fifths><mode>minor</mode></key><time><beats>4</beats><beat-type>4</beat-type></time><clef><sign>G</sign><line>2</line></clef></attributes>
+<direction><direction-type><words/></direction-type><sound tempo="135.59"/></direction>
+<direction placement="above"><direction-type><metronome><beat-unit>quarter</beat-unit><per-minute>136</per-minute></metronome></direction-type></direction>
+<direction placement="above"><direction-type><words font-style="italic">Nền nhạc vào</words></direction-type></direction>
+<note><rest measure="yes"/><duration>48</duration><voice>1</voice></note>
+</measure>
+<measure number="2">
+<direction><direction-type><words/></direction-type><sound tempo="136.36"/></direction>
+<harmony print-frame="no"><root><root-step>F</root-step><root-alter>1</root-alter></root><kind text="m">minor</kind></harmony>
+<note id="yq1"><pitch><step>A</step><alter>1</alter><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><accidental>sharp</accidental><beam number="1">begin</beam></note>
+<note id="yq2"><pitch><step>C</step><alter>1</alter><octave>4</octave></pitch><duration>6</duration><tie type="start"/><voice>1</voice><type>eighth</type><beam number="1">continue</beam><notations><tied type="start"/></notations></note>
+<note id="yq3"><pitch><step>C</step><alter>1</alter><octave>4</octave></pitch><duration>6</duration><tie type="stop"/><voice>1</voice><type>eighth</type><beam number="1">end</beam><notations><tied type="stop"/></notations></note>
+<note><rest/><duration>6</duration><voice>1</voice><type>eighth</type></note>
+<note><rest/><duration>12</duration><voice>1</voice><type>quarter</type></note>
+<note id="yq4"><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
+</measure>
+<measure number="3">
+<direction><direction-type><words/></direction-type><sound tempo="135.59"/></direction>
+<harmony print-frame="no"><root><root-step>E</root-step></root><kind text="">major</kind></harmony>
+<note><rest/><duration>12</duration><voice>1</voice><type>quarter</type></note>
+<note id="yq14"><pitch><step>E</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
+<note id="yq15"><pitch><step>G</step><alter>1</alter><octave>4</octave></pitch><duration>24</duration><voice>1</voice><type>half</type></note>
+</measure>
+<measure number="4">
+<direction><direction-type><words/></direction-type><sound tempo="136.36"/></direction>
+<harmony print-frame="no"><root><root-step>D</root-step></root><kind text="">major</kind></harmony>
+<note><rest/><duration>24</duration><voice>1</voice><type>half</type></note>
+<note id="yq25"><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>24</duration><voice>1</voice><type>half</type></note>
+</measure>
+<measure number="5">
+<direction><direction-type><words/></direction-type><sound tempo="135.59"/></direction>
+<harmony print-frame="no"><root><root-step>A</root-step></root><kind text="">major</kind></harmony>
+<note><rest/><duration>24</duration><voice>1</voice><type>half</type></note>
+<note id="yq35"><pitch><step>C</step><alter>1</alter><octave>4</octave></pitch><duration>24</duration><voice>1</voice><type>half</type></note>
+</measure>
+<measure number="6">
+<direction><direction-type><words/></direction-type><sound tempo="136.36"/></direction>
+<harmony print-frame="no"><root><root-step>B</root-step></root><kind text="m">minor</kind></harmony>
+<note><rest/><duration>24</duration><voice>1</voice><type>half</type></note>
+<note id="yq49"><pitch><step>D</step><octave>4</octave></pitch><duration>24</duration><voice>1</voice><type>half</type></note>
+</measure>
+<measure number="7">
+<direction><direction-type><words/></direction-type><sound tempo="135.59"/></direction>
+<harmony print-frame="no"><root><root-step>C</root-step><root-alter>1</root-alter></root><kind text="m">minor</kind></harmony>
+<note><rest/><duration>24</duration><voice>1</voice><type>half</type></note>
+<note id="yq63"><pitch><step>E</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
+<note id="yq64"><pitch><step>C</step><alter>1</alter><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
+</measure>
+<measure number="8">
+<direction><direction-type><words/></direction-type><sound tempo="136.36"/></direction>
+<harmony print-frame="no"><root><root-step>F</root-step><root-alter>1</root-alter></root><kind text="m">minor</kind></harmony>
+<note id="yq78"><pitch><step>B</step><octave>5</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type></note>
+<note><rest/><duration>6</duration><voice>1</voice><type>eighth</type></note>
+<note id="yq79"><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>12</duration><tie type="start"/><voice>1</voice><type>quarter</type><notations><tied type="start"/></notations></note>
+<note id="yq80"><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>12</duration><tie type="stop"/><voice>1</voice><type>quarter</type><notations><tied type="stop"/></notations></note>
+<note id="yq81"><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
+</measure>
+<measure number="9">
+<direction><direction-type><words/></direction-type><sound tempo="136.29"/></direction>
+<harmony print-frame="no"><root><root-step>F</root-step><root-alter>1</root-alter></root><kind text="m">minor</kind></harmony>
+<note id="yq97"><pitch><step>A</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type></note>
+<note id="yq98"><pitch><step>C</step><alter>1</alter><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type></note>
+<note><rest/><duration>6</duration><voice>1</voice><type>eighth</type></note>
+<harmony print-frame="no"><root><root-step>E</root-step></root><kind text="">major</kind></harmony>
+<note><rest/><duration>24</duration><voice>1</voice><type>half</type></note>
+<barline location="right"><bar-style>light-heavy</bar-style></barline>
+</measure>
+</part></score-partwise>

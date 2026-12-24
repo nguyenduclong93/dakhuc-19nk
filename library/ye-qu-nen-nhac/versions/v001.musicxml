@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 4.0 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
+<score-partwise version="4.0"><work><work-title>夜曲</work-title></work><identification><creator type="composer">周杰伦</creator><creator type="arranger">玫瑰不开了</creator></identification><part-list><score-part id="P1"><part-name>Piano</part-name></score-part></part-list><part id="P1">
+<measure number="1">
+<attributes><divisions>12</divisions><key><fifths>3</fifths><mode>minor</mode></key><time><beats>4</beats><beat-type>4</beat-type></time><staves>2</staves><clef number="1"><sign>G</sign><line>2</line></clef><clef number="2"><sign>F</sign><line>4</line></clef></attributes>
+<direction><direction-type><words></words></direction-type><sound tempo="135.59"/></direction>
+<direction placement="above"><direction-type><metronome><beat-unit>quarter</beat-unit><per-minute>136</per-minute></metronome></direction-type><staff>1</staff></direction>
+<direction placement="above"><direction-type><words font-style="italic">Nền nhạc vào</words></direction-type><staff>1</staff></direction>
+<note><rest measure="yes"/><duration>48</duration><voice>1</voice><staff>1</staff></note>
+<backup><duration>48</duration></backup>
+<note><rest measure="yes"/><duration>48</duration><voice>2</voice><staff>2</staff></note>
+</measure>
+<measure number="2">
+<direction><direction-type><words></words></direction-type><sound tempo="136.36"/></direction>
+<harmony print-frame="no"><root><root-step>F</root-step><root-alter>1</root-alter></root><kind text="m">minor</kind><staff>1</staff></harmony>
+<note id="yq1"><pitch><step>A</step><alter>1</alter><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><accidental>sharp</accidental><staff>1</staff><beam number="1">begin</beam></note>
+<note id="yq2"><pitch><step>C</step><alter>1</alter><octave>4</octave></pitch><duration>6</duration><tie type="start"/><voice>1</voice><type>eighth</type><staff>1</staff><beam number="1">continue</beam><notations><tied type="start"/></notations></note>
+<note id="yq3"><pitch><step>C</step><alter>1</alter><octave>4</octave></pitch><duration>6</duration><tie type="stop"/><voice>1</voice><type>eighth</type><staff>1</staff><beam number="1">end</beam><notations><tied type="stop"/></notations></note>
+<note><rest/><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff></note>
+<note><rest/><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="yq4"><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<backup><duration>48</duration></backup>
+<note id="yq5"><pitch><step>F</step><alter>1</alter><octave>2</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">begin</beam></note>
+<note id="yq6"><chord/><pitch><step>F</step><alter>1</alter><octave>3</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff></note>
+<note id="yq7"><pitch><step>C</step><alter>1</alter><octave>3</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">continue</beam></note>
+<note id="yq8"><pitch><step>F</step><alter>1</alter><octave>3</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">continue</beam></note>
+<note id="yq9"><pitch><step>C</step><alter>1</alter><octave>3</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">end</beam></note>
+<note id="yq10"><pitch><step>A</step><octave>3</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">begin</beam></note>
+<note id="yq11"><pitch><step>C</step><alter>1</alter><octave>3</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">continue</beam></note>
+<note id="yq12"><pitch><step>F</step><alter>1</alter><octave>3</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">continue</beam></note>
+<note id="yq13"><pitch><step>C</step><alter>1</alter><octave>3</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">end</beam></note>
+</measure>
+<measure number="3">
+<direction><direction-type><words></words></direction-type><sound tempo="135.59"/></direction>
+<harmony print-frame="no"><root><root-step>E</root-step></root><kind text="">major</kind><staff>1</staff></harmony>
+<note><rest/><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="yq14"><pitch><step>E</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="yq15"><pitch><step>G</step><alter>1</alter><octave>4</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<backup><duration>48</duration></backup>
+<note id="yq16"><pitch><step>E</step><octave>2</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">begin</beam></note>
+<note id="yq17"><pitch><step>B</step><octave>2</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">continue</beam></note>
+<note id="yq18"><pitch><step>E</step><octave>3</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">continue</beam></note>
+<note id="yq19"><pitch><step>B</step><octave>2</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">end</beam></note>
+<note id="yq20"><pitch><step>G</step><alter>1</alter><octave>3</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">begin</beam></note>
+<note id="yq21"><pitch><step>B</step><octave>2</octave></pitch><duration>3</duration><voice>2</voice><type>16th</type><staff>2</staff><beam number="1">continue</beam><beam number="2">begin</beam></note>
+<note id="yq22"><pitch><step>G</step><alter>1</alter><octave>3</octave></pitch><duration>3</duration><voice>2</voice><type>16th</type><staff>2</staff><beam number="1">end</beam><beam number="2">end</beam></note>
+<note id="yq23"><pitch><step>E</step><octave>2</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">begin</beam></note>
+<note id="yq24"><pitch><step>B</step><octave>2</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">end</beam></note>
+</measure>
+<measure number="4">
+<direction><direction-type><words></words></direction-type><sound tempo="136.36"/></direction>
+<harmony print-frame="no"><root><root-step>D</root-step></root><kind text="">major</kind><staff>1</staff></harmony>
+<note><rest/><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<note id="yq25"><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<backup><duration>48</duration></backup>
+<note id="yq26"><pitch><step>D</step><octave>2</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">begin</beam></note>
+<note id="yq27"><pitch><step>A</step><octave>2</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">continue</beam></note>
+<note id="yq28"><pitch><step>D</step><octave>3</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">continue</beam></note>
+<note id="yq29"><pitch><step>A</step><octave>2</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">end</beam></note>
+<note id="yq30"><pitch><step>F</step><alter>1</alter><octave>3</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">begin</beam></note>
+<note id="yq31"><pitch><step>A</step><octave>2</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">continue</beam></note>
+<note id="yq32"><pitch><step>D</step><octave>2</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">continue</beam></note>
+<note id="yq33"><pitch><step>A</step><octave>2</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">end</beam></note>
+<note id="yq34"><chord/><pitch><step>A</step><octave>3</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff></note>
+</measure>
+<measure number="5">
+<direction><direction-type><words></words></direction-type><sound tempo="135.59"/></direction>
+<harmony print-frame="no"><root><root-step>A</root-step></root><kind text="">major</kind><staff>1</staff></harmony>
+<note><rest/><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<note id="yq35"><pitch><step>C</step><alter>1</alter><octave>4</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<backup><duration>48</duration></backup>
+<note id="yq36"><pitch><step>A</step><octave>2</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">begin</beam></note>
+<note id="yq37"><pitch><step>E</step><octave>3</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">continue</beam></note>
+<note id="yq38"><pitch><step>A</step><octave>2</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">continue</beam></note>
+<note id="yq39"><chord/><pitch><step>A</step><octave>3</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff></note>
+<note id="yq40"><pitch><step>A</step><octave>2</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">end</beam></note>
+<note id="yq41"><chord/><pitch><step>E</step><octave>3</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff></note>
+<note id="yq42"><pitch><step>A</step><octave>2</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">begin</beam></note>
+<note id="yq43"><chord/><pitch><step>E</step><octave>3</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff></note>
+<note id="yq44"><pitch><step>A</step><octave>2</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">continue</beam></note>
+<note id="yq45"><chord/><pitch><step>E</step><octave>3</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff></note>
+<note id="yq46"><pitch><step>A</step><octave>2</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">continue</beam></note>
+<note id="yq47"><chord/><pitch><step>A</step><octave>3</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff></note>
+<note id="yq48"><pitch><step>E</step><octave>3</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">end</beam></note>
+</measure>
+<measure number="6">
+<direction><direction-type><words></words></direction-type><sound tempo="136.36"/></direction>
+<harmony print-frame="no"><root><root-step>B</root-step></root><kind text="m">minor</kind><staff>1</staff></harmony>
+<note><rest/><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<note id="yq49"><pitch><step>D</step><octave>4</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<backup><duration>48</duration></backup>
+<note id="yq50"><pitch><step>B</step><octave>1</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">begin</beam></note>
+<note id="yq51"><chord/><pitch><step>F</step><alter>1</alter><octave>3</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff></note>
+<note id="yq52"><pitch><step>F</step><alter>1</alter><octave>2</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">continue</beam></note>
+<note id="yq53"><pitch><step>F</step><alter>1</alter><octave>2</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">continue</beam></note>
+<note id="yq54"><chord/><pitch><step>B</step><octave>2</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff></note>
+<note id="yq55"><chord/><pitch><step>F</step><alter>1</alter><octave>3</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff></note>
+<note id="yq56"><chord/><pitch><step>B</step><octave>3</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff></note>
+<note id="yq57"><pitch><step>F</step><alter>1</alter><octave>2</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">end</beam></note>
+<note id="yq58"><pitch><step>D</step><octave>3</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">begin</beam></note>
+<note id="yq59"><pitch><step>F</step><alter>1</alter><octave>2</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">continue</beam></note>
+<note id="yq60"><pitch><step>B</step><octave>1</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">continue</beam></note>
+<note id="yq61"><chord/><pitch><step>F</step><alter>1</alter><octave>2</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff></note>
+<note id="yq62"><pitch><step>F</step><alter>1</alter><octave>2</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">end</beam></note>
+</measure>
+<measure number="7">
+<direction><direction-type><words></words></direction-type><sound tempo="135.59"/></direction>
+<harmony print-frame="no"><root><root-step>C</root-step><root-alter>1</root-alter></root><kind text="m">minor</kind><staff>1</staff></harmony>
+<note><rest/><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<note id="yq63"><pitch><step>E</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="yq64"><pitch><step>C</step><alter>1</alter><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<backup><duration>48</duration></backup>
+<note id="yq65"><pitch><step>C</step><alter>1</alter><octave>2</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">begin</beam></note>
+<note id="yq66"><chord/><pitch><step>C</step><alter>1</alter><octave>3</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff></note>
+<note id="yq67"><pitch><step>G</step><alter>1</alter><octave>2</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">continue</beam></note>
+<note id="yq68"><pitch><step>C</step><alter>1</alter><octave>3</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">continue</beam></note>
+<note id="yq69"><chord/><pitch><step>G</step><alter>1</alter><octave>3</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff></note>
+<note id="yq70"><pitch><step>G</step><alter>1</alter><octave>2</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">end</beam></note>
+<note id="yq71"><pitch><step>C</step><alter>1</alter><octave>3</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">begin</beam></note>
+<note id="yq72"><chord/><pitch><step>E</step><octave>3</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff></note>
+<note id="yq73"><pitch><step>C</step><alter>1</alter><octave>2</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">end</beam></note>
+<note id="yq74"><chord/><pitch><step>G</step><alter>1</alter><octave>2</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff></note>
+<note id="yq75"><pitch><step>C</step><alter>1</alter><octave>3</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">begin</beam></note>
+<note id="yq76"><pitch><step>G</step><alter>1</alter><octave>2</octave></pitch><duration>3</duration><voice>2</voice><type>16th</type><staff>2</staff><beam number="1">continue</beam><beam number="2">begin</beam></note>
+<note id="yq77"><pitch><step>E</step><octave>3</octave></pitch><duration>3</duration><voice>2</voice><type>16th</type><staff>2</staff><beam number="1">end</beam><beam number="2">end</beam></note>
+</measure>
+<measure number="8">
+<direction><direction-type><words></words></direction-type><sound tempo="136.36"/></direction>
+<harmony print-frame="no"><root><root-step>F</root-step><root-alter>1</root-alter></root><kind text="m">minor</kind><staff>1</staff></harmony>
+<note id="yq78"><pitch><step>B</step><octave>5</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff></note>
+<note><rest/><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff></note>
+<note id="yq79"><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>12</duration><tie type="start"/><voice>1</voice><type>quarter</type><staff>1</staff><notations><tied type="start"/></notations></note>
+<note id="yq80"><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>12</duration><tie type="stop"/><voice>1</voice><type>quarter</type><staff>1</staff><notations><tied type="stop"/></notations></note>
+<note id="yq81"><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<backup><duration>48</duration></backup>
+<note id="yq82"><pitch><step>F</step><alter>1</alter><octave>2</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">begin</beam></note>
+<note id="yq83"><pitch><step>F</step><alter>1</alter><octave>2</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">continue</beam></note>
+<note id="yq84"><chord/><pitch><step>C</step><alter>1</alter><octave>3</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff></note>
+<note id="yq85"><pitch><step>F</step><alter>1</alter><octave>2</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">continue</beam></note>
+<note id="yq86"><chord/><pitch><step>F</step><alter>1</alter><octave>3</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff></note>
+<note id="yq87"><pitch><step>C</step><alter>1</alter><octave>3</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">end</beam></note>
+<note id="yq88"><pitch><step>A</step><octave>3</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">begin</beam></note>
+<note id="yq89"><pitch><step>C</step><alter>1</alter><octave>3</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">continue</beam></note>
+<note id="yq90"><chord/><pitch><step>A</step><octave>3</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff></note>
+<note id="yq91"><pitch><step>F</step><alter>1</alter><octave>2</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">continue</beam></note>
+<note id="yq92"><chord/><pitch><step>F</step><alter>1</alter><octave>3</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff></note>
+<note id="yq93"><pitch><step>F</step><alter>1</alter><octave>2</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">end</beam></note>
+<note id="yq94"><chord/><pitch><step>C</step><alter>1</alter><octave>3</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff></note>
+<note id="yq95"><chord/><pitch><step>A</step><octave>3</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff></note>
+</measure>
+<measure number="9">
+<direction><direction-type><words></words></direction-type><sound tempo="136.29"/></direction>
+<harmony print-frame="no"><root><root-step>F</root-step><root-alter>1</root-alter></root><kind text="m">minor</kind><staff>1</staff></harmony>
+<harmony print-frame="no"><root><root-step>E</root-step></root><kind text="">major</kind><offset>24</offset><staff>1</staff></harmony>
+<note id="yq96"><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="yq97"><chord/><pitch><step>A</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="yq98"><pitch><step>C</step><alter>1</alter><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff></note>
+<note><rest/><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff></note>
+<note><rest/><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<backup><duration>48</duration></backup>
+<note id="yq99"><pitch><step>F</step><alter>1</alter><octave>2</octave></pitch><duration>12</duration><voice>2</voice><type>quarter</type><staff>2</staff></note>
+<note id="yq100"><chord/><pitch><step>F</step><alter>1</alter><octave>3</octave></pitch><duration>12</duration><voice>2</voice><type>quarter</type><staff>2</staff></note>
+<note><rest/><duration>12</duration><voice>2</voice><type>quarter</type><staff>2</staff></note>
+<note id="yq101"><pitch><step>E</step><octave>2</octave></pitch><duration>24</duration><voice>2</voice><type>half</type><staff>2</staff></note>
+<note id="yq102"><chord/><pitch><step>E</step><octave>3</octave></pitch><duration>24</duration><voice>2</voice><type>half</type><staff>2</staff></note>
+<barline location="right"><bar-style>light-heavy</bar-style></barline>
+</measure>
+</part></score-partwise>

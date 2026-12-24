@@ -1,0 +1,70 @@
+{
+ "id": "ye-qu-nen-nhac",
+ "added": "2026-12-24T19:30:00Z",
+ "versions": [
+  {
+   "id": "v001",
+   "file": "versions/v001.musicxml",
+   "author": "pipeline",
+   "created_at": "2026-12-25",
+   "note": "Video quay tay đàn nhiều góc, không nốt rơi, không sheet: nốt chép từ tiếng piano đã tách khỏi nền nhạc, đối chiếu tiếng gốc (100/100 nốt lệch ≤50 ms). Ô 1 chỉ có nền nhạc. Fa thăng thứ, 4/4 ~136, tay trái rải móc đơn, tay phải giai điệu thưa. Đủ hợp âm từng ô. Tay phải/trái chia theo cao độ (từ Đô 4 trở lên là tay phải) vì góc quay không thấy rõ phím. Có Phương án: mỗi đoạn 3 cách tay phải, 3 cách tay trái để thử trên nền nhạc.",
+   "label": "Theo video + hợp âm",
+   "arr": "full",
+   "perf": "versions/v001.perf.json",
+   "opts": "versions/v001.opts.json"
+  },
+  {
+   "id": "v002",
+   "file": "versions/v002.lead.musicxml",
+   "author": "pipeline",
+   "created_at": "2026-12-25",
+   "label": "Giai điệu + hợp âm",
+   "arr": "melody",
+   "note": "Bản Giai điệu + hợp âm rút từ v001 (v001 giữ nguyên): một khuông, nốt cao nhất của tay phải (15 nốt), hợp âm giữ y v001 (9 ký hiệu)."
+  }
+ ],
+ "title": "夜曲",
+ "title_vi": "Dạ Khúc",
+ "artist": "Jay Chou",
+ "cover_by": "玫瑰不开了 (Facebook reel)",
+ "key": "Fa thăng thứ",
+ "time_sig": "4/4",
+ "tempo": 136,
+ "measures": 9,
+ "difficulty": null,
+ "tags": [
+  "piano",
+  "nhạc trung",
+  "chơi trên nền nhạc"
+ ],
+ "status": "needs-review",
+ "sample": false,
+ "source": {
+  "platform": "Facebook",
+  "url": "https://m.facebook.com/watch/?v=2272671433297998",
+  "video_type": "hands-over-track"
+ },
+ "current_version": "v001",
+ "cover": "cover.jpg",
+ "cover_src": "iTunes TW: 周杰倫 album '11月的蕭邦' (2005), bài 夜曲",
+ "groups": [
+  "Chơi trên nền nhạc",
+  "Jay Chou"
+ ],
+ "moods": [
+  "Trầm",
+  "Lãng mạn"
+ ],
+ "duration": 15.5,
+ "backing": {
+  "nen": "audio/nen.mp4",
+  "dan": "audio/dan.mp4",
+  "how": "tiếng gốc tách bằng BS-RoFormer SW: nen = gốc trừ piano, dan = piano; giây 0 = phách 1 ô 1"
+ },
+ "preview": {
+  "file": "preview.mp4",
+  "start": 0.138,
+  "dur": 15.4,
+  "how": "cả đoạn video (chỉ dài 15 s)"
+ }
+}
