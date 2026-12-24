@@ -1,0 +1,46 @@
+{
+ "id": "we-wish-you-merry-christmas-duet",
+ "added": "2026-12-24T08:00:00Z",
+ "profile": "both",
+ "versions": [
+  {
+   "id": "v001",
+   "file": "versions/v001.musicxml",
+   "author": "pipeline",
+   "created_at": "2026-12-24",
+   "label": "Đầy đủ + hợp âm",
+   "arr": "full",
+   "perf": "versions/v001.perf.json",
+   "note": "Video không có sheet hay nốt rơi: nốt lấy từ tiếng đàn, tay nào đánh lấy theo vị trí bàn tay trong video (trò bên phải = Primo, thầy bên trái = Secondo; khuông 1-2 Primo, 3-4 Secondo). Trường độ viết lại cho chuẩn sheet theo lưới phách (móc đơn, đen, trắng), không chép độ xê dịch của tay. Ô 1 là ô lấy đà (1 phách). Ô 10-17 thầy đánh hợp âm lệch phách kiểu swing, ghi là móc đơn + chữ Swing. Đủ hợp âm từng ô. Tiếng đàn như người chơi (perf)."
+  },
+  {
+   "id": "v002",
+   "file": "versions/v002.lead.musicxml",
+   "author": "pipeline",
+   "created_at": "2026-12-24",
+   "label": "Giai điệu + hợp âm",
+   "arr": "melody",
+   "note": "Một khuông: giai điệu tay phải Primo, hợp âm giữ y bản đầy đủ."
+  }
+ ],
+ "title": "We Wish You A Merry Christmas",
+ "artist": "Nhạc Giáng sinh truyền thống",
+ "cover_by": "Konrad Roman Salwa (YouTube)",
+ "key": "Đô trưởng",
+ "time_sig": "3/4",
+ "tempo": 108,
+ "measures": 25,
+ "difficulty": null,
+ "tags": ["piano", "duet", "4 tay", "giáng sinh", "jazz"],
+ "status": "needs-review",
+ "sample": false,
+ "source": {"platform": "YouTube", "url": "https://www.youtube.com/watch?v=g_aGZ43vZbw", "video_type": "hands-top-down"},
+ "current_version": "v001",
+ "cover": "cover.jpg",
+ "cover_src": "iTunes: Disney Holiday Favorites (The Disney Holiday Chorus, We Wish You a Merry Christmas)",
+ "groups": ["Duet 4 hands"],
+ "moods": ["Rộn ràng", "Ấm áp"],
+ "sections": [{"bar": 1, "label": "Lời 1"}, {"bar": 10, "label": "Điệp khúc"}, {"bar": 18, "label": "Lời 2"}],
+ "sections_by": "auto",
+ "preview": {"file": "preview.mp4", "start": 13.8, "dur": 20, "how": "từ điệp khúc"}
+}
