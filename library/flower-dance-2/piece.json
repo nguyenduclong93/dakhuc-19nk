@@ -1,0 +1,63 @@
+{
+ "id": "flower-dance-2",
+ "song": "flower-dance",
+ "take": 2,
+ "added": "2026-12-29T10:50:00Z",
+ "versions": [
+  {
+   "id": "v001",
+   "file": "versions/v001.auto.musicxml",
+   "author": "pipeline",
+   "created_at": "2026-12-29",
+   "note": "Video dạy từng tay rồi ghép; chỉ chép đoạn ghép hai tay (54–81 s). Cao độ đọc từ nốt rơi, đối chiếu tiếng: 188/190 nốt nghe thấy, 2 nốt còn lại (Si 3 ô 11, Sol thăng 3 hợp âm cuối) thấy rõ trên hình. Tay trái/phải đối chiếu với đoạn đánh riêng từng tay và tay thật trong video. Nhịp 4/4 ~164, móc đơn; ô đà: Rê thăng 5 rồi nghỉ 2 phách như video; hợp âm cuối ngân ~2,5 s. Giọng Sol thăng thứ. Tay trái rải bass–quãng 5–quãng 8. Đủ hợp âm từng ô. Ngón, bàn tay lấy từ tay thật; tiếng đàn như người chơi (perf).",
+   "label": "Theo video + hợp âm",
+   "arr": "full",
+   "hands": "versions/v001.hands.json",
+   "perf": "versions/v001.perf.json"
+  },
+  {
+   "id": "v002",
+   "file": "versions/v002.lead.musicxml",
+   "author": "pipeline",
+   "created_at": "2026-12-29",
+   "label": "Giai điệu + hợp âm",
+   "arr": "melody",
+   "note": "Rút từ v001: nốt cao nhất của tay phải (112 nốt), bỏ tay trái, hợp âm giữ y v001."
+  }
+ ],
+ "title": "Flower Dance",
+ "artist": "DJ Okawari",
+ "cover_by": "Connor Schröder (Facebook reel)",
+ "key": "Sol thăng thứ",
+ "time_sig": "4/4",
+ "tempo": 164,
+ "measures": 16,
+ "difficulty": null,
+ "tags": [
+  "piano",
+  "j-pop"
+ ],
+ "status": "needs-review",
+ "sample": false,
+ "source": {
+  "platform": "Facebook",
+  "url": "https://m.facebook.com/watch/?v=29672157539071556",
+  "video_type": "falling-notes"
+ },
+ "current_version": "v001",
+ "cover": "cover.jpg",
+ "cover_src": "Deezer: DJ Okawari album 'Kaleidoscope' (2011), có bài Flower Dance",
+ "groups": [
+  "Nhạc Nhật"
+ ],
+ "moods": [
+  "Trong trẻo",
+  "Rộn ràng"
+ ],
+ "preview": {
+  "file": "preview.mp4",
+  "start": 55.95,
+  "dur": 20,
+  "how": "đoạn ghép hai tay, từ ô 1"
+ }
+}
