@@ -1,0 +1,86 @@
+{
+ "id": "hon-le-cua-em",
+ "added": "2026-12-29T16:56:00Z",
+ "versions": [
+  {
+   "id": "v001",
+   "file": "versions/v001.musicxml",
+   "author": "pipeline",
+   "created_at": "2026-12-29",
+   "label": "Theo video + hợp âm",
+   "arr": "full",
+   "perf": "versions/v001.perf.json",
+   "note": "Chép từ tiếng piano đã tách khỏi giọng hát (BS-RoFormer SW); video chỉ có piano và giọng hát. 599 nốt nghe bằng Transkun, Kong nghe lại độc lập thấy 585. Nhịp 4/4, 65, lưới móc kép, ô đà 1 phách, 32 ô; hai ô cuối chậm dần. Hình quay nghiêng không đọc được phím nên chia tay trái/phải theo tầm với của tay. Hợp âm suy từ nốt trong ô."
+  },
+  {
+   "id": "v002",
+   "file": "versions/v002.lead.musicxml",
+   "author": "pipeline",
+   "created_at": "2026-12-29",
+   "label": "Giai điệu + hợp âm",
+   "arr": "melody",
+   "note": "Rút từ v001: nốt cao nhất của tay phải, bỏ tay trái, hợp âm giữ y v001. Đây là bè đàn, không phải giai điệu lời hát."
+  }
+ ],
+ "title": "Hôn Lễ Của Em",
+ "artist": "Trọng Nhân",
+ "cover_by": "Quoc Dat Pianist (Facebook reel)",
+ "key": "Đô trưởng",
+ "time_sig": "4/4",
+ "tempo": 65,
+ "measures": 32,
+ "difficulty": null,
+ "tags": [
+  "piano",
+  "nhạc việt",
+  "chơi trên nền nhạc"
+ ],
+ "status": "needs-review",
+ "sample": false,
+ "source": {
+  "platform": "Facebook",
+  "url": "https://m.facebook.com/watch/?v=1371960474955047",
+  "video_type": "hands-over-track"
+ },
+ "current_version": "v001",
+ "cover": "cover.jpg",
+ "cover_src": "iTunes VN: single 'Hôn Lễ Của Em' (Trọng Nhân & Tiểu Mỹ, 2026)",
+ "groups": [
+  "Chơi trên nền nhạc",
+  "Nhạc Việt"
+ ],
+ "moods": [
+  "Da diết",
+  "Lãng mạn"
+ ],
+ "sections": [
+  {
+   "bar": 1,
+   "label": "Dạo đầu"
+  },
+  {
+   "bar": 5,
+   "label": "Lời"
+  },
+  {
+   "bar": 17,
+   "label": "Điệp khúc"
+  },
+  {
+   "bar": 29,
+   "label": "Kết"
+  }
+ ],
+ "sections_by": "auto",
+ "backing": {
+  "nen": "audio/nen.mp4",
+  "dan": "audio/dan.mp4",
+  "how": "tiếng gốc tách bằng BS-RoFormer SW: nen = gốc trừ piano (giọng hát), dan = piano; giây 0 = phách đà"
+ },
+ "preview": {
+  "file": "preview.mp4",
+  "start": 77.55,
+  "dur": 20,
+  "how": "từ ô 21"
+ }
+}
