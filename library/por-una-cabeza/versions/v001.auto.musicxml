@@ -1,0 +1,425 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<score-partwise version="4.0">
+<work><work-title>Por una cabeza</work-title></work>
+<movement-title>Por una cabeza</movement-title>
+<identification><creator type="composer">Carlos Gardel</creator><creator type="arranger">Magicpianou</creator><encoding><software>dakhuc gen.py</software></encoding></identification>
+<part-list><score-part id="P1"><part-name>Piano</part-name></score-part></part-list>
+<part id="P1">
+<measure number="0" implicit="yes">
+<attributes><divisions>12</divisions><key><fifths>-2</fifths><mode>minor</mode></key><time><beats>4</beats><beat-type>4</beat-type></time><staves>2</staves><clef number="1"><sign>G</sign><line>2</line></clef><clef number="2"><sign>F</sign><line>4</line></clef></attributes>
+<direction placement="above"><direction-type><metronome parentheses="no"><beat-unit>quarter</beat-unit><per-minute>127</per-minute></metronome></direction-type><staff>1</staff><sound tempo="124.65"/></direction>
+<harmony print-frame="no"><root><root-step>G</root-step></root><kind text="">major</kind><staff>1</staff></harmony>
+<note id="m0-r0"><pitch><step>G</step><octave>5</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff><beam number="1">begin</beam><notations><articulations><staccato/></articulations></notations></note>
+<note id="m0-r1"><chord/><pitch><step>B</step><octave>5</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><accidental>natural</accidental><staff>1</staff></note>
+<note id="m0-r2"><chord/><pitch><step>D</step><octave>6</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff></note>
+<note id="m0-r3"><chord/><pitch><step>G</step><octave>6</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff></note>
+<note id="m0-r4"><pitch><step>D</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff><beam number="1">end</beam><notations><articulations><staccato/></articulations></notations></note>
+<note id="m0-r5"><chord/><pitch><step>D</step><octave>5</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff></note>
+<note id="m0-r6"><pitch><step>G</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="m0-r7"><chord/><pitch><step>G</step><octave>5</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="m0-r8"><pitch><step>D</step><octave>4</octave></pitch><duration>12</duration><tie type="start"/><voice>1</voice><type>quarter</type><staff>1</staff><notations><tied type="start"/></notations></note>
+<note id="m0-r9"><chord/><pitch><step>D</step><octave>5</octave></pitch><duration>12</duration><tie type="start"/><voice>1</voice><type>quarter</type><staff>1</staff><notations><tied type="start"/></notations></note>
+<backup><duration>36</duration></backup>
+<note id="m0-l0"><pitch><step>G</step><octave>1</octave></pitch><duration>6</duration><voice>5</voice><type>eighth</type><staff>2</staff><beam number="1">begin</beam><notations><articulations><staccato/></articulations></notations></note>
+<note id="m0-l1"><chord/><pitch><step>G</step><octave>2</octave></pitch><duration>6</duration><voice>5</voice><type>eighth</type><staff>2</staff></note>
+<note id="m0-l2"><pitch><step>D</step><octave>2</octave></pitch><duration>6</duration><voice>5</voice><type>eighth</type><staff>2</staff><beam number="1">end</beam><notations><articulations><staccato/></articulations></notations></note>
+<note id="m0-l3"><chord/><pitch><step>D</step><octave>3</octave></pitch><duration>6</duration><voice>5</voice><type>eighth</type><staff>2</staff></note>
+<note id="m0-l4"><pitch><step>G</step><octave>2</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+<note id="m0-l5"><chord/><pitch><step>G</step><octave>3</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+<note id="m0-l6"><pitch><step>D</step><octave>2</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+<note id="m0-l7"><chord/><pitch><step>D</step><octave>3</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+</measure>
+<measure number="1">
+<direction><direction-type><words/></direction-type><staff>1</staff><sound tempo="125.18"/></direction>
+<harmony print-frame="no"><root><root-step>G</root-step></root><kind text="m">minor</kind><staff>1</staff></harmony>
+<note><pitch><step>D</step><octave>4</octave></pitch><duration>12</duration><tie type="stop"/><voice>1</voice><type>quarter</type><staff>1</staff><notations><tied type="stop"/></notations></note>
+<note><chord/><pitch><step>D</step><octave>5</octave></pitch><duration>12</duration><tie type="stop"/><voice>1</voice><type>quarter</type><staff>1</staff><notations><tied type="stop"/></notations></note>
+<note id="m1-r0"><pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="m1-r1"><chord/><pitch><step>D</step><octave>5</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="m1-r2"><chord/><pitch><step>B</step><alter>-1</alter><octave>5</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="m1-r3"><pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff><notations><tuplet type="start" number="1" bracket="yes"/></notations></note>
+<note id="m1-r4"><chord/><pitch><step>D</step><octave>5</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<note id="m1-r5"><chord/><pitch><step>B</step><alter>-1</alter><octave>5</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<note id="m1-r6"><pitch><step>C</step><octave>5</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<note id="m1-r7"><chord/><pitch><step>C</step><octave>6</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<note id="m1-r8"><pitch><step>D</step><octave>5</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff><notations><tuplet type="stop" number="1"/></notations></note>
+<note id="m1-r9"><chord/><pitch><step>D</step><octave>6</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<backup><duration>48</duration></backup>
+<note id="m1-l0"><pitch><step>G</step><octave>1</octave></pitch><duration>18</duration><voice>5</voice><type>quarter</type><dot/><staff>2</staff></note>
+<note id="m1-l1"><chord/><pitch><step>G</step><octave>2</octave></pitch><duration>18</duration><voice>5</voice><type>quarter</type><dot/><staff>2</staff></note>
+<note id="m1-l2"><pitch><step>G</step><octave>3</octave></pitch><duration>6</duration><voice>5</voice><type>eighth</type><staff>2</staff></note>
+<note id="m1-l3"><pitch><step>B</step><alter>-1</alter><octave>3</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+<note id="m1-l4"><chord/><pitch><step>D</step><octave>4</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+<note id="m1-l5"><pitch><step>G</step><octave>1</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+<note id="m1-l6"><chord/><pitch><step>G</step><octave>2</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+</measure>
+<measure number="2">
+<direction><direction-type><words/></direction-type><staff>1</staff><sound tempo="125.42"/></direction>
+<harmony print-frame="no"><root><root-step>D</root-step></root><kind text="m">minor</kind><bass><bass-step>F</bass-step></bass><staff>1</staff></harmony>
+<note id="m2-r0"><pitch><step>D</step><octave>5</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<note id="m2-r1"><chord/><pitch><step>A</step><octave>5</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<note id="m2-r2"><chord/><pitch><step>D</step><octave>6</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<note id="m2-r3"><pitch><step>A</step><octave>4</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<note id="m2-r4"><chord/><pitch><step>D</step><octave>5</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<note id="m2-r5"><chord/><pitch><step>A</step><octave>5</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<backup><duration>48</duration></backup>
+<note id="m2-l0"><pitch><step>F</step><octave>1</octave></pitch><duration>18</duration><voice>5</voice><type>quarter</type><dot/><staff>2</staff></note>
+<note id="m2-l1"><chord/><pitch><step>F</step><octave>2</octave></pitch><duration>18</duration><voice>5</voice><type>quarter</type><dot/><staff>2</staff></note>
+<note id="m2-l2"><pitch><step>F</step><octave>3</octave></pitch><duration>6</duration><voice>5</voice><type>eighth</type><staff>2</staff></note>
+<note id="m2-l3"><pitch><step>A</step><octave>3</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+<note id="m2-l4"><chord/><pitch><step>D</step><octave>4</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+<note id="m2-l5"><pitch><step>F</step><octave>1</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+<note id="m2-l6"><chord/><pitch><step>F</step><octave>2</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+</measure>
+<measure number="3">
+<direction><direction-type><words/></direction-type><staff>1</staff><sound tempo="125.63"/></direction>
+<harmony print-frame="no"><root><root-step>E</root-step><root-alter>-1</root-alter></root><kind text="">major</kind><staff>1</staff></harmony>
+<note><rest/><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="m3-r0"><pitch><step>G</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="m3-r1"><chord/><pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="m3-r2"><chord/><pitch><step>E</step><alter>-1</alter><octave>5</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="m3-r3"><chord/><pitch><step>G</step><octave>5</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="m3-r4"><pitch><step>G</step><octave>4</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff><notations><tuplet type="start" number="1" bracket="yes"/></notations></note>
+<note id="m3-r5"><chord/><pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<note id="m3-r6"><chord/><pitch><step>E</step><alter>-1</alter><octave>5</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<note id="m3-r7"><chord/><pitch><step>G</step><octave>5</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<note id="m3-r8"><pitch><step>A</step><octave>4</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<note id="m3-r9"><chord/><pitch><step>A</step><octave>5</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<note id="m3-r10"><pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff><notations><tuplet type="stop" number="1"/></notations></note>
+<note id="m3-r11"><chord/><pitch><step>B</step><alter>-1</alter><octave>5</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<backup><duration>48</duration></backup>
+<note id="m3-l0"><pitch><step>E</step><alter>-1</alter><octave>1</octave></pitch><duration>6</duration><voice>5</voice><type>eighth</type><staff>2</staff><notations><articulations><staccato/></articulations></notations></note>
+<note id="m3-l1"><chord/><pitch><step>E</step><alter>-1</alter><octave>2</octave></pitch><duration>6</duration><voice>5</voice><type>eighth</type><staff>2</staff></note>
+<note><rest/><duration>6</duration><voice>5</voice><type>eighth</type><staff>2</staff></note>
+<note><rest/><duration>6</duration><voice>5</voice><type>eighth</type><staff>2</staff></note>
+<note id="m3-l2"><pitch><step>G</step><octave>3</octave></pitch><duration>6</duration><voice>5</voice><type>eighth</type><staff>2</staff></note>
+<note id="m3-l3"><pitch><step>B</step><alter>-1</alter><octave>3</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+<note id="m3-l4"><chord/><pitch><step>E</step><alter>-1</alter><octave>4</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+<note id="m3-l5"><pitch><step>E</step><alter>-1</alter><octave>1</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+<note id="m3-l6"><chord/><pitch><step>E</step><alter>-1</alter><octave>2</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+</measure>
+<measure number="4">
+<direction><direction-type><words/></direction-type><staff>1</staff><sound tempo="126.41"/></direction>
+<harmony print-frame="no"><root><root-step>B</root-step><root-alter>-1</root-alter></root><kind text="">major</kind><bass><bass-step>D</bass-step></bass><staff>1</staff></harmony>
+<note id="m4-r0"><pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<note id="m4-r1"><chord/><pitch><step>D</step><octave>5</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<note id="m4-r2"><chord/><pitch><step>F</step><octave>5</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<note id="m4-r3"><chord/><pitch><step>B</step><alter>-1</alter><octave>5</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<note id="m4-r4"><pitch><step>F</step><octave>4</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<note id="m4-r5"><chord/><pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<note id="m4-r6"><chord/><pitch><step>F</step><octave>5</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<backup><duration>48</duration></backup>
+<note id="m4-l0"><pitch><step>D</step><octave>1</octave></pitch><duration>18</duration><voice>5</voice><type>quarter</type><dot/><staff>2</staff></note>
+<note id="m4-l1"><chord/><pitch><step>D</step><octave>2</octave></pitch><duration>18</duration><voice>5</voice><type>quarter</type><dot/><staff>2</staff></note>
+<note id="m4-l2"><pitch><step>F</step><octave>3</octave></pitch><duration>6</duration><voice>5</voice><type>eighth</type><staff>2</staff></note>
+<note id="m4-l3"><pitch><step>B</step><alter>-1</alter><octave>3</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+<note id="m4-l4"><chord/><pitch><step>D</step><octave>4</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+<note id="m4-l5"><pitch><step>D</step><octave>2</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+<note id="m4-l6"><chord/><pitch><step>D</step><octave>3</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+</measure>
+<measure number="5">
+<direction><direction-type><words/></direction-type><staff>1</staff><sound tempo="128.09"/></direction>
+<harmony print-frame="no"><root><root-step>C</root-step></root><kind text="m">minor</kind><staff>1</staff></harmony>
+<note><rest/><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="m5-r0"><pitch><step>E</step><alter>-1</alter><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="m5-r1"><chord/><pitch><step>G</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="m5-r2"><chord/><pitch><step>E</step><alter>-1</alter><octave>5</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="m5-r3"><pitch><step>E</step><alter>-1</alter><octave>4</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff><notations><tuplet type="start" number="1" bracket="yes"/></notations></note>
+<note id="m5-r4"><chord/><pitch><step>G</step><octave>4</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<note id="m5-r5"><chord/><pitch><step>E</step><alter>-1</alter><octave>5</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<note id="m5-r6"><pitch><step>F</step><octave>4</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<note id="m5-r7"><chord/><pitch><step>F</step><octave>5</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<note id="m5-r8"><pitch><step>G</step><octave>4</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff><notations><tuplet type="stop" number="1"/></notations></note>
+<note id="m5-r9"><chord/><pitch><step>G</step><octave>5</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<backup><duration>48</duration></backup>
+<note id="m5-l0"><pitch><step>C</step><octave>2</octave></pitch><duration>18</duration><voice>5</voice><type>quarter</type><dot/><staff>2</staff></note>
+<note id="m5-l1"><chord/><pitch><step>C</step><octave>3</octave></pitch><duration>18</duration><voice>5</voice><type>quarter</type><dot/><staff>2</staff></note>
+<note id="m5-l2"><pitch><step>C</step><octave>3</octave></pitch><duration>6</duration><voice>5</voice><type>eighth</type><staff>2</staff></note>
+<note id="m5-l3"><pitch><step>G</step><octave>3</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+<note id="m5-l4"><chord/><pitch><step>C</step><octave>4</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+<note id="m5-l5"><pitch><step>C</step><octave>2</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+<note id="m5-l6"><chord/><pitch><step>C</step><octave>3</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+</measure>
+<measure number="6">
+<direction><direction-type><words/></direction-type><staff>1</staff><sound tempo="128.95"/></direction>
+<harmony print-frame="no"><root><root-step>G</root-step></root><kind text="m">minor</kind><bass><bass-step>B</bass-step><bass-alter>-1</bass-alter></bass><staff>1</staff></harmony>
+<note id="m6-r0"><pitch><step>G</step><octave>4</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<note id="m6-r1"><chord/><pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<note id="m6-r2"><chord/><pitch><step>D</step><octave>5</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<note id="m6-r3"><chord/><pitch><step>G</step><octave>5</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<note id="m6-r4"><pitch><step>G</step><octave>4</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff><notations><tuplet type="start" number="1" bracket="yes"/></notations></note>
+<note id="m6-r5"><chord/><pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<note id="m6-r6"><chord/><pitch><step>D</step><octave>5</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<note id="m6-r7"><chord/><pitch><step>G</step><octave>5</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<note id="m6-r8"><pitch><step>A</step><octave>4</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<note id="m6-r9"><chord/><pitch><step>A</step><octave>5</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<note id="m6-r10"><pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>eighth</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff><beam number="1">begin</beam></note>
+<note id="m6-r11"><chord/><pitch><step>B</step><alter>-1</alter><octave>5</octave></pitch><duration>4</duration><voice>1</voice><type>eighth</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<note id="m6-r12"><pitch><step>G</step><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>eighth</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff><beam number="1">end</beam><notations><tuplet type="stop" number="1"/></notations></note>
+<note id="m6-r13"><chord/><pitch><step>G</step><octave>5</octave></pitch><duration>4</duration><voice>1</voice><type>eighth</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<backup><duration>48</duration></backup>
+<note id="m6-l0"><pitch><step>B</step><alter>-1</alter><octave>1</octave></pitch><duration>18</duration><voice>5</voice><type>quarter</type><dot/><staff>2</staff></note>
+<note id="m6-l1"><chord/><pitch><step>B</step><alter>-1</alter><octave>2</octave></pitch><duration>18</duration><voice>5</voice><type>quarter</type><dot/><staff>2</staff></note>
+<note id="m6-l2"><pitch><step>G</step><octave>3</octave></pitch><duration>6</duration><voice>5</voice><type>eighth</type><staff>2</staff></note>
+<note id="m6-l3"><pitch><step>B</step><alter>-1</alter><octave>3</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+<note id="m6-l4"><chord/><pitch><step>D</step><octave>4</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+<note id="m6-l5"><pitch><step>B</step><alter>-1</alter><octave>1</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+<note id="m6-l6"><chord/><pitch><step>B</step><alter>-1</alter><octave>2</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+</measure>
+<measure number="7">
+<direction><direction-type><words/></direction-type><staff>1</staff><sound tempo="127.77"/></direction>
+<harmony print-frame="no"><root><root-step>A</root-step></root><kind text="7">dominant</kind><staff>1</staff></harmony>
+<note id="m7-r0"><pitch><step>A</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="m7-r1"><chord/><pitch><step>C</step><alter>1</alter><octave>5</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><accidental>sharp</accidental><staff>1</staff></note>
+<note id="m7-r2"><chord/><pitch><step>E</step><octave>5</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><accidental>natural</accidental><staff>1</staff></note>
+<note id="m7-r3"><chord/><pitch><step>A</step><octave>5</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="m7-r4"><pitch><step>A</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="m7-r5"><chord/><pitch><step>C</step><alter>1</alter><octave>5</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="m7-r6"><chord/><pitch><step>E</step><octave>5</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="m7-r7"><chord/><pitch><step>A</step><octave>5</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="m7-r8"><pitch><step>G</step><octave>4</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff><notations><tuplet type="start" number="1" bracket="yes"/></notations></note>
+<note id="m7-r9"><chord/><pitch><step>G</step><octave>5</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<note id="m7-r10"><pitch><step>A</step><octave>4</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<note id="m7-r11"><chord/><pitch><step>A</step><octave>5</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<note id="m7-r12"><pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>eighth</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff><beam number="1">begin</beam></note>
+<note id="m7-r13"><chord/><pitch><step>B</step><alter>-1</alter><octave>5</octave></pitch><duration>4</duration><voice>1</voice><type>eighth</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<note id="m7-r14"><pitch><step>G</step><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>eighth</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff><beam number="1">end</beam><notations><tuplet type="stop" number="1"/></notations></note>
+<note id="m7-r15"><chord/><pitch><step>G</step><octave>5</octave></pitch><duration>4</duration><voice>1</voice><type>eighth</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<backup><duration>48</duration></backup>
+<note id="m7-l0"><pitch><step>A</step><octave>1</octave></pitch><duration>18</duration><voice>5</voice><type>quarter</type><dot/><staff>2</staff></note>
+<note id="m7-l1"><chord/><pitch><step>A</step><octave>2</octave></pitch><duration>18</duration><voice>5</voice><type>quarter</type><dot/><staff>2</staff></note>
+<note id="m7-l2"><pitch><step>A</step><octave>3</octave></pitch><duration>6</duration><voice>5</voice><type>eighth</type><staff>2</staff></note>
+<note id="m7-l3"><pitch><step>C</step><alter>1</alter><octave>4</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><accidental>sharp</accidental><staff>2</staff></note>
+<note id="m7-l4"><chord/><pitch><step>E</step><octave>4</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><accidental>natural</accidental><staff>2</staff></note>
+<note id="m7-l5"><pitch><step>A</step><octave>3</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+</measure>
+<measure number="8">
+<direction><direction-type><words/></direction-type><staff>1</staff><sound tempo="126.71"/></direction>
+<harmony print-frame="no"><root><root-step>E</root-step><root-alter>-1</root-alter></root><kind text="">major</kind><staff>1</staff></harmony>
+<note id="m8-r0"><pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<note id="m8-r1"><chord/><pitch><step>E</step><alter>-1</alter><octave>5</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<note id="m8-r2"><chord/><pitch><step>B</step><alter>-1</alter><octave>5</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<harmony print-frame="no"><root><root-step>D</root-step></root><kind text="">major</kind><staff>1</staff></harmony>
+<note id="m8-r3"><pitch><step>A</step><octave>4</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<note id="m8-r4"><chord/><pitch><step>D</step><octave>5</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<note id="m8-r5"><chord/><pitch><step>F</step><alter>1</alter><octave>5</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><accidental>sharp</accidental><staff>1</staff></note>
+<note id="m8-r6"><chord/><pitch><step>A</step><octave>5</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<backup><duration>48</duration></backup>
+<note id="m8-l0"><pitch><step>E</step><alter>-1</alter><octave>2</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+<note id="m8-l1"><chord/><pitch><step>E</step><alter>-1</alter><octave>3</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+<note id="m8-l2"><pitch><step>E</step><alter>-1</alter><octave>2</octave></pitch><duration>6</duration><voice>5</voice><type>eighth</type><staff>2</staff><beam number="1">begin</beam></note>
+<note id="m8-l3"><chord/><pitch><step>E</step><alter>-1</alter><octave>3</octave></pitch><duration>6</duration><voice>5</voice><type>eighth</type><staff>2</staff></note>
+<note id="m8-l4"><pitch><step>E</step><alter>-1</alter><octave>2</octave></pitch><duration>6</duration><voice>5</voice><type>eighth</type><staff>2</staff><beam number="1">end</beam></note>
+<note id="m8-l5"><chord/><pitch><step>E</step><alter>-1</alter><octave>3</octave></pitch><duration>6</duration><voice>5</voice><type>eighth</type><staff>2</staff></note>
+<note id="m8-l6"><pitch><step>D</step><octave>2</octave></pitch><duration>6</duration><voice>5</voice><type>eighth</type><staff>2</staff><beam number="1">begin</beam><notations><articulations><staccato/></articulations></notations></note>
+<note id="m8-l7"><chord/><pitch><step>D</step><octave>3</octave></pitch><duration>6</duration><voice>5</voice><type>eighth</type><staff>2</staff></note>
+<note id="m8-l8"><pitch><step>C</step><octave>2</octave></pitch><duration>6</duration><voice>5</voice><type>eighth</type><staff>2</staff><beam number="1">continue</beam></note>
+<note id="m8-l9"><chord/><pitch><step>C</step><octave>3</octave></pitch><duration>6</duration><voice>5</voice><type>eighth</type><staff>2</staff></note>
+<note id="m8-l10"><pitch><step>B</step><alter>-1</alter><octave>1</octave></pitch><duration>6</duration><voice>5</voice><type>eighth</type><staff>2</staff><beam number="1">continue</beam></note>
+<note id="m8-l11"><chord/><pitch><step>B</step><alter>-1</alter><octave>2</octave></pitch><duration>6</duration><voice>5</voice><type>eighth</type><staff>2</staff></note>
+<note id="m8-l12"><pitch><step>A</step><octave>1</octave></pitch><duration>6</duration><voice>5</voice><type>eighth</type><staff>2</staff><beam number="1">end</beam></note>
+<note id="m8-l13"><chord/><pitch><step>A</step><octave>2</octave></pitch><duration>6</duration><voice>5</voice><type>eighth</type><staff>2</staff></note>
+</measure>
+<measure number="9">
+<direction><direction-type><words/></direction-type><staff>1</staff><sound tempo="127.50"/></direction>
+<harmony print-frame="no"><root><root-step>G</root-step></root><kind text="m">minor</kind><staff>1</staff></harmony>
+<note><rest/><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="m9-r0"><pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="m9-r1"><chord/><pitch><step>D</step><octave>5</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="m9-r2"><chord/><pitch><step>B</step><alter>-1</alter><octave>5</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="m9-r3"><pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff><notations><tuplet type="start" number="1" bracket="yes"/></notations></note>
+<note id="m9-r4"><chord/><pitch><step>D</step><octave>5</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<note id="m9-r5"><chord/><pitch><step>B</step><alter>-1</alter><octave>5</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<note id="m9-r6"><pitch><step>C</step><octave>5</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<note id="m9-r7"><chord/><pitch><step>C</step><octave>6</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<note id="m9-r8"><pitch><step>D</step><octave>5</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff><notations><tuplet type="stop" number="1"/></notations></note>
+<note id="m9-r9"><chord/><pitch><step>D</step><octave>6</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<backup><duration>48</duration></backup>
+<note id="m9-l0"><pitch><step>G</step><octave>1</octave></pitch><duration>18</duration><voice>5</voice><type>quarter</type><dot/><staff>2</staff></note>
+<note id="m9-l1"><chord/><pitch><step>G</step><octave>2</octave></pitch><duration>18</duration><voice>5</voice><type>quarter</type><dot/><staff>2</staff></note>
+<note id="m9-l2"><pitch><step>G</step><octave>3</octave></pitch><duration>6</duration><voice>5</voice><type>eighth</type><staff>2</staff></note>
+<note id="m9-l3"><pitch><step>B</step><alter>-1</alter><octave>3</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+<note id="m9-l4"><chord/><pitch><step>D</step><octave>4</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+<note id="m9-l5"><pitch><step>G</step><octave>1</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+<note id="m9-l6"><chord/><pitch><step>G</step><octave>2</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+</measure>
+<measure number="10">
+<direction><direction-type><words/></direction-type><staff>1</staff><sound tempo="128.87"/></direction>
+<harmony print-frame="no"><root><root-step>D</root-step></root><kind text="m">minor</kind><bass><bass-step>F</bass-step></bass><staff>1</staff></harmony>
+<note id="m10-r0"><pitch><step>D</step><octave>5</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="m10-r1"><chord/><pitch><step>A</step><octave>5</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="m10-r2"><chord/><pitch><step>D</step><octave>6</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="m10-r3"><pitch><step>A</step><octave>5</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="m10-r4"><chord/><pitch><step>D</step><octave>6</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="m10-r5"><chord/><pitch><step>A</step><octave>6</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="m10-r6"><pitch><step>A</step><octave>5</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff><notations><tuplet type="start" number="1" bracket="yes"/></notations></note>
+<note id="m10-r7"><chord/><pitch><step>D</step><octave>6</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<note id="m10-r8"><chord/><pitch><step>A</step><octave>6</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<note id="m10-r9"><pitch><step>G</step><octave>5</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<note id="m10-r10"><chord/><pitch><step>G</step><octave>6</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<note id="m10-r11"><pitch><step>F</step><octave>5</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff><notations><tuplet type="stop" number="1"/></notations></note>
+<note id="m10-r12"><chord/><pitch><step>F</step><octave>6</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<backup><duration>48</duration></backup>
+<note id="m10-l0"><pitch><step>F</step><octave>1</octave></pitch><duration>18</duration><voice>5</voice><type>quarter</type><dot/><staff>2</staff></note>
+<note id="m10-l1"><chord/><pitch><step>F</step><octave>2</octave></pitch><duration>18</duration><voice>5</voice><type>quarter</type><dot/><staff>2</staff></note>
+<note id="m10-l2"><pitch><step>F</step><octave>3</octave></pitch><duration>6</duration><voice>5</voice><type>eighth</type><staff>2</staff></note>
+<note id="m10-l3"><pitch><step>A</step><octave>3</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+<note id="m10-l4"><chord/><pitch><step>D</step><octave>4</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+<note id="m10-l5"><pitch><step>F</step><octave>1</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+<note id="m10-l6"><chord/><pitch><step>F</step><octave>2</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+</measure>
+<measure number="11">
+<direction><direction-type><words/></direction-type><staff>1</staff><sound tempo="128.83"/></direction>
+<harmony print-frame="no"><root><root-step>E</root-step><root-alter>-1</root-alter></root><kind text="">major</kind><staff>1</staff></harmony>
+<note id="m11-r0"><pitch><step>G</step><octave>5</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="m11-r1"><chord/><pitch><step>B</step><alter>-1</alter><octave>5</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="m11-r2"><chord/><pitch><step>E</step><alter>-1</alter><octave>6</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="m11-r3"><chord/><pitch><step>G</step><octave>6</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="m11-r4"><pitch><step>G</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="m11-r5"><chord/><pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="m11-r6"><chord/><pitch><step>E</step><alter>-1</alter><octave>5</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="m11-r7"><chord/><pitch><step>G</step><octave>5</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="m11-r8"><pitch><step>G</step><octave>4</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff><notations><tuplet type="start" number="1" bracket="yes"/></notations></note>
+<note id="m11-r9"><chord/><pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<note id="m11-r10"><chord/><pitch><step>E</step><alter>-1</alter><octave>5</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<note id="m11-r11"><chord/><pitch><step>G</step><octave>5</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<note id="m11-r12"><pitch><step>A</step><octave>4</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<note id="m11-r13"><chord/><pitch><step>A</step><octave>5</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<note id="m11-r14"><pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff><notations><tuplet type="stop" number="1"/></notations></note>
+<note id="m11-r15"><chord/><pitch><step>B</step><alter>-1</alter><octave>5</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<backup><duration>48</duration></backup>
+<note id="m11-l0"><pitch><step>E</step><alter>-1</alter><octave>1</octave></pitch><duration>6</duration><voice>5</voice><type>eighth</type><staff>2</staff><notations><articulations><staccato/></articulations></notations></note>
+<note id="m11-l1"><chord/><pitch><step>E</step><alter>-1</alter><octave>2</octave></pitch><duration>6</duration><voice>5</voice><type>eighth</type><staff>2</staff></note>
+<note><rest/><duration>6</duration><voice>5</voice><type>eighth</type><staff>2</staff></note>
+<note><rest/><duration>6</duration><voice>5</voice><type>eighth</type><staff>2</staff></note>
+<note id="m11-l2"><pitch><step>G</step><octave>3</octave></pitch><duration>6</duration><voice>5</voice><type>eighth</type><staff>2</staff></note>
+<note id="m11-l3"><pitch><step>B</step><alter>-1</alter><octave>3</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+<note id="m11-l4"><chord/><pitch><step>E</step><alter>-1</alter><octave>4</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+<note id="m11-l5"><pitch><step>E</step><alter>-1</alter><octave>2</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+<note id="m11-l6"><chord/><pitch><step>E</step><alter>-1</alter><octave>3</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+</measure>
+<measure number="12">
+<direction><direction-type><words/></direction-type><staff>1</staff><sound tempo="127.71"/></direction>
+<harmony print-frame="no"><root><root-step>B</root-step><root-alter>-1</root-alter></root><kind text="">major</kind><bass><bass-step>D</bass-step></bass><staff>1</staff></harmony>
+<note id="m12-r0"><pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="m12-r1"><chord/><pitch><step>D</step><octave>5</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="m12-r2"><chord/><pitch><step>F</step><octave>5</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="m12-r3"><chord/><pitch><step>B</step><alter>-1</alter><octave>5</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="m12-r4"><pitch><step>F</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff><beam number="1">begin</beam></note>
+<note id="m12-r5"><chord/><pitch><step>F</step><octave>5</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff></note>
+<note id="m12-r6"><pitch><step>G</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff><beam number="1">end</beam></note>
+<note id="m12-r7"><chord/><pitch><step>G</step><octave>5</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff></note>
+<note id="m12-r8"><pitch><step>A</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff><beam number="1">begin</beam></note>
+<note id="m12-r9"><chord/><pitch><step>A</step><octave>5</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff></note>
+<note id="m12-r10"><pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff><beam number="1">continue</beam></note>
+<note id="m12-r11"><chord/><pitch><step>B</step><alter>-1</alter><octave>5</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff></note>
+<note id="m12-r12"><pitch><step>C</step><octave>5</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff><beam number="1">continue</beam></note>
+<note id="m12-r13"><chord/><pitch><step>C</step><octave>6</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff></note>
+<note id="m12-r14"><pitch><step>D</step><octave>5</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff><beam number="1">end</beam></note>
+<note id="m12-r15"><chord/><pitch><step>D</step><octave>6</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff></note>
+<backup><duration>48</duration></backup>
+<note id="m12-l0"><pitch><step>D</step><octave>2</octave></pitch><duration>24</duration><voice>5</voice><type>half</type><staff>2</staff></note>
+<note id="m12-l1"><chord/><pitch><step>D</step><octave>3</octave></pitch><duration>24</duration><voice>5</voice><type>half</type><staff>2</staff></note>
+<note id="m12-l2"><pitch><step>B</step><alter>-1</alter><octave>3</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+<note id="m12-l3"><chord/><pitch><step>D</step><octave>4</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+<note id="m12-l4"><pitch><step>D</step><octave>2</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+<note id="m12-l5"><chord/><pitch><step>D</step><octave>3</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+</measure>
+<measure number="13">
+<direction><direction-type><words/></direction-type><staff>1</staff><sound tempo="126.80"/></direction>
+<harmony print-frame="no"><root><root-step>C</root-step></root><kind text="m7">minor-seventh</kind><staff>1</staff></harmony>
+<note id="m13-r0"><pitch><step>E</step><alter>-1</alter><octave>5</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="m13-r1"><chord/><pitch><step>G</step><octave>5</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="m13-r2"><chord/><pitch><step>B</step><alter>-1</alter><octave>5</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="m13-r3"><chord/><pitch><step>E</step><alter>-1</alter><octave>6</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="m13-r4"><pitch><step>E</step><alter>-1</alter><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="m13-r5"><chord/><pitch><step>E</step><alter>-1</alter><octave>5</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="m13-r6"><pitch><step>E</step><alter>-1</alter><octave>4</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff><notations><tuplet type="start" number="1" bracket="yes"/></notations></note>
+<note id="m13-r7"><chord/><pitch><step>G</step><octave>4</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<note id="m13-r8"><chord/><pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<note id="m13-r9"><chord/><pitch><step>E</step><alter>-1</alter><octave>5</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<note id="m13-r10"><pitch><step>F</step><octave>4</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<note id="m13-r11"><chord/><pitch><step>F</step><octave>5</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<note id="m13-r12"><pitch><step>G</step><octave>4</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff><notations><tuplet type="stop" number="1"/></notations></note>
+<note id="m13-r13"><chord/><pitch><step>G</step><octave>5</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<backup><duration>48</duration></backup>
+<note id="m13-l0"><pitch><step>C</step><octave>2</octave></pitch><duration>18</duration><voice>5</voice><type>quarter</type><dot/><staff>2</staff></note>
+<note id="m13-l1"><chord/><pitch><step>C</step><octave>3</octave></pitch><duration>18</duration><voice>5</voice><type>quarter</type><dot/><staff>2</staff></note>
+<note id="m13-l2"><pitch><step>G</step><octave>3</octave></pitch><duration>6</duration><voice>5</voice><type>eighth</type><staff>2</staff></note>
+<note id="m13-l3"><pitch><step>B</step><alter>-1</alter><octave>3</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+<note id="m13-l4"><pitch><step>C</step><octave>2</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+<note id="m13-l5"><chord/><pitch><step>C</step><octave>3</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+</measure>
+<measure number="14">
+<direction><direction-type><words/></direction-type><staff>1</staff><sound tempo="126.48"/></direction>
+<harmony print-frame="no"><root><root-step>G</root-step></root><kind text="m">minor</kind><bass><bass-step>B</bass-step><bass-alter>-1</bass-alter></bass><staff>1</staff></harmony>
+<note id="m14-r0"><pitch><step>G</step><octave>4</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<note id="m14-r1"><chord/><pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<note id="m14-r2"><chord/><pitch><step>D</step><octave>5</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<note id="m14-r3"><chord/><pitch><step>G</step><octave>5</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<note id="m14-r4"><pitch><step>G</step><octave>4</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff><notations><tuplet type="start" number="1" bracket="yes"/></notations></note>
+<note id="m14-r5"><chord/><pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<note id="m14-r6"><chord/><pitch><step>D</step><octave>5</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<note id="m14-r7"><chord/><pitch><step>G</step><octave>5</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<note id="m14-r8"><pitch><step>A</step><octave>4</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<note id="m14-r9"><chord/><pitch><step>A</step><octave>5</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<note id="m14-r10"><pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>eighth</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff><beam number="1">begin</beam></note>
+<note id="m14-r11"><chord/><pitch><step>B</step><alter>-1</alter><octave>5</octave></pitch><duration>4</duration><voice>1</voice><type>eighth</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<note id="m14-r12"><pitch><step>G</step><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>eighth</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff><beam number="1">end</beam><notations><tuplet type="stop" number="1"/></notations></note>
+<note id="m14-r13"><chord/><pitch><step>G</step><octave>5</octave></pitch><duration>4</duration><voice>1</voice><type>eighth</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<backup><duration>48</duration></backup>
+<note id="m14-l0"><pitch><step>B</step><alter>-1</alter><octave>1</octave></pitch><duration>18</duration><voice>5</voice><type>quarter</type><dot/><staff>2</staff></note>
+<note id="m14-l1"><chord/><pitch><step>B</step><alter>-1</alter><octave>2</octave></pitch><duration>18</duration><voice>5</voice><type>quarter</type><dot/><staff>2</staff></note>
+<note id="m14-l2"><pitch><step>G</step><octave>3</octave></pitch><duration>6</duration><voice>5</voice><type>eighth</type><staff>2</staff></note>
+<note id="m14-l3"><pitch><step>B</step><alter>-1</alter><octave>3</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+<note id="m14-l4"><chord/><pitch><step>D</step><octave>4</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+<note id="m14-l5"><pitch><step>B</step><alter>-1</alter><octave>1</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+<note id="m14-l6"><chord/><pitch><step>B</step><alter>-1</alter><octave>2</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff></note>
+</measure>
+<measure number="15">
+<direction><direction-type><words/></direction-type><staff>1</staff><sound tempo="125.78"/></direction>
+<harmony print-frame="no"><root><root-step>A</root-step></root><kind text="">major</kind><staff>1</staff></harmony>
+<note id="m15-r0"><pitch><step>A</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="m15-r1"><chord/><pitch><step>C</step><alter>1</alter><octave>5</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><accidental>sharp</accidental><staff>1</staff></note>
+<note id="m15-r2"><chord/><pitch><step>E</step><octave>5</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><accidental>natural</accidental><staff>1</staff></note>
+<note id="m15-r3"><chord/><pitch><step>A</step><octave>5</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="m15-r4"><pitch><step>A</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff><notations><articulations><staccato/></articulations></notations></note>
+<note id="m15-r5"><chord/><pitch><step>A</step><octave>5</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff></note>
+<note><rest/><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff></note>
+<harmony print-frame="no"><root><root-step>D</root-step></root><kind text="7">dominant</kind><staff>1</staff></harmony>
+<note id="m15-r6"><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><accidental>sharp</accidental><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff><notations><tuplet type="start" number="1" bracket="yes"/></notations></note>
+<note id="m15-r7"><chord/><pitch><step>A</step><octave>4</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<note id="m15-r8"><chord/><pitch><step>C</step><octave>5</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><accidental>natural</accidental><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<note id="m15-r9"><chord/><pitch><step>F</step><alter>1</alter><octave>5</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><accidental>sharp</accidental><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<note id="m15-r10"><pitch><step>G</step><octave>4</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<note id="m15-r11"><chord/><pitch><step>G</step><octave>5</octave></pitch><duration>8</duration><voice>1</voice><type>quarter</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<note id="m15-r12"><pitch><step>A</step><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>eighth</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff><beam number="1">begin</beam></note>
+<note id="m15-r13"><chord/><pitch><step>A</step><octave>5</octave></pitch><duration>4</duration><voice>1</voice><type>eighth</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<note id="m15-r14"><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>eighth</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff><beam number="1">end</beam><notations><tuplet type="stop" number="1"/></notations></note>
+<note id="m15-r15"><chord/><pitch><step>F</step><alter>1</alter><octave>5</octave></pitch><duration>4</duration><voice>1</voice><type>eighth</type><time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes><normal-type>quarter</normal-type></time-modification><staff>1</staff></note>
+<backup><duration>48</duration></backup>
+<note id="m15-l0"><pitch><step>A</step><octave>1</octave></pitch><duration>24</duration><voice>5</voice><type>half</type><staff>2</staff></note>
+<note id="m15-l1"><pitch><step>D</step><octave>2</octave></pitch><duration>24</duration><voice>5</voice><type>half</type><staff>2</staff></note>
+<note id="m15-l2"><chord/><pitch><step>D</step><octave>3</octave></pitch><duration>24</duration><voice>5</voice><type>half</type><staff>2</staff></note>
+</measure>
+<measure number="16">
+<direction><direction-type><words/></direction-type><staff>1</staff><sound tempo="125.64"/></direction>
+<harmony print-frame="no"><root><root-step>G</root-step></root><kind text="">major</kind><staff>1</staff></harmony>
+<note id="m16-r0"><pitch><step>G</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="m16-r1"><chord/><pitch><step>B</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><accidental>natural</accidental><staff>1</staff></note>
+<note id="m16-r2"><chord/><pitch><step>D</step><octave>5</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="m16-r3"><chord/><pitch><step>G</step><octave>5</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note><rest/><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff></note>
+<note id="m16-r4"><pitch><step>D</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><staff>1</staff><notations><articulations><staccato/></articulations></notations></note>
+<note id="m16-r5"><pitch><step>G</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff><notations><articulations><staccato/></articulations></notations></note>
+<note id="m16-r6"><pitch><step>D</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff><notations><articulations><staccato/></articulations></notations></note>
+<backup><duration>48</duration></backup>
+<note id="m16-l0"><pitch><step>G</step><octave>1</octave></pitch><duration>18</duration><voice>5</voice><type>quarter</type><dot/><staff>2</staff></note>
+<note id="m16-l1"><chord/><pitch><step>G</step><octave>2</octave></pitch><duration>18</duration><voice>5</voice><type>quarter</type><dot/><staff>2</staff></note>
+<note id="m16-l2"><pitch><step>D</step><octave>2</octave></pitch><duration>6</duration><voice>5</voice><type>eighth</type><staff>2</staff><notations><articulations><staccato/></articulations></notations></note>
+<note id="m16-l3"><pitch><step>G</step><octave>2</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff><notations><articulations><staccato/></articulations></notations></note>
+<note id="m16-l4"><pitch><step>D</step><octave>2</octave></pitch><duration>12</duration><voice>5</voice><type>quarter</type><staff>2</staff><notations><articulations><staccato/></articulations></notations></note>
+<barline location="right"><bar-style>light-heavy</bar-style></barline>
+</measure>
+</part>
+</score-partwise>

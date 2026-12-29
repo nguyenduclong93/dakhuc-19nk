@@ -1,0 +1,60 @@
+{
+ "id": "por-una-cabeza",
+ "added": "2026-12-29T11:34:00Z",
+ "versions": [
+  {
+   "id": "v001",
+   "file": "versions/v001.auto.musicxml",
+   "author": "pipeline",
+   "created_at": "2026-12-29",
+   "label": "Theo video + hợp âm",
+   "arr": "full",
+   "perf": "versions/v001.perf.json",
+   "note": "Cao độ, trường độ, tay trái/phải đọc từ nốt rơi (màu trắng = tay trái, hồng = tay phải); 316 nốt, nốt nào cũng thấy năng lượng tiếng tương ứng. Hợp âm Sol trưởng đầu video đã chạm phím sẵn ở khung đầu, đọc từ khung 0. Nhịp 4/4 ~127, ô đà 3 phách. Nửa sau câu giai điệu ghi liên ba đen (đo 24 nốt: gần liên ba hơn chấm dôi). Độ mạnh nốt ước lượng từ tiếng. Bàn tay trong video là tay hoạt hình, đặt không sát phím nên không lấy ngón."
+  },
+  {
+   "id": "v002",
+   "file": "versions/v002.lead.musicxml",
+   "author": "pipeline",
+   "created_at": "2026-12-29",
+   "label": "Giai điệu + hợp âm",
+   "arr": "melody",
+   "note": "Rút từ v001: nốt cao nhất của tay phải (74 nốt), bỏ tay trái, hợp âm giữ y v001."
+  }
+ ],
+ "title": "Por una cabeza",
+ "artist": "Carlos Gardel",
+ "cover_by": "Magicpianou (Facebook reel)",
+ "key": "Sol thứ",
+ "time_sig": "4/4",
+ "tempo": 127,
+ "measures": 16,
+ "difficulty": null,
+ "tags": [
+  "piano",
+  "tango"
+ ],
+ "status": "needs-review",
+ "sample": false,
+ "source": {
+  "platform": "Facebook",
+  "url": "https://m.facebook.com/watch/?v=1978328740215486",
+  "video_type": "falling-notes"
+ },
+ "current_version": "v001",
+ "cover": "cover.jpg",
+ "cover_src": "Deezer: album 'Las Canciones de Carlos Gardel' (id 408145617), có bài Por una Cabeza",
+ "groups": [
+  "Nhạc Âu Mỹ"
+ ],
+ "moods": [
+  "Lãng mạn",
+  "Kịch tính"
+ ],
+ "preview": {
+  "file": "preview.mp4",
+  "start": 1.45,
+  "dur": 20,
+  "how": "từ ô 1"
+ }
+}
