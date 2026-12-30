@@ -21,6 +21,16 @@
    "label": "Giai điệu + hợp âm",
    "arr": "melody",
    "note": "Bản Giai điệu + hợp âm rút từ v001 (v001 giữ nguyên): một khuông, nốt cao nhất của tay phải (15 nốt), hợp âm giữ y v001 (9 ký hiệu)."
+  },
+  {
+   "id": "v003",
+   "file": "versions/v003.musicxml",
+   "author": "pipeline",
+   "created_at": "2026-12-30",
+   "label": "Bản dày",
+   "arr": "full",
+   "perf": "versions/v003.perf.json",
+   "note": "Bản soạn để chơi trên nền nhạc. Tay phải: giai điệu của video, quãng 8, cao hơn một quãng 8. Tay trái: bass quãng 8, nốt đệm ở 2&, hợp âm phách 3, lùi về nốt đệm. Bản chép theo video vẫn là v001."
   }
  ],
  "title": "夜曲",
@@ -44,7 +54,7 @@
   "url": "https://m.facebook.com/watch/?v=2272671433297998",
   "video_type": "hands-over-track"
  },
- "current_version": "v001",
+ "current_version": "v003",
  "cover": "cover.jpg",
  "cover_src": "iTunes TW: 周杰倫 album '11月的蕭邦' (2005), bài 夜曲",
  "groups": [

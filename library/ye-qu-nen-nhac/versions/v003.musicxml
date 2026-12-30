@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 4.0 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
+<score-partwise version="4.0"><work><work-title>夜曲</work-title></work><identification><creator type="composer">周杰伦</creator></identification><part-list><score-part id="P1"><part-name>Piano</part-name></score-part></part-list><part id="P1">
+<measure number="1">
+<attributes><divisions>12</divisions><key><fifths>3</fifths><mode>minor</mode></key><time><beats>4</beats><beat-type>4</beat-type></time><staves>2</staves><clef number="1"><sign>G</sign><line>2</line></clef><clef number="2"><sign>F</sign><line>4</line></clef></attributes>
+<direction><direction-type><words></words></direction-type><sound tempo="135.59"/></direction>
+<direction placement="above"><direction-type><metronome><beat-unit>quarter</beat-unit><per-minute>136</per-minute></metronome></direction-type><staff>1</staff></direction>
+<direction placement="above"><direction-type><words font-style="italic">Nền</words></direction-type><staff>1</staff></direction>
+<note><rest measure="yes"/><duration>48</duration><voice>1</voice><staff>1</staff></note>
+<backup><duration>48</duration></backup>
+<note><rest measure="yes"/><duration>48</duration><voice>2</voice><staff>2</staff></note>
+</measure>
+<measure number="2">
+<direction><direction-type><words></words></direction-type><sound tempo="136.36"/></direction>
+<harmony print-frame="no"><root><root-step>F</root-step><root-alter>1</root-alter></root><kind text="m">minor</kind><staff>1</staff></harmony>
+<note id="yr1"><pitch><step>A</step><alter>1</alter><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><accidental>sharp</accidental><staff>1</staff><beam number="1">begin</beam></note>
+<note id="yr2"><chord/><pitch><step>A</step><alter>1</alter><octave>5</octave></pitch><duration>6</duration><voice>1</voice><type>eighth</type><accidental>sharp</accidental><staff>1</staff></note>
+<note id="yr3"><pitch><step>C</step><alter>1</alter><octave>5</octave></pitch><duration>6</duration><tie type="start"/><voice>1</voice><type>eighth</type><staff>1</staff><beam number="1">end</beam><notations><tied type="start"/></notations></note>
+<note id="yr4"><pitch><step>C</step><alter>1</alter><octave>5</octave></pitch><duration>12</duration><tie type="stop"/><tie type="start"/><voice>1</voice><type>quarter</type><staff>1</staff><notations><tied type="stop"/><tied type="start"/></notations></note>
+<note id="yr5"><pitch><step>C</step><alter>1</alter><octave>5</octave></pitch><duration>12</duration><tie type="stop"/><voice>1</voice><type>quarter</type><staff>1</staff><notations><tied type="stop"/></notations></note>
+<note id="yr6"><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="yr7"><chord/><pitch><step>F</step><alter>1</alter><octave>5</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<backup><duration>48</duration></backup>
+<note id="yr8"><pitch><step>F</step><alter>1</alter><octave>2</octave></pitch><duration>18</duration><voice>2</voice><type>quarter</type><dot/><staff>2</staff></note>
+<note id="yr9"><chord/><pitch><step>F</step><alter>1</alter><octave>3</octave></pitch><duration>18</duration><voice>2</voice><type>quarter</type><dot/><staff>2</staff></note>
+<note id="yr10"><pitch><step>C</step><alter>1</alter><octave>3</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff></note>
+<note id="yr11"><pitch><step>C</step><alter>1</alter><octave>3</octave></pitch><duration>12</duration><voice>2</voice><type>quarter</type><staff>2</staff></note>
+<note id="yr12"><chord/><pitch><step>F</step><alter>1</alter><octave>3</octave></pitch><duration>12</duration><voice>2</voice><type>quarter</type><staff>2</staff></note>
+<note id="yr13"><chord/><pitch><step>A</step><octave>3</octave></pitch><duration>12</duration><voice>2</voice><type>quarter</type><staff>2</staff></note>
+<note id="yr14"><pitch><step>C</step><alter>1</alter><octave>3</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">begin</beam></note>
+<note id="yr15"><pitch><step>F</step><alter>1</alter><octave>2</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">end</beam></note>
+</measure>
+<measure number="3">
+<direction><direction-type><words></words></direction-type><sound tempo="135.59"/></direction>
+<harmony print-frame="no"><root><root-step>E</root-step></root><kind text="">major</kind><staff>1</staff></harmony>
+<note id="yr16"><pitch><step>E</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="yr17"><chord/><pitch><step>E</step><octave>5</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="yr18"><pitch><step>E</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="yr19"><chord/><pitch><step>E</step><octave>5</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="yr20"><pitch><step>G</step><alter>1</alter><octave>4</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<note id="yr21"><chord/><pitch><step>G</step><alter>1</alter><octave>5</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<backup><duration>48</duration></backup>
+<note id="yr22"><pitch><step>E</step><octave>2</octave></pitch><duration>18</duration><voice>2</voice><type>quarter</type><dot/><staff>2</staff></note>
+<note id="yr23"><chord/><pitch><step>E</step><octave>3</octave></pitch><duration>18</duration><voice>2</voice><type>quarter</type><dot/><staff>2</staff></note>
+<note id="yr24"><pitch><step>B</step><octave>2</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff></note>
+<note id="yr25"><pitch><step>B</step><octave>2</octave></pitch><duration>12</duration><voice>2</voice><type>quarter</type><staff>2</staff></note>
+<note id="yr26"><chord/><pitch><step>E</step><octave>3</octave></pitch><duration>12</duration><voice>2</voice><type>quarter</type><staff>2</staff></note>
+<note id="yr27"><chord/><pitch><step>G</step><alter>1</alter><octave>3</octave></pitch><duration>12</duration><voice>2</voice><type>quarter</type><staff>2</staff></note>
+<note id="yr28"><pitch><step>B</step><octave>2</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">begin</beam></note>
+<note id="yr29"><pitch><step>E</step><octave>2</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">end</beam></note>
+</measure>
+<measure number="4">
+<direction><direction-type><words></words></direction-type><sound tempo="136.36"/></direction>
+<harmony print-frame="no"><root><root-step>D</root-step></root><kind text="">major</kind><staff>1</staff></harmony>
+<note id="yr30"><pitch><step>A</step><octave>4</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<note id="yr31"><chord/><pitch><step>A</step><octave>5</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<note id="yr32"><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<note id="yr33"><chord/><pitch><step>F</step><alter>1</alter><octave>5</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<backup><duration>48</duration></backup>
+<note id="yr34"><pitch><step>D</step><octave>2</octave></pitch><duration>18</duration><voice>2</voice><type>quarter</type><dot/><staff>2</staff></note>
+<note id="yr35"><chord/><pitch><step>D</step><octave>3</octave></pitch><duration>18</duration><voice>2</voice><type>quarter</type><dot/><staff>2</staff></note>
+<note id="yr36"><pitch><step>A</step><octave>2</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff></note>
+<note id="yr37"><pitch><step>A</step><octave>2</octave></pitch><duration>12</duration><voice>2</voice><type>quarter</type><staff>2</staff></note>
+<note id="yr38"><chord/><pitch><step>D</step><octave>3</octave></pitch><duration>12</duration><voice>2</voice><type>quarter</type><staff>2</staff></note>
+<note id="yr39"><chord/><pitch><step>F</step><alter>1</alter><octave>3</octave></pitch><duration>12</duration><voice>2</voice><type>quarter</type><staff>2</staff></note>
+<note id="yr40"><pitch><step>A</step><octave>2</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">begin</beam></note>
+<note id="yr41"><pitch><step>D</step><octave>2</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">end</beam></note>
+</measure>
+<measure number="5">
+<direction><direction-type><words></words></direction-type><sound tempo="135.59"/></direction>
+<harmony print-frame="no"><root><root-step>A</root-step></root><kind text="">major</kind><staff>1</staff></harmony>
+<note id="yr42"><pitch><step>E</step><octave>4</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<note id="yr43"><chord/><pitch><step>E</step><octave>5</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<note id="yr44"><pitch><step>C</step><alter>1</alter><octave>4</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<note id="yr45"><chord/><pitch><step>C</step><alter>1</alter><octave>5</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<backup><duration>48</duration></backup>
+<note id="yr46"><pitch><step>A</step><octave>1</octave></pitch><duration>18</duration><voice>2</voice><type>quarter</type><dot/><staff>2</staff></note>
+<note id="yr47"><chord/><pitch><step>A</step><octave>2</octave></pitch><duration>18</duration><voice>2</voice><type>quarter</type><dot/><staff>2</staff></note>
+<note id="yr48"><pitch><step>E</step><octave>2</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff></note>
+<note id="yr49"><pitch><step>E</step><octave>2</octave></pitch><duration>12</duration><voice>2</voice><type>quarter</type><staff>2</staff></note>
+<note id="yr50"><chord/><pitch><step>A</step><octave>2</octave></pitch><duration>12</duration><voice>2</voice><type>quarter</type><staff>2</staff></note>
+<note id="yr51"><chord/><pitch><step>C</step><alter>1</alter><octave>3</octave></pitch><duration>12</duration><voice>2</voice><type>quarter</type><staff>2</staff></note>
+<note id="yr52"><pitch><step>E</step><octave>2</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">begin</beam></note>
+<note id="yr53"><pitch><step>A</step><octave>1</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">end</beam></note>
+</measure>
+<measure number="6">
+<direction><direction-type><words></words></direction-type><sound tempo="136.36"/></direction>
+<harmony print-frame="no"><root><root-step>B</root-step></root><kind text="m">minor</kind><staff>1</staff></harmony>
+<note id="yr54"><pitch><step>D</step><octave>4</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<note id="yr55"><chord/><pitch><step>D</step><octave>5</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<note id="yr56"><pitch><step>D</step><octave>4</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<note id="yr57"><chord/><pitch><step>D</step><octave>5</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<backup><duration>48</duration></backup>
+<note id="yr58"><pitch><step>B</step><octave>1</octave></pitch><duration>18</duration><voice>2</voice><type>quarter</type><dot/><staff>2</staff></note>
+<note id="yr59"><chord/><pitch><step>B</step><octave>2</octave></pitch><duration>18</duration><voice>2</voice><type>quarter</type><dot/><staff>2</staff></note>
+<note id="yr60"><pitch><step>F</step><alter>1</alter><octave>2</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff></note>
+<note id="yr61"><pitch><step>F</step><alter>1</alter><octave>2</octave></pitch><duration>12</duration><voice>2</voice><type>quarter</type><staff>2</staff></note>
+<note id="yr62"><chord/><pitch><step>B</step><octave>2</octave></pitch><duration>12</duration><voice>2</voice><type>quarter</type><staff>2</staff></note>
+<note id="yr63"><chord/><pitch><step>D</step><octave>3</octave></pitch><duration>12</duration><voice>2</voice><type>quarter</type><staff>2</staff></note>
+<note id="yr64"><pitch><step>F</step><alter>1</alter><octave>2</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">begin</beam></note>
+<note id="yr65"><pitch><step>B</step><octave>1</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">end</beam></note>
+</measure>
+<measure number="7">
+<direction><direction-type><words></words></direction-type><sound tempo="135.59"/></direction>
+<harmony print-frame="no"><root><root-step>C</root-step><root-alter>1</root-alter></root><kind text="m">minor</kind><staff>1</staff></harmony>
+<note id="yr66"><pitch><step>C</step><alter>1</alter><octave>4</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<note id="yr67"><chord/><pitch><step>C</step><alter>1</alter><octave>5</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<note id="yr68"><pitch><step>E</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="yr69"><chord/><pitch><step>E</step><octave>5</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="yr70"><pitch><step>C</step><alter>1</alter><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="yr71"><chord/><pitch><step>C</step><alter>1</alter><octave>5</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<backup><duration>48</duration></backup>
+<note id="yr72"><pitch><step>C</step><alter>1</alter><octave>2</octave></pitch><duration>18</duration><voice>2</voice><type>quarter</type><dot/><staff>2</staff></note>
+<note id="yr73"><chord/><pitch><step>C</step><alter>1</alter><octave>3</octave></pitch><duration>18</duration><voice>2</voice><type>quarter</type><dot/><staff>2</staff></note>
+<note id="yr74"><pitch><step>G</step><alter>1</alter><octave>2</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff></note>
+<note id="yr75"><pitch><step>G</step><alter>1</alter><octave>2</octave></pitch><duration>12</duration><voice>2</voice><type>quarter</type><staff>2</staff></note>
+<note id="yr76"><chord/><pitch><step>C</step><alter>1</alter><octave>3</octave></pitch><duration>12</duration><voice>2</voice><type>quarter</type><staff>2</staff></note>
+<note id="yr77"><chord/><pitch><step>E</step><octave>3</octave></pitch><duration>12</duration><voice>2</voice><type>quarter</type><staff>2</staff></note>
+<note id="yr78"><pitch><step>G</step><alter>1</alter><octave>2</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">begin</beam></note>
+<note id="yr79"><pitch><step>C</step><alter>1</alter><octave>2</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">end</beam></note>
+</measure>
+<measure number="8">
+<direction><direction-type><words></words></direction-type><sound tempo="136.36"/></direction>
+<harmony print-frame="no"><root><root-step>F</root-step><root-alter>1</root-alter></root><kind text="m">minor</kind><staff>1</staff></harmony>
+<note id="yr80"><pitch><step>B</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="yr81"><chord/><pitch><step>B</step><octave>5</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="yr82"><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>12</duration><tie type="start"/><voice>1</voice><type>quarter</type><staff>1</staff><notations><tied type="start"/></notations></note>
+<note id="yr83"><chord/><pitch><step>F</step><alter>1</alter><octave>5</octave></pitch><duration>12</duration><tie type="start"/><voice>1</voice><type>quarter</type><staff>1</staff><notations><tied type="start"/></notations></note>
+<note id="yr84"><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>12</duration><tie type="stop"/><voice>1</voice><type>quarter</type><staff>1</staff><notations><tied type="stop"/></notations></note>
+<note id="yr85"><chord/><pitch><step>F</step><alter>1</alter><octave>5</octave></pitch><duration>12</duration><tie type="stop"/><voice>1</voice><type>quarter</type><staff>1</staff><notations><tied type="stop"/></notations></note>
+<note id="yr86"><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="yr87"><chord/><pitch><step>F</step><alter>1</alter><octave>5</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<backup><duration>48</duration></backup>
+<note id="yr88"><pitch><step>F</step><alter>1</alter><octave>2</octave></pitch><duration>18</duration><voice>2</voice><type>quarter</type><dot/><staff>2</staff></note>
+<note id="yr89"><chord/><pitch><step>F</step><alter>1</alter><octave>3</octave></pitch><duration>18</duration><voice>2</voice><type>quarter</type><dot/><staff>2</staff></note>
+<note id="yr90"><pitch><step>C</step><alter>1</alter><octave>3</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff></note>
+<note id="yr91"><pitch><step>C</step><alter>1</alter><octave>3</octave></pitch><duration>12</duration><voice>2</voice><type>quarter</type><staff>2</staff></note>
+<note id="yr92"><chord/><pitch><step>F</step><alter>1</alter><octave>3</octave></pitch><duration>12</duration><voice>2</voice><type>quarter</type><staff>2</staff></note>
+<note id="yr93"><chord/><pitch><step>A</step><octave>3</octave></pitch><duration>12</duration><voice>2</voice><type>quarter</type><staff>2</staff></note>
+<note id="yr94"><pitch><step>C</step><alter>1</alter><octave>3</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">begin</beam></note>
+<note id="yr95"><pitch><step>F</step><alter>1</alter><octave>2</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff><beam number="1">end</beam></note>
+</measure>
+<measure number="9">
+<direction><direction-type><words></words></direction-type><sound tempo="136.29"/></direction>
+<harmony print-frame="no"><root><root-step>F</root-step><root-alter>1</root-alter></root><kind text="m">minor</kind><staff>1</staff></harmony>
+<harmony print-frame="no"><root><root-step>E</root-step></root><kind text="">major</kind><offset>24</offset><staff>1</staff></harmony>
+<note id="yr96"><pitch><step>A</step><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="yr97"><chord/><pitch><step>A</step><octave>5</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="yr98"><pitch><step>C</step><alter>1</alter><octave>4</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="yr99"><chord/><pitch><step>C</step><alter>1</alter><octave>5</octave></pitch><duration>12</duration><voice>1</voice><type>quarter</type><staff>1</staff></note>
+<note id="yr100"><pitch><step>E</step><octave>4</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<note id="yr101"><chord/><pitch><step>E</step><octave>5</octave></pitch><duration>24</duration><voice>1</voice><type>half</type><staff>1</staff></note>
+<backup><duration>48</duration></backup>
+<note id="yr102"><pitch><step>F</step><alter>1</alter><octave>2</octave></pitch><duration>18</duration><voice>2</voice><type>quarter</type><dot/><staff>2</staff></note>
+<note id="yr103"><chord/><pitch><step>F</step><alter>1</alter><octave>3</octave></pitch><duration>18</duration><voice>2</voice><type>quarter</type><dot/><staff>2</staff></note>
+<note id="yr104"><pitch><step>C</step><alter>1</alter><octave>3</octave></pitch><duration>6</duration><voice>2</voice><type>eighth</type><staff>2</staff></note>
+<note id="yr105"><pitch><step>E</step><octave>2</octave></pitch><duration>24</duration><voice>2</voice><type>half</type><staff>2</staff></note>
+<note id="yr106"><chord/><pitch><step>E</step><octave>3</octave></pitch><duration>24</duration><voice>2</voice><type>half</type><staff>2</staff></note>
+<barline location="right"><bar-style>light-heavy</bar-style></barline>
+</measure>
+</part></score-partwise>
