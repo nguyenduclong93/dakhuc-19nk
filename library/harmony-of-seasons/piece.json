@@ -1,0 +1,89 @@
+{
+ "id": "harmony-of-seasons",
+ "added": "2026-12-30T10:25:00Z",
+ "versions": [
+  {
+   "id": "v001",
+   "file": "versions/v001.musicxml",
+   "author": "pipeline",
+   "created_at": "2026-12-30",
+   "label": "Theo video + hợp âm",
+   "arr": "full",
+   "perf": "versions/v001.perf.json",
+   "note": "Video 15:50 lặp một bản nhiều lần, chép một lần 2:20. Chỉ có tiếng (hình là ảnh tĩnh): piano tách bằng BS-RoFormer SW, 194 nốt nghe bằng Transkun, Kong nghe lại độc lập thấy 184. Piano đàn ở ô 1-15, 40-47, 56-57; các ô khác là dàn nhạc. 6/8, 66 ô. Tay trái/phải chia theo tầm với. Hợp âm suy từ cả dàn nhạc."
+  },
+  {
+   "id": "v002",
+   "file": "versions/v002.lead.musicxml",
+   "author": "pipeline",
+   "created_at": "2026-12-30",
+   "label": "Giai điệu + hợp âm",
+   "arr": "melody",
+   "note": "Rút từ v001: nốt cao nhất của tay phải, hợp âm giữ y v001."
+  }
+ ],
+ "title": "Harmony of Seasons",
+ "artist": "DVE",
+ "key": "Sol thứ",
+ "time_sig": "6/8",
+ "tempo": 58,
+ "measures": 66,
+ "difficulty": null,
+ "tags": [
+  "piano",
+  "cổ điển",
+  "chơi trên nền nhạc"
+ ],
+ "status": "needs-review",
+ "sample": false,
+ "source": {
+  "platform": "YouTube",
+  "url": "https://www.youtube.com/watch?v=P4H9CSSCuQg",
+  "video_type": "audio-only"
+ },
+ "current_version": "v001",
+ "cover": "cover.jpg",
+ "cover_src": "Ảnh chính thức của bản nhạc trên kênh DVE (YouTube P4H9CSSCuQg)",
+ "groups": [
+  "Chơi trên nền nhạc"
+ ],
+ "moods": [
+  "Lãng mạn",
+  "Kịch tính"
+ ],
+ "duration": 139.5,
+ "sections": [
+  {
+   "bar": 1,
+   "label": "Dạo đầu"
+  },
+  {
+   "bar": 17,
+   "label": "Dàn nhạc"
+  },
+  {
+   "bar": 40,
+   "label": "Độc tấu"
+  },
+  {
+   "bar": 48,
+   "label": "Dàn nhạc 2"
+  },
+  {
+   "bar": 56,
+   "label": "Kết"
+  }
+ ],
+ "sections_by": "auto",
+ "backing": {
+  "nen": "audio/nen.mp4",
+  "dan": "audio/dan.mp4",
+  "how": "tiếng gốc tách bằng BS-RoFormer SW: nen = gốc trừ piano (dàn nhạc), dan = piano; giây 0 = phách 1 ô 1"
+ },
+ "preview": {
+  "file": "preview.mp4",
+  "start": 82.2,
+  "dur": 20,
+  "how": "từ đoạn độc tấu"
+ }
+}
