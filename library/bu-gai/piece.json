@@ -21,7 +21,7 @@
   "url": "https://www.youtube.com/watch?v=NF6-wy_dCIo",
   "video_type": "drum-sheet"
  },
- "current_version": "v001",
+ "current_version": "v002",
  "cover": "cover.jpg",
  "groups": [
   "Jay Chou"
@@ -34,6 +34,14 @@
    "created_at": "2026-12-09",
    "label": "Chép từ sheet video",
    "note": "Chép từ nửa đầu video (có trống): đọc bằng mắt đủ 88 ô trên ảnh làm nét x4, so từng dòng với video. Ghi đúng cách ghi của video (crash là × xuyên dòng phụ, o = hi-hat mở, liên sáu, gạch rền, láy). Phần Nhạc lấy từ nửa sau không trống của chính video (đã lọc tiếng metronome); lưới ô theo metronome 75 bpm. Khớp tiếng trống tách: 724/735 nốt lệch dưới 50 ms (kick 182/184, snare/tom 225/226, crash 37/38, hi-hat 280/287), trung vị 10 ms."
+  },
+  {
+   "id": "v002",
+   "file": "versions/v002.drum.json",
+   "author": "pipeline",
+   "created_at": "2027-01-01",
+   "label": "Sửa ride",
+   "note": "107 nốt × nằm trên dòng kẻ trên cùng là ride, bản trước ghi thành hi-hat đóng (ô 25-31, 49-52, 65-67, 81-83). Đối chiếu độ cao từng dấu × trên ảnh sheet của video; tiếng trống trong bài cũng là ride."
   }
  ],
  "preview": {
