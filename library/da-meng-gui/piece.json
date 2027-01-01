@@ -20,6 +20,16 @@
    "label": "Giai điệu + hợp âm",
    "arr": "melody",
    "note": "Rút từ v001: nốt cao nhất của tay phải, bỏ tay trái, hợp âm giữ y v001."
+  },
+  {
+   "id": "v003",
+   "file": "versions/v003.musicxml",
+   "author": "pipeline",
+   "created_at": "2027-01-01",
+   "label": "Tay trái gọn",
+   "arr": "full",
+   "perf": "versions/v003.perf.json",
+   "note": "Sửa từ v001 theo ý Logan 2027-01-01. Tay trái mỗi lúc một phím: bỏ âm bội quãng 8 và nốt đang ngân bị máy đếm là đánh lại. Ô 2 hợp âm Mi 6 bỏ Đô thăng 5 cho vừa quãng 8. Ô 3 nốt cuối nhóm Bm hạ từ Fa thăng 4 xuống Fa thăng 3. Hợp âm cuối bỏ Si 3 và dấu rải."
   }
  ],
  "title": "大梦归",
@@ -43,7 +53,7 @@
   "url": "https://m.facebook.com/watch/?v=3389164504807207",
   "video_type": "hands-over-track"
  },
- "current_version": "v001",
+ "current_version": "v003",
  "cover": "cover.jpg",
  "cover_src": "iTunes: single '大梦归(电视剧《兰香如故》主题曲)' (周深, 2026)",
  "groups": [
