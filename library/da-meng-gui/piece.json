@@ -1,0 +1,69 @@
+{
+ "id": "da-meng-gui",
+ "added": "2027-01-01T06:15:00Z",
+ "versions": [
+  {
+   "id": "v001",
+   "file": "versions/v001.musicxml",
+   "author": "pipeline",
+   "created_at": "2027-01-01",
+   "label": "Theo video + hợp âm",
+   "arr": "full",
+   "perf": "versions/v001.perf.json",
+   "note": "Chép từ tiếng piano đã tách khỏi nền nhạc (BS-RoFormer SW), nghe bằng Transkun hai lượt (bản tách và bản gốc), soi phổ từng nốt còn ngờ. 133 nốt, 4/4, khoảng 61, ô đà 1 phách + 4 ô. Video quay nghiêng, không nốt rơi, không sheet, nên tay trái/phải chia theo tầm với của tay. Nốt Đô thăng 3 ở nửa sau phách đà chỉ thấy trên phổ. Hợp âm suy từ nốt trong ô."
+  },
+  {
+   "id": "v002",
+   "file": "versions/v002.lead.musicxml",
+   "author": "pipeline",
+   "created_at": "2027-01-01",
+   "label": "Giai điệu + hợp âm",
+   "arr": "melody",
+   "note": "Rút từ v001: nốt cao nhất của tay phải, bỏ tay trái, hợp âm giữ y v001."
+  }
+ ],
+ "title": "大梦归",
+ "title_vi": "Đại Mộng Quy",
+ "artist": "周深",
+ "cover_by": "玫瑰不开了 (Facebook reel)",
+ "key": "Fa thăng thứ",
+ "time_sig": "4/4",
+ "tempo": 61,
+ "measures": 4,
+ "difficulty": null,
+ "tags": [
+  "piano",
+  "nhạc trung",
+  "chơi trên nền nhạc"
+ ],
+ "status": "needs-review",
+ "sample": false,
+ "source": {
+  "platform": "Facebook",
+  "url": "https://m.facebook.com/watch/?v=3389164504807207",
+  "video_type": "hands-over-track"
+ },
+ "current_version": "v001",
+ "cover": "cover.jpg",
+ "cover_src": "iTunes: single '大梦归(电视剧《兰香如故》主题曲)' (周深, 2026)",
+ "groups": [
+  "Chơi trên nền nhạc",
+  "Nhạc Trung"
+ ],
+ "moods": [
+  "Da diết",
+  "Trầm"
+ ],
+ "duration": 16,
+ "backing": {
+  "nen": "audio/nen.mp4",
+  "dan": "audio/dan.mp4",
+  "how": "tiếng gốc tách bằng BS-RoFormer SW: nen = gốc trừ piano, dan = piano; giây 0 = phách đà"
+ },
+ "preview": {
+  "file": "preview.mp4",
+  "start": 0.168,
+  "dur": 15.9,
+  "how": "cả đoạn video (chỉ dài 16 s)"
+ }
+}
