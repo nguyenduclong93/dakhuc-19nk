@@ -129,6 +129,88 @@
    "step": 6,
    "label": "Dựng ĐK1 · 6 Đầy đủ",
    "note": "Lấy nguyên từ bản đầy đủ v006, không thêm nốt nào. Bước 6/6 dựng điệp khúc 1 (ô 21–36). Nốt vàng = phần cần chú ý ở bước này."
+  },
+  {
+   "id": "v019",
+   "author": "pipeline",
+   "created_at": "2027-01-01",
+   "label": "Chép lại theo sheet",
+   "arr": "full",
+   "parent": "v006",
+   "note": "Đọc lại đủ 90 ô bằng mắt từ sheet trong video: cao độ, trường độ, dấu nối, dấu lặng, sắc thái. Bỏ nốt máy bịa ở bản v006. Mốc đầu ô 10, 17, 31 khớp lại với tiếng đàn. Bàn tay, số ngón và cách đàn lấy từ video.",
+   "file": "versions/v019.musicxml",
+   "hands": "versions/v019.hands.json",
+   "perf": "versions/v019.perf.json"
+  },
+  {
+   "id": "v020",
+   "author": "pipeline",
+   "created_at": "2027-01-01",
+   "label": "Giai điệu, chép lại theo sheet",
+   "arr": "melody",
+   "parent": "v019",
+   "note": "Giai điệu + hợp âm rút từ bản đầy đủ v019: nốt cao nhất của tay phải, hợp âm giữ y v019.",
+   "file": "versions/v020.lead.musicxml"
+  },
+  {
+   "id": "v021",
+   "author": "pipeline",
+   "created_at": "2027-01-01",
+   "step": 1,
+   "label": "Dựng ĐK1 · 1 Hợp âm khối (bản tập)",
+   "parent": "v013",
+   "note": "Bản tập viết từ tên hợp âm của bản v019 để luyện kỹ năng đệm, KHÔNG phải bản chép. Bước 1/6 dựng điệp khúc 1 (ô 21–36). Nốt vàng = phần cần chú ý ở bước này.",
+   "file": "versions/v021.step.musicxml"
+  },
+  {
+   "id": "v022",
+   "author": "pipeline",
+   "created_at": "2027-01-01",
+   "step": 2,
+   "label": "Dựng ĐK1 · 2 Theo phách (bản tập)",
+   "parent": "v014",
+   "note": "Bản tập viết từ tên hợp âm của bản v019 để luyện kỹ năng đệm, KHÔNG phải bản chép. Bước 2/6 dựng điệp khúc 1 (ô 21–36). Nốt vàng = phần cần chú ý ở bước này.",
+   "file": "versions/v022.step.musicxml"
+  },
+  {
+   "id": "v023",
+   "author": "pipeline",
+   "created_at": "2027-01-01",
+   "step": 3,
+   "label": "Dựng ĐK1 · 3 Luyện mẫu (bản tập)",
+   "parent": "v015",
+   "note": "Bản tập viết từ tên hợp âm của bản v019 để luyện kỹ năng đệm, KHÔNG phải bản chép. Bước 3/6 dựng điệp khúc 1 (ô 21–36). Nốt vàng = phần cần chú ý ở bước này.",
+   "file": "versions/v023.step.musicxml"
+  },
+  {
+   "id": "v024",
+   "author": "pipeline",
+   "created_at": "2027-01-01",
+   "step": 4,
+   "label": "Dựng ĐK1 · 4 Áp mẫu (bản tập)",
+   "parent": "v016",
+   "note": "Bản tập viết từ tên hợp âm của bản v019 để luyện kỹ năng đệm, KHÔNG phải bản chép. Bước 4/6 dựng điệp khúc 1 (ô 21–36). Nốt vàng = phần cần chú ý ở bước này.",
+   "file": "versions/v024.step.musicxml"
+  },
+  {
+   "id": "v025",
+   "author": "pipeline",
+   "created_at": "2027-01-01",
+   "step": 5,
+   "label": "Dựng ĐK1 · 5 Bản thật",
+   "parent": "v017",
+   "note": "Lấy nguyên từ bản đầy đủ v019, không thêm nốt nào. Bước 5/6 dựng điệp khúc 1 (ô 21–36). Nốt vàng = phần cần chú ý ở bước này.",
+   "file": "versions/v025.step.musicxml"
+  },
+  {
+   "id": "v026",
+   "author": "pipeline",
+   "created_at": "2027-01-01",
+   "step": 6,
+   "label": "Dựng ĐK1 · 6 Đầy đủ",
+   "parent": "v018",
+   "note": "Lấy nguyên từ bản đầy đủ v019, không thêm nốt nào. Bước 6/6 dựng điệp khúc 1 (ô 21–36). Nốt vàng = phần cần chú ý ở bước này.",
+   "file": "versions/v026.step.musicxml"
   }
  ],
  "tags": [
@@ -150,7 +232,7 @@
   "url": "https://youtu.be/I2bVrxY1uUM",
   "video_type": "sheet-on-screen"
  },
- "current_version": "v006",
+ "current_version": "v019",
  "cover": "cover.jpg",
  "title_vi": "Biển Và Em",
  "groups": [
@@ -175,7 +257,7 @@
   "list": [
    {
     "n": 1,
-    "version": "v013",
+    "version": "v021",
     "short": "Hợp âm khối",
     "name": "Giai điệu + hợp âm khối",
     "drill": true,
@@ -185,7 +267,7 @@
    },
    {
     "n": 2,
-    "version": "v014",
+    "version": "v022",
     "short": "Theo phách",
     "name": "Bass + hợp âm theo phách",
     "drill": true,
@@ -201,12 +283,12 @@
    },
    {
     "n": 3,
-    "version": "v015",
+    "version": "v023",
     "short": "Luyện mẫu",
     "name": "Luyện mẫu tay trái",
     "drill": true,
     "add": "mẫu \"bass + dập\" thật của bài, trên một hợp âm (Si♭m7), lặp 4 ô.",
-    "rule": "Cả điệp khúc dùng một hình tay trái: 87% nhịp tay trái của người soạn nằm đúng hình này. Thuộc hình trên một hợp âm trước, chưa cần tay phải.",
+    "rule": "Cả điệp khúc dùng một hình tay trái: 89% nhịp tay trái của người soạn nằm đúng hình này. Thuộc hình trên một hợp âm trước, chưa cần tay phải.",
     "tip": "Đếm to \"1 e & a\", bật Lặp, đi từ 50%.",
     "grid": [
      {
@@ -218,7 +300,7 @@
    },
    {
     "n": 4,
-    "version": "v016",
+    "version": "v024",
     "short": "Áp mẫu",
     "name": "Áp mẫu cả vòng",
     "drill": true,
@@ -228,16 +310,16 @@
    },
    {
     "n": 5,
-    "version": "v017",
+    "version": "v025",
     "short": "Bản thật",
     "name": "Tay trái của người soạn",
-    "add": "chỗ nhịp khác mẫu (khoảng 1 trong 9 nốt).",
+    "add": "chỗ nhịp khác mẫu (khoảng 1 trong 11 nốt).",
     "rule": "Từ bước này là bản chép thật, không nốt nào thêm. Nhịp gần như theo mẫu, người soạn chỉ đổi vài chỗ để nối câu; nốt hợp âm thì xếp tự do hơn: cùng hợp âm, cách xếp khác.",
     "tip": "Tập riêng các ô có nốt vàng, rồi ghép tay phải ở 60%."
    },
    {
     "n": 6,
-    "version": "v018",
+    "version": "v026",
     "short": "Đầy đủ",
     "name": "Quãng 8 + đầy đủ",
     "add": "tay phải nhân đôi quãng 8 và chèn nốt hợp âm.",
@@ -281,21 +363,21 @@
     "n": 1,
     "name": "Dễ",
     "short": "Dễ",
-    "version": "v013",
+    "version": "v021",
     "tip": "Tay phải giai điệu, tay trái hợp âm khối (bước 1 Dựng bài)"
    },
    {
     "n": 2,
     "name": "Tay trái thật",
     "short": "Tay trái thật",
-    "version": "v017",
+    "version": "v025",
     "tip": "Giai điệu + tay trái của người soạn (bước 5 Dựng bài)"
    },
    {
     "n": 3,
     "name": "Đầy đủ",
     "short": "Đầy đủ",
-    "version": "v018",
+    "version": "v026",
     "tip": "Bản chép đầy đủ, đúng nốt bản gốc (bước 6 Dựng bài)"
    }
   ],

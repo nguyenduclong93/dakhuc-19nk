@@ -29,6 +29,26 @@
    "label": "Giai điệu + hợp âm",
    "arr": "melody",
    "note": "Bản Giai điệu + hợp âm rút từ bản đầy đủ v002 (bản v002 giữ nguyên, không sửa nốt nào). Một khuông: giai điệu là nốt cao nhất của tay phải ở mỗi thời điểm (122 nốt), bỏ tay trái và các nốt dưới. Hợp âm giữ y bộ hợp âm của v002 (23 ký hiệu, cùng vị trí). Nhịp, trường độ, tempo giữ như bản đầy đủ."
+  },
+  {
+   "id": "v004",
+   "author": "pipeline",
+   "created_at": "2027-01-01",
+   "label": "Nốt lướt viết đúng",
+   "arr": "full",
+   "parent": "v002",
+   "note": "Giống v002, chỉ sửa 18 chỗ lướt (ô 3, 6, 7, 8, 10, 12, 13, 15, 17): nốt Dương bấm lướt trước rồi nhả ngay nay là nốt hoa mỹ, trước đây bị ghi thành bấm cùng lúc với nốt chính. Thứ tự lấy từ giờ bấm và giờ nhả trong MIDI gốc. Giữ đủ mọi lần bấm.",
+   "file": "versions/v004.musicxml"
+  },
+  {
+   "id": "v005",
+   "author": "pipeline",
+   "created_at": "2027-01-01",
+   "label": "Giai điệu, nốt lướt viết đúng",
+   "arr": "melody",
+   "parent": "v003",
+   "note": "Giai điệu + hợp âm rút từ bản đầy đủ v004. Nốt lướt là nốt hoa mỹ, nốt chính là nốt Dương ngân lại. Ký hiệu hợp âm giữ như v003.",
+   "file": "versions/v005.lead.musicxml"
   }
  ],
  "title": "Perfect",
@@ -50,7 +70,7 @@
   "video_type": "midi",
   "midi": "source.mid"
  },
- "current_version": "v002",
+ "current_version": "v004",
  "cover": "cover.jpg",
  "cover_src": "Deezer: Ed Sheeran – ÷ (Divide), 2017",
  "groups": [],

@@ -33,6 +33,28 @@
    "label": "Giai điệu + hợp âm",
    "arr": "melody",
    "note": "Bản Giai điệu + hợp âm rút từ bản đầy đủ v002 (bản v002 giữ nguyên, không sửa nốt nào). Một khuông: giai điệu là nốt cao nhất của tay phải ở mỗi thời điểm (514 nốt), bỏ tay trái và các nốt dưới. Hợp âm giữ y bộ hợp âm của v002 (115 ký hiệu, cùng vị trí) để hai bản khớp nhau. Nhịp, trường độ, tempo giữ như bản đầy đủ. Nút Giai điệu / Đầy đủ trên thanh tiêu đề chuyển giữa hai bản."
+  },
+  {
+   "id": "v004",
+   "author": "pipeline",
+   "created_at": "2027-01-01",
+   "label": "Chép lại theo sheet",
+   "arr": "full",
+   "parent": "v002",
+   "note": "Đọc lại đủ 86 ô bằng mắt từ sheet trong video: cao độ, trường độ, dấu nối, dấu lặng, sắc thái. Bỏ nốt máy bịa ở bản v002, sửa 15 ký hiệu hợp âm không khớp nốt. Ô 84 tay trái theo sheet; người đàn đánh cao hơn một quãng 8.",
+   "file": "versions/v004.musicxml",
+   "hands": "versions/v004.hands.json",
+   "perf": "versions/v004.perf.json"
+  },
+  {
+   "id": "v005",
+   "author": "pipeline",
+   "created_at": "2027-01-01",
+   "label": "Giai điệu, chép lại theo sheet",
+   "arr": "melody",
+   "parent": "v004",
+   "note": "Giai điệu + hợp âm rút từ bản đầy đủ v004: nốt cao nhất của tay phải, hợp âm giữ y v004.",
+   "file": "versions/v005.lead.musicxml"
   }
  ],
  "tags": [
@@ -55,7 +77,7 @@
   "url": "https://youtu.be/re79B6zAadY",
   "video_type": "sheet-on-screen"
  },
- "current_version": "v002",
+ "current_version": "v004",
  "cover": "cover.jpg",
  "groups": [
   "Nhạc Trung"
